@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高中英文｜學測 6000 單高頻字 × 形近字與翻譯特訓卷</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e5e2dc;
+      --primary: #b45309;
+      --primary-hover: #92400e;
+      --primary-soft: #fffbeb;
+      --navy: #1e3a5f;
+      --success: #16a34a;
+      --success-soft: #f0fdf4;
+      --warning: #d97706;
+      --warning-soft: #fffbeb;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --accent: #0f766e;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+
+    .toolbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .home-link {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      border: 1px solid #fde68a;
+    }
+
+    .home-link:hover { background: #fef3c7; }
+
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .timer-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .score-pill {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .score-pill strong { color: var(--text); }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn:hover { background: #f8fafc; }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+
+    .exam-header {
+      background: linear-gradient(135deg, #1e3a5f 0%, #92400e 65%, #d97706 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 30px 34px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .exam-header h1 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+    }
+
+    .exam-header p {
+      margin: 0 0 16px;
+      opacity: 0.93;
+      font-size: 0.95rem;
+    }
+
+    .exam-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.86rem;
+    }
+
+    .meta-chip {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 34px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--navy);
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 1.22rem;
+      color: var(--navy);
+    }
+
+    .section-title span {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 26px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .question-card.status-correct { border-left: 5px solid var(--success); }
+    .question-card.status-review { border-left: 5px solid var(--danger); }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .q-title-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .q-num {
+      font-weight: 700;
+      font-size: 1.04rem;
+      color: var(--primary);
+    }
+
+    .badge {
+      font-size: 0.76rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .badge-basic { background: #dcfce7; color: #166534; }
+    .badge-mid { background: #fef3c7; color: #92400e; }
+    .badge-hard { background: #fee2e2; color: #991b1b; }
+    .badge-topic { background: #f1f5f9; color: #475569; }
+
+    .q-points {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .q-body {
+      font-size: 1.02rem;
+      margin-bottom: 14px;
+    }
+
+    .q-body p { margin: 0 0 8px; }
+
+    .en-sentence {
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+      font-size: 1.05rem;
+      color: #0f172a;
+      background: #f8fafc;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      margin: 8px 0 12px;
+    }
+
+    .hint-line {
+      font-size: 0.88rem;
+      color: var(--accent);
+      background: #f0fdfa;
+      padding: 6px 12px;
+      border-radius: 8px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      background: #fff;
+    }
+
+    .option-label:hover {
+      background: var(--primary-soft);
+      border-color: #fcd34d;
+    }
+
+    .option-label input[type="radio"] {
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+    }
+
+    .answer-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .answer-input {
+      padding: 8px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      font-family: inherit;
+      min-width: 160px;
+    }
+
+    .scratchpad {
+      width: 100%;
+      min-height: 78px;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+      font-size: 0.98rem;
+      resize: vertical;
+      margin-bottom: 12px;
+    }
+
+    .q-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .toggle-sol-btn {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #fde68a;
+      padding: 7px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .toggle-sol-btn:hover { background: #fef3c7; }
+    .toggle-sol-btn[aria-expanded="true"] {
+      background: #e2e8f0;
+      color: #334155;
+      border-color: #cbd5e1;
+    }
+
+    .solution-box {
+      display: none;
+      margin-top: 14px;
+      padding: 18px 20px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+    }
+
+    .solution-box.open { display: block; }
+
+    .sol-answer {
+      display: inline-block;
+      background: #ccfbf1;
+      color: #115e59;
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      font-size: 0.96rem;
+    }
+
+    .sol-steps p { margin: 0 0 8px; font-size: 0.95rem; color: #334155; }
+
+    .sol-tip {
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: var(--warning-soft);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #92400e;
+    }
+
+    .self-check-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid #e2e8f0;
+      flex-wrap: wrap;
+    }
+
+    .check-btn {
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-family: inherit;
+    }
+
+    .check-btn.correct.active, .check-btn.correct:hover {
+      background: var(--success); color: #fff; border-color: var(--success);
+    }
+
+    .check-btn.review.active, .check-btn.review:hover {
+      background: var(--danger); color: #fff; border-color: var(--danger);
+    }
+
+    .summary-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-top: 34px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .stat-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .stat-val { font-size: 1.6rem; font-weight: 700; color: var(--primary); }
+    .stat-label { font-size: 0.84rem; color: var(--muted); }
+
+    .review-list {
+      margin-top: 12px;
+      padding: 14px 16px;
+      background: var(--danger-soft);
+      border-radius: 10px;
+      color: #991b1b;
+      font-size: 0.92rem;
+      display: none;
+    }
+    .review-list.has-items { display: block; }
+
+    .all-good-msg {
+      margin-top: 12px;
+      padding: 14px 16px;
+      background: var(--success-soft);
+      border-radius: 10px;
+      color: #166534;
+      font-size: 0.92rem;
+      display: none;
+    }
+    .all-good-msg.show { display: block; }
+
+    @media print {
+      .toolbar, .toggle-sol-btn, .self-check-bar, .summary-card { display: none !important; }
+      body { background: #fff; }
+      .question-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="toolbar-left">
+        <a class="home-link" href="../index.html">← 回首頁</a>
+        <a class="home-link" href="./vocab_6000_analysis.html" style="background:#eff6ff; color:#1e3a5f; border-color:#bfdbfe;">分析指南</a>
+        <div class="timer-box">
+          <span>計時：<span id="timer-display">00:00</span></span>
+          <button class="timer-btn" id="timer-toggle" type="button">開始</button>
+          <button class="timer-btn" id="timer-reset" type="button" style="background:#64748b;">重設</button>
+        </div>
+        <div class="score-pill">
+          已核對：<strong id="checked-count">0</strong> / 12 題｜得分：<strong id="current-score">0</strong> / 100
+        </div>
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn" id="expand-all-btn" type="button">全部展開詳解</button>
+        <button class="btn" id="collapse-all-btn" type="button">全部隱藏詳解</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">列印</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <header class="exam-header">
+      <h1>學測 6000 單高頻字 × 形近字與翻譯特訓練習卷</h1>
+      <p>精選 Level 3～5 最高頻考點：結合詞彙選擇、易混淆形近字、熟詞僻義與最拉分的「中譯英實戰」，詳解預設隱藏，寫完再展開對答案！</p>
+      <div class="exam-meta">
+        <span class="meta-chip">共 12 題｜滿分 100 分</span>
+        <span class="meta-chip">建議作答時間：35 分鐘</span>
+        <span class="meta-chip">中譯英請務必執行「5 秒防扣分檢查」</span>
+      </div>
+    </header>
+
+    <!-- ==================== 第一部分：高頻詞彙選擇 ==================== -->
+    <div class="section-title">
+      <h2>第一部分：學測高頻詞彙選擇題</h2>
+      <span>共 4 題，每題 6 分，計 24 分</span>
+    </div>
+
+    <!-- Q1 -->
+    <article class="question-card" data-qid="1" data-points="6" data-topic="高頻形容詞 inevitable">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 1 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">Level 4 形容詞</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <div class="en-sentence">With rapid advances in artificial intelligence, some changes in the job market seem ______, so students must keep learning new skills.</div>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q1" value="A" /> (A) flexible</label>
+        <label class="option-label"><input type="radio" name="q1" value="B" /> (B) inevitable</label>
+        <label class="option-label"><input type="radio" name="q1" value="C" /> (C) fragile</label>
+        <label class="option-label"><input type="radio" name="q1" value="D" /> (D) abundant</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) inevitable（不可避免的）</div>
+        <div class="sol-steps">
+          <p><strong>句意：</strong>隨著人工智慧的快速進展，就業市場的某些改變似乎是<strong>不可避免的</strong>，因此學生必須持續學習新技能。</p>
+          <p>• (A) flexible 有彈性的　• (B) inevitable 不可避免的　• (C) fragile 脆弱的　• (D) abundant 豐富的。</p>
+        </div>
+        <div class="sol-tip"><strong>高頻搭配：</strong><code>an inevitable consequence / result</code>（不可避免的後果）。</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q2 -->
+    <article class="question-card" data-qid="2" data-points="6" data-topic="高頻形容詞 vulnerable">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 2 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">Level 4 形容詞</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <div class="en-sentence">Elderly people and young children are particularly ______ to extreme heatwaves during the summer months.</div>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q2" value="A" /> (A) reliable</label>
+        <label class="option-label"><input type="radio" name="q2" value="B" /> (B) permanent</label>
+        <label class="option-label"><input type="radio" name="q2" value="C" /> (C) vulnerable</label>
+        <label class="option-label"><input type="radio" name="q2" value="D" /> (D) sufficient</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(C) vulnerable（易受傷害的、脆弱的）</div>
+        <div class="sol-steps">
+          <p><strong>句意：</strong>年長者與幼童在夏季期間特別<strong>容易受到</strong>極端熱浪的傷害。</p>
+          <p>• (A) reliable 可靠的　• (B) permanent 永久的　• (C) vulnerable 易受傷害的（搭配介係詞 <code>to</code>）　• (D) sufficient 足夠的。</p>
+        </div>
+        <div class="sol-tip"><strong>高頻搭配：</strong><code>be vulnerable to + N</code>（容易受到…的攻擊／傷害），空格後有 <code>to</code> 是關鍵線索！</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q3 -->
+    <article class="question-card" data-qid="3" data-points="6" data-topic="高頻動詞 contribute to">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 3 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">Level 3 動詞搭配</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <div class="en-sentence">Excessive use of single-use plastics can ______ to severe marine pollution around the globe.</div>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q3" value="A" /> (A) consume</label>
+        <label class="option-label"><input type="radio" name="q3" value="B" /> (B) contribute</label>
+        <label class="option-label"><input type="radio" name="q3" value="C" /> (C) eliminate</label>
+        <label class="option-label"><input type="radio" name="q3" value="D" /> (D) accomplish</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) contribute（促成、導致）</div>
+        <div class="sol-steps">
+          <p><strong>句意：</strong>過度使用一次性塑膠會<strong>導致</strong>全球嚴重的海洋污染。</p>
+          <p>• (A) consume 消耗（及物動詞，不接 to）　• (B) contribute 搭配 <code>to</code> 表「貢獻於」或「導致／促成（負面結果亦可用）」　• (C) eliminate 消除　• (D) accomplish 完成。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong><code>contribute to</code> 不只用來講正面的「貢獻」，在學測環保與社會文章裡更常當「導致、促成（等同 lead to）」！</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q4 -->
+    <article class="question-card" data-qid="4" data-points="6" data-topic="高頻名詞 perspective">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 4 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">Level 4 名詞</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <div class="en-sentence">Traveling to different countries allows us to view global issues from a broader ______.</div>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q4" value="A" /> (A) obstacle</label>
+        <label class="option-label"><input type="radio" name="q4" value="B" /> (B) revenue</label>
+        <label class="option-label"><input type="radio" name="q4" value="C" /> (C) capacity</label>
+        <label class="option-label"><input type="radio" name="q4" value="D" /> (D) perspective</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(D) perspective（觀點、角度）</div>
+        <div class="sol-steps">
+          <p><strong>句意：</strong>到不同國家旅行能讓我們從更寬廣的<strong>角度</strong>來看待全球議題。</p>
+          <p>• (A) obstacle 障礙　• (B) revenue 收益／稅收　• (C) capacity 容量／能力　• (D) perspective 觀點／角度。</p>
+        </div>
+        <div class="sol-tip"><strong>作文加分句：</strong>寫學測作文時，把 <code>In my opinion</code> 換成 <code>From my perspective</code> 立刻升級！</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第二部分：形近字與熟詞僻義 ==================== -->
+    <div class="section-title">
+      <h2>第二部分：形近字與熟詞僻義辨析</h2>
+      <span>共 4 題，每題 9 分，計 36 分</span>
+    </div>
+
+    <!-- Q5 -->
+    <article class="question-card" data-qid="5" data-points="9" data-topic="形近字 adapt vs. adopt">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 5 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">形近字 adapt / adopt</span>
+        </div>
+        <span class="q-points">9 分</span>
+      </div>
+      <div class="q-body">
+        <p>請從 <strong>adapt</strong> 與 <strong>adopt</strong> 中選出正確單字填入兩空格（注意動詞變化）：</p>
+        <div class="en-sentence">After moving to Canada, it took Kevin several months to (1) ______ to the freezing winter weather; meanwhile, his family decided to (2) ______ a stray dog from the local shelter.</div>
+      </div>
+      <div class="answer-input-row">
+        <label>(1)：</label><input class="answer-input" type="text" placeholder="adapt 或 adopt" />
+        <label>(2)：</label><input class="answer-input" type="text" placeholder="adapt 或 adopt" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) adapt；(2) adopt</div>
+        <div class="sol-steps">
+          <p>• (1) <strong>adapt</strong>（適應，常接介係詞 <code>to</code>）：花了好幾個月才適應嚴寒的冬天。</p>
+          <p>• (2) <strong>adopt</strong>（領養；採用）：決定從當地收容所領養一隻流浪狗。</p>
+        </div>
+        <div class="sol-tip"><strong>記憶法：</strong><code>ad<strong>apt</strong></code> 的 <em>apt</em> 是「適合」→ 適應；<code>ad<strong>opt</strong></code> 的 <em>opt</em> 是「選擇（option）」→ 採用、領養！</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q6 -->
+    <article class="question-card" data-qid="6" data-points="9" data-topic="字根家族 preserve / observe / reserve / deserve">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 6 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">-serve 字根家族</span>
+        </div>
+        <span class="q-points">9 分</span>
+      </div>
+      <div class="q-body">
+        <p>請從 <strong>preserve / reserve / observe / deserve</strong> 中選出最適合的兩個字填入空格：</p>
+        <div class="en-sentence">To (1) ______ the ancient temple for future generations, visitors are strictly required to (2) ______ all the safety rules inside the building.</div>
+      </div>
+      <div class="answer-input-row">
+        <label>(1)：</label><input class="answer-input" type="text" placeholder="填入動詞原形" />
+        <label>(2)：</label><input class="answer-input" type="text" placeholder="填入動詞原形" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) preserve；(2) observe</div>
+        <div class="sol-steps">
+          <p>• (1) <strong>preserve</strong>（保存、保護）：為了將這座古廟保存給後代。</p>
+          <p>• (2) <strong>observe</strong>（遵守；觀察）：<code>observe the rules / laws</code> 是學測超高頻搭配，意為「遵守規定／法律」！</p>
+          <p>• 補充：<code>reserve</code>（預訂、保留）、<code>deserve</code>（值得）。</p>
+        </div>
+        <div class="sol-tip"><strong>陷阱提醒：</strong>很多同學只記得 <code>observe</code> 是「觀察」，但在法規／交通語境下它代表「遵守（= obey）」！</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q7 -->
+    <article class="question-card" data-qid="7" data-points="9" data-topic="形近字 complement vs. compliment">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 7 題</span>
+          <span class="badge badge-hard">挑戰</span>
+          <span class="badge badge-topic">complement / compliment</span>
+        </div>
+        <span class="q-points">9 分</span>
+      </div>
+      <div class="q-body">
+        <p>請從 <strong>complement</strong> 與 <strong>compliment</strong> 中選出正確單字並做適當詞形變化（三單或複數）：</p>
+        <div class="en-sentence">The light citrus sauce perfectly (1) ______ the grilled fish, and the chef received many (2) ______ from the guests.</div>
+      </div>
+      <div class="answer-input-row">
+        <label>(1)：</label><input class="answer-input" type="text" placeholder="注意三單 -s" />
+        <label>(2)：</label><input class="answer-input" type="text" placeholder="注意複數 -s" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) complements；(2) compliments</div>
+        <div class="sol-steps">
+          <p>• (1) <strong>complements</strong>（與…相輔相成、互補）：清爽的柑橘醬與烤魚完美互補（主詞 sauce 為單數，動詞加 s）。</p>
+          <p>• (2) <strong>compliments</strong>（讚美）：主廚收到了許多客人的讚美（many 後接複數名詞）。</p>
+        </div>
+        <div class="sol-tip"><strong>口訣速記：</strong><code>compl<strong>e</strong>ment</code> 有 <strong>e</strong>（想到 compl<strong>e</strong>te 補齊）；<code>compl<strong>i</strong>ment</code> 有 <strong>i</strong>（想到 <strong>I</strong> like praise 我喜歡讚美）！</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q8 -->
+    <article class="question-card" data-qid="8" data-points="9" data-topic="熟詞僻義 address / account for">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 8 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">熟詞僻義</span>
+        </div>
+        <span class="q-points">9 分</span>
+      </div>
+      <div class="q-body">
+        <p>請寫出下列兩句中<strong>粗體字</strong>在該語境下的精準中文意思：</p>
+        <div class="en-sentence">(1) The government must take immediate action to <strong>address</strong> the housing crisis.<br />(2) Renewable energy currently <strong>accounts for</strong> nearly 20% of the country's electricity.</div>
+      </div>
+      <div class="answer-input-row">
+        <label>(1) address：</label><input class="answer-input" type="text" placeholder="中文意思" />
+        <label>(2) accounts for：</label><input class="answer-input" type="text" placeholder="中文意思" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) 處理、解決；(2) 佔（…比例）</div>
+        <div class="sol-steps">
+          <p>• (1) <code>address + 問題/危機</code> ＝ <strong>處理、解決</strong>（等同 deal with / tackle），絕不是「寄地址」！</p>
+          <p>• (2) <code>account for + 數字/百分比</code> ＝ <strong>佔（…比例）</strong>；若接現象／原因則表「解釋、說明」。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>這兩個片語在學測閱讀測驗與圖表混合題的出現率高得驚人，務必一眼秒懂！</div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第三部分：高頻單字中譯英特訓 ==================== -->
+    <div class="section-title">
+      <h2>第三部分：高頻單字 × 高中核心句型中譯英特訓</h2>
+      <span>共 4 題，每題 10 分，計 40 分</span>
+    </div>
+
+    <!-- Q9 -->
+    <article class="question-card" data-qid="9" data-points="10" data-topic="翻譯：Not only 倒裝＋enhance / significant">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 9 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">倒裝句 × 中譯英</span>
+        </div>
+        <span class="q-points">10 分</span>
+      </div>
+      <div class="q-body">
+        <p><strong>中譯英：</strong>規律的運動不僅能增強我們的免疫系統，也能對心理健康帶來重大的影響。</p>
+        <span class="hint-line">提示字彙與句型：Not only...（倒裝）, enhance, significant, impact</span>
+      </div>
+      <textarea class="scratchpad" placeholder="請寫出完整英文句子（寫完請執行 5 秒防扣分檢查）..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">參考答案：Not only can regular exercise enhance our immune system, but it also has a significant impact on mental health.</div>
+        <div class="sol-steps">
+          <p><strong>逐項檢核（5 秒防扣分）：</strong></p>
+          <p>1. <strong>倒裝結構</strong>：<code>Not only</code> 放句首，助動詞 <code>can</code> 必須移到主詞 <code>regular exercise</code> 前面！</p>
+          <p>2. <strong>搭配詞</strong>：「對…有重大影響」＝ <code>have a significant impact <strong>on</strong>...</code>（介係詞用 <code>on</code>，且 <code>impact</code> 前要加 <code>a</code>）。</p>
+          <p>3. <strong>三單一致</strong>：後半句主詞 <code>it</code>（指 regular exercise），動詞要用 <code>has</code>（或 <code>can also have</code>）。</p>
+        </div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q10 -->
+    <article class="question-card" data-qid="10" data-points="10" data-topic="翻譯：indicate / adequate / essential / maintain">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 10 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">名詞子句 × 中譯英</span>
+        </div>
+        <span class="q-points">10 分</span>
+      </div>
+      <div class="q-body">
+        <p><strong>中譯英：</strong>許多研究指出，足夠的睡眠對於高中生維持專注力是不可或缺的。</p>
+        <span class="hint-line">提示字彙：indicate, adequate / sufficient, essential, maintain</span>
+      </div>
+      <textarea class="scratchpad" placeholder="請寫出完整英文句子..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">參考答案：Many studies indicate that adequate sleep is essential for high school students to maintain concentration (focus).</div>
+        <div class="sol-steps">
+          <p><strong>逐項檢核（5 秒防扣分）：</strong></p>
+          <p>1. <strong>不可數名詞</strong>：<code>sleep</code> 與 <code>concentration</code> 為不可數，前面不加 <code>a</code>；但 <code>students</code> 與 <code>studies</code> 記得加複數 <code>-s</code>。</p>
+          <p>2. <strong>句型結構</strong>：<code>be essential for sb. to V</code>（對某人做某事而言是不可或缺的）。</p>
+          <p>3. <strong>同義字</strong>：<code>adequate</code> 也可替換為 <code>sufficient</code>。</p>
+        </div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q11 -->
+    <article class="question-card" data-qid="11" data-points="10" data-topic="翻譯：分詞構句 Faced with＋severe / adopt / efficient / eliminate">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 11 題</span>
+          <span class="badge badge-hard">挑戰</span>
+          <span class="badge badge-topic">分詞構句 × 中譯英</span>
+        </div>
+        <span class="q-points">10 分</span>
+      </div>
+      <div class="q-body">
+        <p><strong>中譯英：</strong>面對這個嚴重的環境危機，各國政府必須採取有效率的策略來消除污染。</p>
+        <span class="hint-line">提示字彙與句型：Faced with...（分詞構句）, severe, adopt, efficient, strategy, eliminate</span>
+      </div>
+      <textarea class="scratchpad" placeholder="請寫出完整英文句子..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">參考答案：Faced with this severe environmental crisis, governments must adopt efficient strategies to eliminate pollution.</div>
+        <div class="sol-steps">
+          <p><strong>逐項檢核（5 秒防扣分）：</strong></p>
+          <p>1. <strong>分詞主被動</strong>：「面對…」可以用 <code>Faced with + N</code>（被動，源自 be faced with）或 <code>Facing + N</code>（主動），但<strong>不可寫成 Facing with</strong>！</p>
+          <p>2. <strong>形近字防錯</strong>：「採取策略」是 <code>adopt</code>（不是 adapt）；「有效率的」是 <code>efficient</code>（不是 sufficient）。</p>
+          <p>3. <strong>單複數</strong>：<code>strategies</code>（y 去改 ies）、<code>pollution</code>（不可數不加 s）。</p>
+        </div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q12 -->
+    <article class="question-card" data-qid="12" data-points="10" data-topic="翻譯：Despite＋obstacle / accomplish / reputation">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 12 題</span>
+          <span class="badge badge-hard">挑戰</span>
+          <span class="badge badge-topic">介係詞片語 × 中譯英</span>
+        </div>
+        <span class="q-points">10 分</span>
+      </div>
+      <div class="q-body">
+        <p><strong>中譯英：</strong>儘管遇到了許多障礙，她依然透過努力完成了她的目標，並贏得了良好的名聲。</p>
+        <span class="hint-line">提示字彙：Despite, obstacle, accomplish, reputation</span>
+      </div>
+      <textarea class="scratchpad" placeholder="請寫出完整英文句子..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">參考答案：Despite encountering (facing) many obstacles, she still accomplished her goal through hard work and earned a good reputation.</div>
+        <div class="sol-steps">
+          <p><strong>逐項檢核（5 秒防扣分）：</strong></p>
+          <p>1. <strong>Despite 用法</strong>：<code>Despite</code> 是介係詞，後面只能接名詞或 <code>V-ing</code>（<strong>絕不可加 of</strong>，也不可直接接完整子句！）。</p>
+          <p>2. <strong>時態一致</strong>：整句描述過去已發生的事，<code>accomplished</code> 與 <code>earned</code>（或 <code>won</code>）都要用過去式。</p>
+          <p>3. <strong>冠詞</strong>：<code>a good reputation</code> 別漏掉 <code>a</code>！</p>
+        </div>
+        <div class="self-check-bar">
+          <span style="font-size:0.86rem; color:var(--muted);">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Summary -->
+    <section class="summary-card">
+      <h3>📊 學習狀況自我診斷</h3>
+      <p style="margin:0; color:var(--muted); font-size:0.92rem;">核對詳解後點選每題的檢核按鈕，系統會自動計算分數並列出建議加強的高頻字與句型。</p>
+      <div class="summary-stats">
+        <div class="stat-box"><div class="stat-val" id="sum-score">0</div><div class="stat-label">預估得分（滿分 100）</div></div>
+        <div class="stat-box"><div class="stat-val" id="sum-correct" style="color:var(--success);">0</div><div class="stat-label">已掌握題數</div></div>
+        <div class="stat-box"><div class="stat-val" id="sum-review" style="color:var(--danger);">0</div><div class="stat-label">建議複習題數</div></div>
+      </div>
+      <div class="review-list" id="review-list">
+        <strong>建議優先複習的項目：</strong>
+        <ul id="review-topics" style="margin:8px 0 0; padding-left:20px;"></ul>
+      </div>
+      <div class="all-good-msg" id="all-good-msg">🎉 太強了！全部 12 題高頻字與翻譯特訓都過關，去閃卡區繼續刷熟更多 6000 單吧！</div>
+    </section>
+  </div>
+
+  <script>
+    document.querySelectorAll('.toggle-sol-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const solBox = card.querySelector('.solution-box');
+        const isOpen = solBox.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen);
+        btn.textContent = isOpen ? '隱藏詳解 ▲' : '查看詳解 ▼';
+      });
+    });
+
+    document.getElementById('expand-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        card.querySelector('.solution-box').classList.add('open');
+        const btn = card.querySelector('.toggle-sol-btn');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = '隱藏詳解 ▲';
+      });
+    });
+
+    document.getElementById('collapse-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        card.querySelector('.solution-box').classList.remove('open');
+        const btn = card.querySelector('.toggle-sol-btn');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.textContent = '查看詳解 ▼';
+      });
+    });
+
+    const state = {};
+    function updateSummary() {
+      const cards = document.querySelectorAll('.question-card');
+      let checked = 0, correctCount = 0, reviewCount = 0, score = 0;
+      const reviewItems = [];
+      cards.forEach((card) => {
+        const qid = card.dataset.qid;
+        const pts = Number(card.dataset.points);
+        const topic = card.dataset.topic;
+        if (state[qid] === 'correct') { checked++; correctCount++; score += pts; }
+        else if (state[qid] === 'review') { checked++; reviewCount++; reviewItems.push(`第 ${qid} 題：${topic}`); }
+      });
+      document.getElementById('checked-count').textContent = checked;
+      document.getElementById('current-score').textContent = score;
+      document.getElementById('sum-score').textContent = score;
+      document.getElementById('sum-correct').textContent = correctCount;
+      document.getElementById('sum-review').textContent = reviewCount;
+
+      const rl = document.getElementById('review-list');
+      const rt = document.getElementById('review-topics');
+      const ag = document.getElementById('all-good-msg');
+      if (reviewItems.length > 0) {
+        rt.innerHTML = reviewItems.map((i) => `<li>${i}</li>`).join('');
+        rl.classList.add('has-items');
+        ag.classList.remove('show');
+      } else {
+        rl.classList.remove('has-items');
+        ag.classList.toggle('show', checked === cards.length && correctCount === cards.length);
+      }
+    }
+
+    document.querySelectorAll('.check-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const qid = card.dataset.qid;
+        const status = btn.dataset.status;
+        if (state[qid] === status) {
+          delete state[qid];
+          card.classList.remove('status-correct', 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => b.classList.remove('active'));
+        } else {
+          state[qid] = status;
+          card.classList.remove('status-correct', 'status-review');
+          card.classList.add(status === 'correct' ? 'status-correct' : 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => b.classList.toggle('active', b.dataset.status === status));
+        }
+        updateSummary();
+      });
+    });
+
+    let seconds = 0, timerId = null;
+    const td = document.getElementById('timer-display');
+    const tt = document.getElementById('timer-toggle');
+    const tr = document.getElementById('timer-reset');
+    tt.addEventListener('click', () => {
+      if (timerId) { clearInterval(timerId); timerId = null; tt.textContent = '繼續'; }
+      else {
+        timerId = setInterval(() => {
+          seconds++;
+          td.textContent = `${String(Math.floor(seconds / 60)).padStart(2, '0')}:${String(seconds % 60).padStart(2, '0')}`;
+        }, 1000);
+        tt.textContent = '暫停';
+      }
+    });
+    tr.addEventListener('click', () => {
+      clearInterval(timerId); timerId = null; seconds = 0; td.textContent = '00:00'; tt.textContent = '開始';
+    });
+  </script>
+</body>
+</html>

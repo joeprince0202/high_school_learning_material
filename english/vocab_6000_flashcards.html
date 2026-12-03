@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高中英文｜學測 6000 單高頻互動閃卡（Flashcards）</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f3f7f6;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #dce5e3;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --primary-soft: #f0fdfa;
+      --navy: #1e3a5f;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --success: #16a34a;
+      --success-soft: #f0fdf4;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Topbar */
+    .topbar {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .topbar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-pill {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #99f6e4;
+    }
+
+    .nav-pill:hover { background: #ccfbf1; }
+
+    .mastery-info {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .mastery-info strong { color: var(--success); }
+
+    /* Main */
+    .container {
+      max-width: 820px;
+      width: 100%;
+      margin: 24px auto 48px;
+      padding: 0 20px;
+      flex: 1;
+    }
+
+    .header-box {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header-box h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      color: var(--navy);
+    }
+
+    .header-box p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Controls */
+    .controls-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cat-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+
+    .cat-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .tool-btns {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn {
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .tool-btn.active {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: #fca5a5;
+    }
+
+    /* 3D Flashcard Stage */
+    .stage {
+      perspective: 1200px;
+      margin: 0 auto 20px;
+      max-width: 640px;
+    }
+
+    .flashcard {
+      width: 100%;
+      min-height: 330px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .flashcard.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .face-front {
+      border-top: 6px solid var(--primary);
+      text-align: center;
+    }
+
+    .face-back {
+      transform: rotateY(180deg);
+      border-top: 6px solid var(--amber);
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .level-tag {
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .status-tag {
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.78rem;
+    }
+
+    .status-known { background: var(--success-soft); color: var(--success); }
+    .status-review { background: var(--danger-soft); color: var(--danger); }
+
+    .front-center {
+      margin: auto 0;
+      padding: 16px 0;
+    }
+
+    .word-main {
+      font-size: 2.45rem;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: 0.5px;
+      margin: 0 0 8px;
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+    }
+
+    .word-pos {
+      display: inline-block;
+      background: #f1f5f9;
+      color: #475569;
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .speak-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #99f6e4;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .speak-btn:hover { background: #ccfbf1; }
+
+    .flip-hint {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Back face content */
+    .back-meaning {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 8px 0 10px;
+    }
+
+    .back-colloc {
+      background: var(--amber-soft);
+      border-left: 4px solid var(--amber);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      color: #78350f;
+      margin-bottom: 12px;
+    }
+
+    .back-example {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+    }
+
+    .back-example .ex-en {
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+      color: var(--navy);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .back-example .ex-zh {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    /* Bottom Action Bar */
+    .action-bar {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-group, .rate-group {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .big-btn {
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+
+    .big-btn:hover { background: #f1f5f9; }
+
+    .big-btn.known {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: #86efac;
+    }
+    .big-btn.known:hover, .big-btn.known.active {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+
+    .big-btn.review {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: #fca5a5;
+    }
+    .big-btn.review:hover, .big-btn.review.active {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 50px 20px;
+      background: #fff;
+      border-radius: var(--radius);
+      border: 1px dashed #cbd5e1;
+      display: none;
+    }
+
+    .kbd-hint {
+      text-align: center;
+      margin-top: 18px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    kbd {
+      background: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-family: monospace;
+    }
+
+    @media (max-width: 600px) {
+      .face { padding: 20px 18px; }
+      .word-main { font-size: 1.95rem; }
+      .action-bar { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <div class="top-left">
+        <a class="nav-pill" href="../index.html">← 回首頁</a>
+        <a class="nav-pill" href="./vocab_6000_analysis.html" style="background:#fffbeb; color:#b45309; border-color:#fde68a;">6000 單分析</a>
+        <a class="nav-pill" href="./vocab_6000_practice.html" style="background:#eff6ff; color:#1e3a5f; border-color:#bfdbfe;">去做練習卷</a>
+      </div>
+      <div class="mastery-info">
+        已熟記：<strong id="known-count">0</strong> / <span id="total-count">0</span> 字
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="header-box">
+      <h1>🃏 學測 6000 單高頻互動閃卡</h1>
+      <p>精選 36 個學測最高頻 Level 3～5 核心字彙、形近字與熟詞僻義｜點卡片翻面，狀態自動存檔</p>
+    </div>
+
+    <div class="controls-panel">
+      <div class="cat-pills" id="cat-pills">
+        <button class="cat-btn active" data-cat="all" type="button">全部</button>
+        <button class="cat-btn" data-cat="verb" type="button">高頻動詞</button>
+        <button class="cat-btn" data-cat="adj" type="button">高頻形容詞</button>
+        <button class="cat-btn" data-cat="noun" type="button">高頻名詞</button>
+        <button class="cat-btn" data-cat="confuse" type="button">易混淆形近字</button>
+        <button class="cat-btn" data-cat="poly" type="button">熟詞僻義</button>
+      </div>
+      <div class="tool-btns">
+        <button class="tool-btn" id="review-only-btn" type="button">只看需複習</button>
+        <button class="tool-btn" id="shuffle-btn" type="button">🔀 洗牌</button>
+        <button class="tool-btn" id="reset-progress-btn" type="button">重設紀錄</button>
+      </div>
+    </div>
+
+    <!-- Empty state -->
+    <div class="empty-state" id="empty-state">
+      <h3 style="margin:0 0 8px; color:var(--navy);">這個分類下沒有標記為「需再複習」的單字囉！</h3>
+      <p style="margin:0 0 14px; color:var(--muted);">太棒了，請取消「只看需複習」或切換其他分類繼續練習。</p>
+      <button class="big-btn" id="show-all-from-empty" type="button">顯示全部單字</button>
+    </div>
+
+    <!-- Flashcard -->
+    <div class="stage" id="stage">
+      <div class="flashcard" id="flashcard">
+        <!-- Front -->
+        <div class="face face-front">
+          <div class="card-meta">
+            <span class="level-tag" id="card-cat-badge">高頻動詞</span>
+            <span id="card-index">1 / 36</span>
+            <span class="status-tag" id="card-status-front"></span>
+          </div>
+          <div class="front-center">
+            <div class="word-main" id="card-word">enhance</div>
+            <div><span class="word-pos" id="card-pos">v.</span></div>
+            <button class="speak-btn" id="speak-word-btn" type="button">🔊 聽單字發音</button>
+          </div>
+          <div class="flip-hint">點擊卡片或按空白鍵翻面看中文與例句 ↻</div>
+        </div>
+
+        <!-- Back -->
+        <div class="face face-back">
+          <div class="card-meta">
+            <span class="level-tag" id="card-word-small">enhance (v.)</span>
+            <button class="speak-btn" id="speak-ex-btn" type="button" style="padding:3px 10px; font-size:0.78rem;">🔊 唸例句</button>
+          </div>
+          <div>
+            <div class="back-meaning" id="card-meaning">提升、增強</div>
+            <div class="back-colloc" id="card-colloc"><strong>高頻搭配：</strong>enhance efficiency / enhance one's reputation</div>
+            <div class="back-example">
+              <div class="ex-en" id="card-ex-en">Regular practice can greatly enhance your English writing skills.</div>
+              <div class="ex-zh" id="card-ex-zh">規律的練習能大幅提升你的英文寫作能力。</div>
+            </div>
+          </div>
+          <div class="flip-hint" style="text-align:center;">再次點擊翻回正面 ↻</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls Bar -->
+    <div class="action-bar" id="action-bar">
+      <div class="nav-group">
+        <button class="big-btn" id="prev-btn" type="button">← 上一張</button>
+        <button class="big-btn" id="next-btn" type="button">下一張 →</button>
+      </div>
+      <div class="rate-group">
+        <button class="big-btn review" id="mark-review-btn" type="button">✗ 需再複習</button>
+        <button class="big-btn known" id="mark-known-btn" type="button">✓ 已熟記</button>
+      </div>
+    </div>
+
+    <div class="kbd-hint">
+      快捷鍵：<kbd>Space</kbd> 翻面　｜　<kbd>←</kbd> <kbd>→</kbd> 切換卡片　｜　<kbd>1</kbd> 需複習　<kbd>2</kbd> 已熟記
+    </div>
+  </main>
+
+  <script>
+    const DECK = [
+      // 高頻動詞
+      { id: 'enhance', cat: 'verb', catLabel: '高頻動詞 · L4', word: 'enhance', pos: 'v.', zh: '提升、增強', colloc: 'enhance efficiency / enhance the quality of life', en: 'Regular practice can greatly enhance your English writing skills.', exZh: '規律的練習能大幅提升你的英文寫作能力。' },
+      { id: 'maintain', cat: 'verb', catLabel: '高頻動詞 · L3', word: 'maintain', pos: 'v.', zh: '維持、保養；主張', colloc: 'maintain a balance / maintain concentration', en: 'It is important to maintain a healthy balance between study and rest.', exZh: '在讀書與休息之間維持健康的平衡非常重要。' },
+      { id: 'contribute', cat: 'verb', catLabel: '高頻動詞 · L3', word: 'contribute', pos: 'v.', zh: '貢獻；導致、促成（to）', colloc: 'contribute to + N / V-ing', en: 'Excessive plastic waste contributes to severe ocean pollution.', exZh: '過度的塑膠垃圾導致嚴重的海洋污染。' },
+      { id: 'eliminate', cat: 'verb', catLabel: '高頻動詞 · L4', word: 'eliminate', pos: 'v.', zh: '消除、淘汰', colloc: 'eliminate poverty / eliminate the risk', en: 'The new policy aims to eliminate single-use plastic bags.', exZh: '這項新政策旨在消除一次性塑膠袋。' },
+      { id: 'demonstrate', cat: 'verb', catLabel: '高頻動詞 · L4', word: 'demonstrate', pos: 'v.', zh: '展示、證明；示威', colloc: 'demonstrate a skill / demonstrate that...', en: 'The experiment clearly demonstrated the power of air pressure.', exZh: '這項實驗清楚地證明了大氣壓力的力量。' },
+      { id: 'indicate', cat: 'verb', catLabel: '高頻動詞 · L3', word: 'indicate', pos: 'v.', zh: '指出、顯示', colloc: 'research indicates that...', en: 'Recent surveys indicate that teenagers spend too much time online.', exZh: '最近的調查顯示青少年花太多時間上網。' },
+      { id: 'accomplish', cat: 'verb', catLabel: '高頻動詞 · L4', word: 'accomplish', pos: 'v.', zh: '完成、達成', colloc: 'accomplish a goal / mission', en: 'Through determination, she accomplished her dream of studying abroad.', exZh: '憑著決心，她完成了出國留學的夢想。' },
+      { id: 'restrict', cat: 'verb', catLabel: '高頻動詞 · L4', word: 'restrict', pos: 'v.', zh: '限制、約束', colloc: 'restrict A to B / be restricted to', en: 'Access to the laboratory is restricted to authorized staff only.', exZh: '進入實驗室僅限獲得授權的人員。' },
+      { id: 'sustain', cat: 'verb', catLabel: '高頻動詞 · L5', word: 'sustain', pos: 'v.', zh: '維持、支撐；遭受（傷害）', colloc: 'sustainable energy / sustain injuries', en: 'Clean water is necessary to sustain human life.', exZh: '乾淨的水是維持人類生命所必需的。' },
+      { id: 'persuade', cat: 'verb', catLabel: '高頻動詞 · L3', word: 'persuade', pos: 'v.', zh: '說服', colloc: 'persuade sb. to V', en: 'He managed to persuade his parents to let him join the camp.', exZh: '他設法說服父母讓他參加這個營隊。' },
+
+      // 高頻形容詞
+      { id: 'essential', cat: 'adj', catLabel: '高頻形容詞 · L3', word: 'essential', pos: 'adj.', zh: '不可或缺的、極重要的', colloc: 'be essential for / to', en: 'Adequate sleep is essential for students to stay focused in class.', exZh: '足夠的睡眠對學生在課堂上保持專注是不可或缺的。' },
+      { id: 'significant', cat: 'adj', catLabel: '高頻形容詞 · L4', word: 'significant', pos: 'adj.', zh: '重大的、顯著的', colloc: 'a significant impact / progress', en: 'Smartphone use has had a significant impact on how we communicate.', exZh: '智慧型手機的使用對我們的溝通方式產生了重大影響。' },
+      { id: 'inevitable', cat: 'adj', catLabel: '高頻形容詞 · L4', word: 'inevitable', pos: 'adj.', zh: '不可避免的', colloc: 'an inevitable consequence', en: 'With the rise of AI, some changes in our daily lives are inevitable.', exZh: '隨著 AI 的興起，我們生活中的某些改變是不可避免的。' },
+      { id: 'vulnerable', cat: 'adj', catLabel: '高頻形容詞 · L5', word: 'vulnerable', pos: 'adj.', zh: '脆弱的、易受傷害的', colloc: 'be vulnerable to + N', en: 'Coastal cities are particularly vulnerable to rising sea levels.', exZh: '沿海城市特別容易受到海平面上升的威脅。' },
+      { id: 'abundant', cat: 'adj', catLabel: '高頻形容詞 · L4', word: 'abundant', pos: 'adj.', zh: '豐富的、充裕的', colloc: 'abundant natural resources', en: 'Taiwan is famous for its abundant tropical fruits.', exZh: '台灣以豐富的熱帶水果聞名。' },
+      { id: 'adequate', cat: 'adj', catLabel: '高頻形容詞 · L4', word: 'adequate', pos: 'adj.', zh: '足夠的、適當的', colloc: 'adequate preparation / supply', en: 'Without adequate preparation, it is hard to perform well on exams.', exZh: '沒有充分的準備，很難在考試中表現出色。' },
+      { id: 'flexible', cat: 'adj', catLabel: '高頻形容詞 · L4', word: 'flexible', pos: 'adj.', zh: '有彈性的、靈活的', colloc: 'flexible schedule / approach', en: 'Many companies now offer flexible working hours to employees.', exZh: '許多公司現在提供員工彈性的工作時間。' },
+      { id: 'relevant', cat: 'adj', catLabel: '高頻形容詞 · L4', word: 'relevant', pos: 'adj.', zh: '相關的、切題的', colloc: 'be relevant to + N', en: 'Please make sure all your examples are relevant to the essay topic.', exZh: '請確保你舉的所有例子都與作文主題相關。' },
+      { id: 'severe', cat: 'adj', catLabel: '高頻形容詞 · L3', word: 'severe', pos: 'adj.', zh: '嚴重的、劇烈的', colloc: 'severe drought / severe damage', en: 'The typhoon caused severe damage to local farms.', exZh: '這場颱風對當地農田造成了嚴重損害。' },
+      { id: 'consistent', cat: 'adj', catLabel: '高頻形容詞 · L4', word: 'consistent', pos: 'adj.', zh: '一致的、持續不變的', colloc: 'be consistent with', en: 'Consistent daily effort leads to remarkable improvement.', exZh: '每天持續不斷的努力會帶來顯著的進步。' },
+
+      // 高頻名詞
+      { id: 'consequence', cat: 'noun', catLabel: '高頻名詞 · L4', word: 'consequence', pos: 'n.', zh: '後果、結果', colloc: 'as a consequence / face the consequences', en: 'Ignoring climate change will lead to serious consequences.', exZh: '忽視氣候變遷將會導致嚴重的後果。' },
+      { id: 'perspective', cat: 'noun', catLabel: '高頻名詞 · L4', word: 'perspective', pos: 'n.', zh: '觀點、角度', colloc: 'from my perspective / broader perspective', en: 'Reading novels helps us see the world from another perspective.', exZh: '閱讀小說能幫助我們從另一個角度看世界。' },
+      { id: 'strategy', cat: 'noun', catLabel: '高頻名詞 · L4', word: 'strategy', pos: 'n.', zh: '策略、計謀', colloc: 'adopt a strategy / study strategy', en: 'An effective study strategy saves time and boosts confidence.', exZh: '有效的讀書策略能節省時間並提升信心。' },
+      { id: 'obstacle', cat: 'noun', catLabel: '高頻名詞 · L4', word: 'obstacle', pos: 'n.', zh: '障礙、阻礙', colloc: 'overcome an obstacle', en: 'Lack of vocabulary was her biggest obstacle in reading English.', exZh: '缺乏字彙量是她閱讀英文時最大的障礙。' },
+      { id: 'reputation', cat: 'noun', catLabel: '高頻名詞 · L3', word: 'reputation', pos: 'n.', zh: '名聲、聲譽', colloc: 'earn / build a reputation for', en: 'The night market has earned a great reputation among tourists.', exZh: '這個夜市在觀光客間贏得了極佳的名聲。' },
+      { id: 'phenomenon', cat: 'noun', catLabel: '高頻名詞 · L4', word: 'phenomenon', pos: 'n.', zh: '現象（複數 phenomena）', colloc: 'a natural / social phenomenon', en: 'Short-video addiction has become a global phenomenon.', exZh: '短影音成癮已成為一種全球現象。' },
+      { id: 'circumstance', cat: 'noun', catLabel: '高頻名詞 · L4', word: 'circumstance', pos: 'n.', zh: '情況、環境（常複數）', colloc: 'under no circumstances（絕不，倒裝）', en: 'Under no circumstances should you give up on yourself.', exZh: '在任何情況下你都絕不應該放棄自己。' },
+
+      // 易混淆形近字
+      { id: 'adapt-adopt', cat: 'confuse', catLabel: '形近字 · L3/L4', word: 'adapt vs. adopt', pos: 'v.', zh: 'adapt 適應（to）｜adopt 採用、領養', colloc: 'adapt to a new environment / adopt a new policy', en: 'Students must adapt to high school life and adopt better study habits.', exZh: '學生必須適應高中生活並採用更好的讀書習慣。' },
+      { id: 'preserve-observe', cat: 'confuse', catLabel: '形近字 · L3/L4', word: 'preserve vs. observe', pos: 'v.', zh: 'preserve 保存｜observe 觀察、遵守', colloc: 'preserve culture / observe the traffic rules', en: 'We should preserve historic sites and observe all visitor rules.', exZh: '我們應該保存歷史古蹟並遵守所有參觀規定。' },
+      { id: 'acquire-require', cat: 'confuse', catLabel: '形近字 · L3/L4', word: 'acquire vs. require', pos: 'v.', zh: 'acquire 獲得｜require 需要、要求', colloc: 'acquire a language / require patience', en: 'Acquiring a foreign language requires daily practice and patience.', exZh: '習得一門外語需要每天的練習與耐心。' },
+      { id: 'efficient-sufficient', cat: 'confuse', catLabel: '形近字 · L4', word: 'efficient vs. sufficient', pos: 'adj.', zh: 'efficient 有效率的｜sufficient 足夠的', colloc: 'an efficient method / sufficient time', en: 'An efficient plan ensures you have sufficient time for review.', exZh: '有效率的計畫能確保你有足夠的時間複習。' },
+      { id: 'complement-compliment', cat: 'confuse', catLabel: '形近字 · L5', word: 'complement vs. compliment', pos: 'v. / n.', zh: 'complement 互補（e）｜compliment 讚美（i）', colloc: 'complement each other / pay a compliment', en: 'The sauce complements the dish, earning the chef many compliments.', exZh: '醬汁與這道菜相輔相成，為主廚贏得許多讚美。' },
+      { id: 'confirm-conform', cat: 'confuse', catLabel: '形近字 · L4/L5', word: 'confirm vs. conform', pos: 'v.', zh: 'confirm 確認｜conform 順從、符合（to）', colloc: 'confirm a booking / conform to standards', en: 'Please confirm that your report conforms to the required format.', exZh: '請確認你的報告符合規定的格式。' },
+
+      // 熟詞僻義
+      { id: 'address', cat: 'poly', catLabel: '熟詞僻義 · L2→學測', word: 'address', pos: 'v.', zh: '處理、解決；演說（不只「地址」）', colloc: 'address the issue / address the crowd', en: 'The city council met to address the severe traffic problem.', exZh: '市議會開會以處理嚴重的交通問題。' },
+      { id: 'account-for', cat: 'poly', catLabel: '熟詞僻義 · L3→學測', word: 'account for', pos: 'phr.', zh: '佔（…比例）；解釋（原因）', colloc: 'account for 40% / account for the delay', en: 'Online sales now account for nearly half of the company\'s revenue.', exZh: '線上銷售目前佔了該公司近一半的營收。' },
+      { id: 'conduct', cat: 'poly', catLabel: '熟詞僻義 · L4→學測', word: 'conduct', pos: 'v. / n.', zh: '進行、實施；行為（不只「指揮」）', colloc: 'conduct a survey / conduct an experiment', en: 'Scientists conducted a ten-year study on sleep patterns.', exZh: '科學家進行了一項長達十年的睡眠模式研究。' }
+    ];
+
+    const STORAGE_KEY = 'vocab_6000_flashcards_v1';
+    let progress = {};
+    try { progress = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+
+    let activeCat = 'all';
+    let reviewOnly = false;
+    let filtered = [...DECK];
+    let idx = 0;
+
+    const cardEl = document.getElementById('flashcard');
+    const stageEl = document.getElementById('stage');
+    const actionBarEl = document.getElementById('action-bar');
+    const emptyEl = document.getElementById('empty-state');
+
+    function saveProgress() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(progress)); } catch (e) {}
+      updateMastery();
+    }
+
+    function updateMastery() {
+      const known = DECK.filter((item) => progress[item.id] === 'known').length;
+      document.getElementById('known-count').textContent = known;
+      document.getElementById('total-count').textContent = DECK.length;
+    }
+
+    function rebuildList(keepWordId = null) {
+      filtered = DECK.filter((item) => {
+        const catOk = activeCat === 'all' || item.cat === activeCat;
+        const revOk = !reviewOnly || progress[item.id] === 'review';
+        return catOk && revOk;
+      });
+      if (keepWordId) {
+        const found = filtered.findIndex((i) => i.id === keepWordId);
+        idx = found >= 0 ? found : 0;
+      } else {
+        idx = 0;
+      }
+      renderCard();
+    }
+
+    function renderCard() {
+      cardEl.classList.remove('flipped');
+      if (filtered.length === 0) {
+        stageEl.style.display = 'none';
+        actionBarEl.style.display = 'none';
+        emptyEl.style.display = 'block';
+        return;
+      }
+      stageEl.style.display = 'block';
+      actionBarEl.style.display = 'flex';
+      emptyEl.style.display = 'none';
+
+      const item = filtered[idx];
+      document.getElementById('card-cat-badge').textContent = item.catLabel;
+      document.getElementById('card-index').textContent = `${idx + 1} / ${filtered.length}`;
+      document.getElementById('card-word').textContent = item.word;
+      document.getElementById('card-pos').textContent = item.pos;
+      document.getElementById('card-word-small').textContent = `${item.word} (${item.pos})`;
+      document.getElementById('card-meaning').textContent = item.zh;
+      document.getElementById('card-colloc').innerHTML = `<strong>高頻搭配：</strong>${item.colloc}`;
+      document.getElementById('card-ex-en').textContent = item.en;
+      document.getElementById('card-ex-zh').textContent = item.exZh;
+
+      const st = progress[item.id];
+      const stEl = document.getElementById('card-status-front');
+      stEl.className = 'status-tag';
+      if (st === 'known') {
+        stEl.textContent = '✓ 已熟記';
+        stEl.classList.add('status-known');
+      } else if (st === 'review') {
+        stEl.textContent = '✗ 需複習';
+        stEl.classList.add('status-review');
+      } else {
+        stEl.textContent = '';
+      }
+
+      document.getElementById('mark-known-btn').classList.toggle('active', st === 'known');
+      document.getElementById('mark-review-btn').classList.toggle('active', st === 'review');
+    }
+
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text.replace(' vs. ', ', '));
+      u.lang = 'en-US';
+      u.rate = 0.92;
+      window.speechSynthesis.speak(u);
+    }
+
+    cardEl.addEventListener('click', (e) => {
+      if (e.target.closest('button')) return;
+      cardEl.classList.toggle('flipped');
+    });
+
+    document.getElementById('speak-word-btn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (filtered[idx]) speakText(filtered[idx].word);
+    });
+
+    document.getElementById('speak-ex-btn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (filtered[idx]) speakText(filtered[idx].en);
+    });
+
+    document.getElementById('prev-btn').addEventListener('click', () => {
+      if (!filtered.length) return;
+      idx = (idx - 1 + filtered.length) % filtered.length;
+      renderCard();
+    });
+
+    document.getElementById('next-btn').addEventListener('click', () => {
+      if (!filtered.length) return;
+      idx = (idx + 1) % filtered.length;
+      renderCard();
+    });
+
+    document.getElementById('mark-known-btn').addEventListener('click', () => {
+      if (!filtered.length) return;
+      const item = filtered[idx];
+      progress[item.id] = progress[item.id] === 'known' ? undefined : 'known';
+      if (!progress[item.id]) delete progress[item.id];
+      saveProgress();
+      if (reviewOnly) { rebuildList(); } else { renderCard(); }
+    });
+
+    document.getElementById('mark-review-btn').addEventListener('click', () => {
+      if (!filtered.length) return;
+      const item = filtered[idx];
+      progress[item.id] = progress[item.id] === 'review' ? undefined : 'review';
+      if (!progress[item.id]) delete progress[item.id];
+      saveProgress();
+      renderCard();
+    });
+
+    document.querySelectorAll('.cat-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cat-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCat = btn.dataset.cat;
+        rebuildList();
+      });
+    });
+
+    const reviewOnlyBtn = document.getElementById('review-only-btn');
+    reviewOnlyBtn.addEventListener('click', () => {
+      reviewOnly = !reviewOnly;
+      reviewOnlyBtn.classList.toggle('active', reviewOnly);
+      rebuildList();
+    });
+
+    document.getElementById('show-all-from-empty').addEventListener('click', () => {
+      reviewOnly = false;
+      reviewOnlyBtn.classList.remove('active');
+      rebuildList();
+    });
+
+    document.getElementById('shuffle-btn').addEventListener('click', () => {
+      for (let i = filtered.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [filtered[i], filtered[j]] = [filtered[j], filtered[i]];
+      }
+      idx = 0;
+      renderCard();
+    });
+
+    document.getElementById('reset-progress-btn').addEventListener('click', () => {
+      if (confirm('確定要清除所有閃卡的熟記／複習紀錄嗎？')) {
+        progress = {};
+        saveProgress();
+        rebuildList();
+      }
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (e.code === 'Space') { e.preventDefault(); cardEl.classList.toggle('flipped'); }
+      else if (e.code === 'ArrowRight') { document.getElementById('next-btn').click(); }
+      else if (e.code === 'ArrowLeft') { document.getElementById('prev-btn').click(); }
+      else if (e.key === '1') { document.getElementById('mark-review-btn').click(); }
+      else if (e.key === '2') { document.getElementById('mark-known-btn').click(); }
+    });
+
+    updateMastery();
+    rebuildList();
+  </script>
+</body>
+</html>

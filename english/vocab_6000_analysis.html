@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>學測 6000 單（111課綱）高頻出題熱區分析</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e5e2dc;
+      --primary: #d97706;
+      --primary-dark: #b45309;
+      --primary-soft: #fffbeb;
+      --navy: #1e3a5f;
+      --navy-soft: #eff6ff;
+      --teal: #0f766e;
+      --teal-soft: #f0fdfa;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(30, 41, 59, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+    }
+
+    .topbar-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .top-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .home-link {
+      text-decoration: none;
+      color: var(--primary-dark);
+      background: var(--primary-soft);
+      border: 1px solid #fde68a;
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .home-link:hover { background: #fef3c7; }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 5px 9px;
+      border-radius: 6px;
+    }
+
+    .nav-links a:hover {
+      color: var(--navy);
+      background: var(--navy-soft);
+    }
+
+    .action-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-link {
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+    }
+
+    .btn-link.primary {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #1e3a5f 0%, #92400e 65%, #d97706 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 34px 36px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+    }
+
+    .hero p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.96rem;
+    }
+
+    /* Sections */
+    .section {
+      margin-top: 34px;
+      scroll-margin-top: 72px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--navy);
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: var(--navy);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    /* Level Heat Bar */
+    .heat-bar {
+      display: flex;
+      height: 36px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 14px 0 18px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .heat-l12 { width: 10%; background: #94a3b8; display:flex; align-items:center; justify-content:center; }
+    .heat-l34 { width: 72%; background: linear-gradient(90deg, #d97706, #ea580c); display:flex; align-items:center; justify-content:center; }
+    .heat-l5  { width: 18%; background: #7c3aed; display:flex; align-items:center; justify-content:center; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .level-box {
+      border-radius: 12px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+    }
+
+    .level-box.hot {
+      background: var(--primary-soft);
+      border-color: #fcd34d;
+    }
+
+    .level-box h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+    }
+
+    .level-box p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: #475569;
+    }
+
+    /* Word Chips */
+    .word-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(205px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .word-chip {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 13px;
+      transition: border-color 0.15s;
+    }
+
+    .word-chip:hover {
+      border-color: var(--primary);
+      background: #fffdf7;
+    }
+
+    .word-en {
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pos-tag {
+      font-size: 0.72rem;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: #e2e8f0;
+      color: #475569;
+      font-weight: 600;
+    }
+
+    .word-zh {
+      font-size: 0.88rem;
+      color: #334155;
+      margin-top: 2px;
+    }
+
+    .word-colloc {
+      font-size: 0.78rem;
+      color: var(--teal);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .search-box {
+      width: 100%;
+      max-width: 340px;
+      padding: 8px 13px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      margin-bottom: 12px;
+    }
+
+    .cta-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0fdfa 100%);
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .cta-btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #fff;
+    }
+
+    .cta-btn.practice { background: var(--navy); }
+    .cta-btn.flashcard { background: var(--teal); }
+
+    @media (max-width: 640px) {
+      .hero { padding: 24px 20px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <div class="top-left">
+        <a class="home-link" href="../index.html">← 回首頁</a>
+        <div class="nav-links">
+          <a href="#sec-heat">出題熱區</a>
+          <a href="#sec-verbs">高頻動詞</a>
+          <a href="#sec-adjs">高頻形容詞</a>
+          <a href="#sec-nouns">高頻名詞</a>
+          <a href="#sec-confuse">形近字對照</a>
+          <a href="#sec-poly">熟詞僻義</a>
+        </div>
+      </div>
+      <div class="action-links">
+        <a class="btn-link" href="./vocab_6000_flashcards.html">互動閃卡</a>
+        <a class="btn-link primary" href="./vocab_6000_practice.html">做特訓練習卷 →</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <header class="hero">
+      <span class="hero-tag">111 學年度起適用｜高中英文參考詞彙表（6000 單）攻略</span>
+      <h1>學測 6000 單「高頻出題熱區」分析指南</h1>
+      <p>不要從 A 到 Z 平均背單字！掌握大考中心 Level 3～5 的命題分布、核心搭配詞、形近字陷阱與熟詞僻義，讓高二段考與高三學測同步提分。</p>
+    </header>
+
+    <!-- 1. 出題熱區 -->
+    <section class="section" id="sec-heat">
+      <div class="section-head">
+        <span class="sec-num">1</span>
+        <h2>Level 1～5 在學測的真實出題熱區分布</h2>
+      </div>
+      <div class="card">
+        <p style="margin:0; font-size:0.93rem; color:var(--muted);">歷屆新型學測「詞彙題、綜合測驗、文意選填」正確選項落點比例示意：</p>
+        <div class="heat-bar">
+          <div class="heat-l12">L1~2</div>
+          <div class="heat-l34">⭐ Level 3～4 黃金命題核心區（約 75%～85%）</div>
+          <div class="heat-l5">L5 衝頂區</div>
+        </div>
+        <div class="grid-3">
+          <div class="level-box">
+            <h3>Level 1～2（基礎底層）</h3>
+            <p>國中至高一基礎字。詞彙選擇題極少直接考基本義，但常在克漏字與閱讀考<strong>一字多義（熟詞僻義）</strong>與片語搭配。</p>
+          </div>
+          <div class="level-box hot">
+            <h3 style="color:var(--primary-dark);">⭐ Level 3～4（必熟核心區）</h3>
+            <p>學測佔比高達 <strong>75%～85%</strong>！也是高二課本與 LiveABC 的核心字彙區，必須做到「看英文秒反應中文＋詞性＋常見搭配」。</p>
+          </div>
+          <div class="level-box" style="background:var(--purple-soft); border-color:#ddd6fe;">
+            <h3 style="color:var(--purple);">Level 5（頂標拉分區）</h3>
+            <p>約佔 15%～25%，多出現在詞彙題後段與長篇閱讀測驗，是前標（11～12 級分）衝上頂標（13～15 級分）的關鍵。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 高頻動詞 -->
+    <section class="section" id="sec-verbs">
+      <div class="section-head">
+        <span class="sec-num">2</span>
+        <h2>高頻核心動詞（詞彙題＋中譯英＋作文必殺字）</h2>
+      </div>
+      <div class="card">
+        <input class="search-box" id="word-search" type="text" placeholder="🔍 快速搜尋英文單字或中文意思..." />
+        <div class="word-grid" data-searchable>
+          <div class="word-chip"><div class="word-en">enhance <span class="pos-tag">v.</span></div><div class="word-zh">提升、增強</div><div class="word-colloc">enhance efficiency / quality</div></div>
+          <div class="word-chip"><div class="word-en">maintain <span class="pos-tag">v.</span></div><div class="word-zh">維持、保養；主張</div><div class="word-colloc">maintain a balance</div></div>
+          <div class="word-chip"><div class="word-en">preserve <span class="pos-tag">v.</span></div><div class="word-zh">保存、保護（文化／生態）</div><div class="word-colloc">preserve historic sites</div></div>
+          <div class="word-chip"><div class="word-en">sustain <span class="pos-tag">v.</span></div><div class="word-zh">維持、支撐；遭受</div><div class="word-colloc">sustainable development</div></div>
+          <div class="word-chip"><div class="word-en">contribute <span class="pos-tag">v.</span></div><div class="word-zh">貢獻；促成、導致</div><div class="word-colloc">contribute to + N / V-ing</div></div>
+          <div class="word-chip"><div class="word-en">consume <span class="pos-tag">v.</span></div><div class="word-zh">消耗、消費、吃喝</div><div class="word-colloc">consume energy / time</div></div>
+          <div class="word-chip"><div class="word-en">eliminate <span class="pos-tag">v.</span></div><div class="word-zh">消除、淘汰</div><div class="word-colloc">eliminate poverty / risk</div></div>
+          <div class="word-chip"><div class="word-en">restrict <span class="pos-tag">v.</span></div><div class="word-zh">限制、約束</div><div class="word-colloc">restrict A to B</div></div>
+          <div class="word-chip"><div class="word-en">demonstrate <span class="pos-tag">v.</span></div><div class="word-zh">展示、證明；示威</div><div class="word-colloc">demonstrate a skill</div></div>
+          <div class="word-chip"><div class="word-en">indicate <span class="pos-tag">v.</span></div><div class="word-zh">指出、顯示</div><div class="word-colloc">studies indicate that...</div></div>
+          <div class="word-chip"><div class="word-en">reveal <span class="pos-tag">v.</span></div><div class="word-zh">揭露、顯示</div><div class="word-colloc">reveal the truth</div></div>
+          <div class="word-chip"><div class="word-en">obtain / acquire <span class="pos-tag">v.</span></div><div class="word-zh">獲得、取得（知識／技能）</div><div class="word-colloc">acquire knowledge</div></div>
+          <div class="word-chip"><div class="word-en">accomplish <span class="pos-tag">v.</span></div><div class="word-zh">完成、達成</div><div class="word-colloc">accomplish a goal</div></div>
+          <div class="word-chip"><div class="word-en">resolve <span class="pos-tag">v.</span></div><div class="word-zh">解決（衝突／問題）；決心</div><div class="word-colloc">resolve a conflict</div></div>
+          <div class="word-chip"><div class="word-en">persuade <span class="pos-tag">v.</span></div><div class="word-zh">說服</div><div class="word-colloc">persuade sb. to V</div></div>
+          <div class="word-chip"><div class="word-en">occupy <span class="pos-tag">v.</span></div><div class="word-zh">佔據、佔用（時間／空間）</div><div class="word-colloc">be occupied with</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 高頻形容詞 -->
+    <section class="section" id="sec-adjs">
+      <div class="section-head">
+        <span class="sec-num">3</span>
+        <h2>高頻形容詞（詞彙題與文意選填出題率最高！）</h2>
+      </div>
+      <div class="card">
+        <div class="word-grid" data-searchable>
+          <div class="word-chip"><div class="word-en">essential / crucial <span class="pos-tag">adj.</span></div><div class="word-zh">不可或缺的、關鍵的</div><div class="word-colloc">be essential to / for</div></div>
+          <div class="word-chip"><div class="word-en">significant <span class="pos-tag">adj.</span></div><div class="word-zh">重大的、顯著的</div><div class="word-colloc">a significant impact</div></div>
+          <div class="word-chip"><div class="word-en">severe <span class="pos-tag">adj.</span></div><div class="word-zh">嚴重的、劇烈的</div><div class="word-colloc">severe damage / drought</div></div>
+          <div class="word-chip"><div class="word-en">abundant <span class="pos-tag">adj.</span></div><div class="word-zh">豐富的、充裕的</div><div class="word-colloc">abundant resources</div></div>
+          <div class="word-chip"><div class="word-en">adequate / sufficient <span class="pos-tag">adj.</span></div><div class="word-zh">足夠的、充分的</div><div class="word-colloc">adequate sleep / supply</div></div>
+          <div class="word-chip"><div class="word-en">inevitable <span class="pos-tag">adj.</span></div><div class="word-zh">不可避免的</div><div class="word-colloc">an inevitable result</div></div>
+          <div class="word-chip"><div class="word-en">efficient <span class="pos-tag">adj.</span></div><div class="word-zh">有效率的</div><div class="word-colloc">an efficient method</div></div>
+          <div class="word-chip"><div class="word-en">flexible <span class="pos-tag">adj.</span></div><div class="word-zh">有彈性的、靈活的</div><div class="word-colloc">flexible working hours</div></div>
+          <div class="word-chip"><div class="word-en">reliable <span class="pos-tag">adj.</span></div><div class="word-zh">可靠的、可信賴的</div><div class="word-colloc">a reliable source</div></div>
+          <div class="word-chip"><div class="word-en">vulnerable <span class="pos-tag">adj.</span></div><div class="word-zh">脆弱的、易受傷害的</div><div class="word-colloc">be vulnerable to + N</div></div>
+          <div class="word-chip"><div class="word-en">distinct <span class="pos-tag">adj.</span></div><div class="word-zh">明顯不同的、獨特的</div><div class="word-colloc">distinct from</div></div>
+          <div class="word-chip"><div class="word-en">relevant <span class="pos-tag">adj.</span></div><div class="word-zh">相關的、切題的</div><div class="word-colloc">be relevant to</div></div>
+          <div class="word-chip"><div class="word-en">permanent / temporary <span class="pos-tag">adj.</span></div><div class="word-zh">永久的 ／ 暫時的</div><div class="word-colloc">permanent damage</div></div>
+          <div class="word-chip"><div class="word-en">consistent <span class="pos-tag">adj.</span></div><div class="word-zh">一致的、持續的</div><div class="word-colloc">be consistent with</div></div>
+          <div class="word-chip"><div class="word-en">apparent <span class="pos-tag">adj.</span></div><div class="word-zh">明顯的、表面上的</div><div class="word-colloc">it is apparent that...</div></div>
+          <div class="word-chip"><div class="word-en">substantial <span class="pos-tag">adj.</span></div><div class="word-zh">大量的、實質的</div><div class="word-colloc">substantial progress</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 高頻抽象名詞 -->
+    <section class="section" id="sec-nouns">
+      <div class="section-head">
+        <span class="sec-num">4</span>
+        <h2>高頻抽象名詞（閱讀測驗、篇章結構、混合題關鍵字）</h2>
+      </div>
+      <div class="card">
+        <div class="word-grid" data-searchable>
+          <div class="word-chip"><div class="word-en">consequence <span class="pos-tag">n.</span></div><div class="word-zh">後果、結果</div><div class="word-colloc">as a consequence</div></div>
+          <div class="word-chip"><div class="word-en">perspective <span class="pos-tag">n.</span></div><div class="word-zh">觀點、角度</div><div class="word-colloc">from my perspective</div></div>
+          <div class="word-chip"><div class="word-en">strategy <span class="pos-tag">n.</span></div><div class="word-zh">策略、計謀</div><div class="word-colloc">marketing strategy</div></div>
+          <div class="word-chip"><div class="word-en">priority <span class="pos-tag">n.</span></div><div class="word-zh">優先事項</div><div class="word-colloc">top priority</div></div>
+          <div class="word-chip"><div class="word-en">phenomenon <span class="pos-tag">n.</span></div><div class="word-zh">現象（複數 phenomena）</div><div class="word-colloc">a social phenomenon</div></div>
+          <div class="word-chip"><div class="word-en">obstacle <span class="pos-tag">n.</span></div><div class="word-zh">障礙、阻礙</div><div class="word-colloc">overcome obstacles</div></div>
+          <div class="word-chip"><div class="word-en">reputation <span class="pos-tag">n.</span></div><div class="word-zh">名聲、聲譽</div><div class="word-colloc">earn a reputation for</div></div>
+          <div class="word-chip"><div class="word-en">capacity <span class="pos-tag">n.</span></div><div class="word-zh">容量、能力</div><div class="word-colloc">at full capacity</div></div>
+          <div class="word-chip"><div class="word-en">circumstance <span class="pos-tag">n.</span></div><div class="word-zh">情況、環境</div><div class="word-colloc">under no circumstances</div></div>
+          <div class="word-chip"><div class="word-en">diversity <span class="pos-tag">n.</span></div><div class="word-zh">多樣性</div><div class="word-colloc">cultural diversity</div></div>
+          <div class="word-chip"><div class="word-en">authority <span class="pos-tag">n.</span></div><div class="word-zh">權威；當局（複數）</div><div class="word-colloc">local authorities</div></div>
+          <div class="word-chip"><div class="word-en">revenue <span class="pos-tag">n.</span></div><div class="word-zh">收入、稅收、收益</div><div class="word-colloc">generate revenue</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 形近字對照 -->
+    <section class="section" id="sec-confuse">
+      <div class="section-head">
+        <span class="sec-num">5</span>
+        <h2>大考中心最愛的「形近字／字根家族」（幾乎年年考！）</h2>
+      </div>
+      <div class="card" style="padding:0; overflow:hidden;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:32%;">易混淆字組</th>
+              <th style="width:42%;">中文意思精準對照</th>
+              <th style="width:26%;">速記關鍵字根</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>adapt</strong> / <strong>adopt</strong></td>
+              <td>適應、改編（<code>adapt to</code>）／ 採用、領養</td>
+              <td>apt（適合）vs. opt（選擇）</td>
+            </tr>
+            <tr>
+              <td><strong>preserve</strong> / <strong>reserve</strong> / <strong>observe</strong> / <strong>deserve</strong></td>
+              <td>保存 ／ 預訂、保留 ／ 觀察、遵守 ／ 值得</td>
+              <td>pre-(預先) / re-(向後) / ob-(朝向)</td>
+            </tr>
+            <tr>
+              <td><strong>acquire</strong> / <strong>require</strong> / <strong>inquire</strong></td>
+              <td>獲得 ／ 需要、要求 ／ 詢問</td>
+              <td>ac-(獲得) / re-(要求) / in-(打聽)</td>
+            </tr>
+            <tr>
+              <td><strong>efficient</strong> / <strong>sufficient</strong></td>
+              <td>有效率的 ／ 足夠的</td>
+              <td>ef-(做出成果) vs. suf-(下方填滿)</td>
+            </tr>
+            <tr>
+              <td><strong>confirm</strong> / <strong>conform</strong></td>
+              <td>確認、證實 ／ 順從、符合（<code>conform to</code>）</td>
+              <td>firm（堅定）vs. form（形式）</td>
+            </tr>
+            <tr>
+              <td><strong>compliment</strong> / <strong>complement</strong></td>
+              <td>讚美 ／ 互補、補充</td>
+              <td>i（我喜歡被讚美）vs. e（complete 補齊）</td>
+            </tr>
+            <tr>
+              <td><strong>principal</strong> / <strong>principle</strong></td>
+              <td>主要的、校長 ／ 原則、原理</td>
+              <td>pal（校長是你的 pal 朋友）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 6. 熟詞僻義 -->
+    <section class="section" id="sec-poly">
+      <div class="section-head">
+        <span class="sec-num">6</span>
+        <h2>「熟詞僻義（一字多義）」高分暗器</h2>
+      </div>
+      <div class="card" style="padding:0; overflow:hidden;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:18%;">單字</th>
+              <th style="width:22%;">常見基本義</th>
+              <th style="width:30%;">學測高頻進階義</th>
+              <th style="width:30%;">常見例句搭配</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>address</strong></td>
+              <td>地址（n.）</td>
+              <td>處理、解決；演說（v.）</td>
+              <td><code>address the climate crisis</code></td>
+            </tr>
+            <tr>
+              <td><strong>feature</strong></td>
+              <td>特徵（n.）</td>
+              <td>以…為特色、由…主演（v.）</td>
+              <td><code>The museum features local art.</code></td>
+            </tr>
+            <tr>
+              <td><strong>conduct</strong></td>
+              <td>指揮（v.）</td>
+              <td>進行、實施；行為（n.）</td>
+              <td><code>conduct a survey / experiment</code></td>
+            </tr>
+            <tr>
+              <td><strong>account</strong></td>
+              <td>帳戶（n.）</td>
+              <td>佔（比例）、解釋（<code>account for</code>）</td>
+              <td><code>account for 30% of the total</code></td>
+            </tr>
+            <tr>
+              <td><strong>project</strong></td>
+              <td>專案（n.）</td>
+              <td>預測、估算；投射（v.）</td>
+              <td><code>sales are projected to rise</code></td>
+            </tr>
+            <tr>
+              <td><strong>spot</strong></td>
+              <td>斑點、地點（n.）</td>
+              <td>發現、注意到（v.）</td>
+              <td><code>spot a rare bird in the woods</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CTA to Practice & Flashcards -->
+    <div class="cta-box">
+      <div>
+        <h3 style="margin:0 0 4px; color:var(--navy);">看完分析，馬上進入實戰記憶與測驗！</h3>
+        <p style="margin:0; font-size:0.9rem; color:var(--muted);">先用「互動閃卡」翻牌刷熟發音與搭配，再用「特訓練習卷」檢驗詞彙與中譯英輸出。</p>
+      </div>
+      <div class="cta-btns">
+        <a class="cta-btn flashcard" href="./vocab_6000_flashcards.html">🃏 開啟互動閃卡</a>
+        <a class="cta-btn practice" href="./vocab_6000_practice.html">📝 寫高頻單字練習卷</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const searchInput = document.getElementById('word-search');
+    const chips = document.querySelectorAll('.word-chip');
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      chips.forEach((chip) => {
+        const text = chip.textContent.toLowerCase();
+        chip.style.display = !q || text.includes(q) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
