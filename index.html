@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高二學習與自我檢測中心｜互動練習卷與衝刺計畫</title>
+
+  <!-- Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --math: #2563eb;
+      --math-soft: #eff6ff;
+      --physics: #0f766e;
+      --physics-soft: #f0fdfa;
+      --english: #d97706;
+      --english-soft: #fffbeb;
+      --chemical: #7c3aed;
+      --chemical-soft: #f5f3ff;
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 10px 28px rgba(15, 23, 42, 0.11);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 52%, #0f766e 100%);
+      color: #fff;
+      padding: 46px 20px 54px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    .hero-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      margin: 0 auto;
+      max-width: 620px;
+      font-size: 0.98rem;
+      opacity: 0.9;
+    }
+
+    /* Main */
+    .container {
+      max-width: 1000px;
+      width: 100%;
+      margin: -24px auto 56px;
+      padding: 0 20px;
+      flex: 1;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .tab-btn:hover {
+      background: #f8fafc;
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      background: #0f172a;
+      color: #fff;
+      border-color: #0f172a;
+    }
+
+    .count-info {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+      gap: 20px;
+    }
+
+    .resource-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      text-decoration: none;
+      color: inherit;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .resource-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+    }
+
+    .resource-card[data-subject="math"]::before { background: var(--math); }
+    .resource-card[data-subject="physics"]::before { background: var(--physics); }
+    .resource-card[data-subject="english"]::before { background: var(--english); }
+    .resource-card[data-subject="chemical"]::before { background: var(--chemical); }
+
+    .resource-card:not(.coming-soon):hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: #cbd5e1;
+    }
+
+    .resource-card.coming-soon {
+      opacity: 0.72;
+      border-style: dashed;
+      cursor: default;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .subject-badge {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .badge-math { background: var(--math-soft); color: var(--math); }
+    .badge-physics { background: var(--physics-soft); color: var(--physics); }
+    .badge-english { background: var(--english-soft); color: var(--english); }
+    .badge-chemical { background: var(--chemical-soft); color: var(--chemical); }
+
+    .type-tag {
+      font-size: 0.76rem;
+      color: var(--muted);
+      background: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    .resource-card h2 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      color: #0f172a;
+      line-height: 1.45;
+    }
+
+    .resource-card p {
+      margin: 0 0 18px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.85rem;
+    }
+
+    .meta-text {
+      color: var(--muted);
+    }
+
+    .go-link {
+      font-weight: 700;
+      color: #0f172a;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .resource-card[data-subject="math"] .go-link { color: var(--math); }
+    .resource-card[data-subject="physics"] .go-link { color: var(--physics); }
+    .resource-card[data-subject="english"] .go-link { color: var(--english); }
+    .resource-card[data-subject="chemical"] .go-link { color: var(--chemical); }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.55rem; }
+      .hero { padding: 34px 16px 44px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="hero-pill">108 課綱｜高中二年級自主學習庫</span>
+      <h1>互動練習卷與段考衝刺中心</h1>
+      <p>收錄高二數學、物理、英文與化學的互動式自我檢測練習卷（詳解可點選展開）與段考衝刺計畫，隨時隨地打開瀏覽器即可練習。</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="filter-tabs" role="tablist" aria-label="科目篩選">
+        <button class="tab-btn active" data-filter="all" type="button">全部科目</button>
+        <button class="tab-btn" data-filter="math" type="button">數學</button>
+        <button class="tab-btn" data-filter="physics" type="button">物理</button>
+        <button class="tab-btn" data-filter="english" type="button">英文</button>
+        <button class="tab-btn" data-filter="chemical" type="button">化學</button>
+      </div>
+      <div class="count-info">顯示 <strong id="visible-count">0</strong> 項資源</div>
+    </div>
+
+    <!-- Resource Cards Grid -->
+    <div class="cards-grid" id="cards-grid">
+
+      <!-- Math: Plane Vectors -->
+      <a class="resource-card" data-subject="math" href="./math/plane_vectors_practice.html">
+        <div>
+          <div class="card-top">
+            <span class="subject-badge badge-math">數學 Math</span>
+            <span class="type-tag">互動練習卷</span>
+          </div>
+          <h2>平面向量 自我檢測練習卷</h2>
+          <p>涵蓋向量座標運算、分點公式、內積與夾角、正射影、二階行列式面積、柯西不等式、外心性質、共線定理與直線參數式。</p>
+        </div>
+        <div class="card-footer">
+          <span class="meta-text">12 題｜含隱藏詳解與診斷</span>
+          <span class="go-link">開始作答 →</span>
+        </div>
+      </a>
+
+      <!-- Physics: Newton's Laws -->
+      <a class="resource-card" data-subject="physics" href="./physics/newton_laws_practice.html">
+        <div>
+          <div class="card-top">
+            <span class="subject-badge badge-physics">物理 Physics</span>
+            <span class="type-tag">互動練習卷</span>
+          </div>
+          <h2>牛頓運動定律 自我檢測練習卷</h2>
+          <p>涵蓋作用力與反作用力、v-t 圖與 F=ma、電梯視重、靜動摩擦力、連結體、粗糙斜面、阿特伍德機、彈簧瞬時加速度與疊放木塊。</p>
+        </div>
+        <div class="card-footer">
+          <span class="meta-text">12 題｜含隱藏詳解與圖解</span>
+          <span class="go-link">開始作答 →</span>
+        </div>
+      </a>
+
+      <!-- Physics: Circular Motion -->
+      <a class="resource-card" data-subject="physics" href="./physics/circular_motion_practice.html">
+        <div>
+          <div class="card-top">
+            <span class="subject-badge badge-physics">物理 Physics</span>
+            <span class="type-tag">互動練習卷</span>
+          </div>
+          <h2>週期運動：等速圓周運動、向心力與曲率半徑、錐動擺</h2>
+          <p>涵蓋角速率與平均加速度、水平／傾斜彎道、拱橋正向力、拋體曲率半徑、單繩與雙繩錐動擺及圓錐漏斗等必考題型。</p>
+        </div>
+        <div class="card-footer">
+          <span class="meta-text">12 題｜含隱藏詳解與圖解</span>
+          <span class="go-link">開始作答 →</span>
+        </div>
+      </a>
+
+      <!-- English: Final Exam Study Plan -->
+      <a class="resource-card" data-subject="english" href="./english/english_final_study_plan.html">
+        <div>
+          <div class="card-top">
+            <span class="subject-badge badge-english">英文 English</span>
+            <span class="type-tag">衝刺計畫</span>
+          </div>
+          <h2>高二英文期末考 65 → 80 分＋學測雙軌衝刺計畫</h2>
+          <p>專為龍騰版全冊＋LiveABC 設計：包含中譯英 4 步急救法、5 秒防扣分清單、5 週可勾選打卡進度表與 6 大句型地雷。</p>
+        </div>
+        <div class="card-footer">
+          <span class="meta-text">5 週計畫｜支援進度自動存檔</span>
+          <span class="go-link">查看計畫 →</span>
+        </div>
+      </a>
+
+      <!-- Chemistry: Placeholder -->
+      <div class="resource-card coming-soon" data-subject="chemical">
+        <div>
+          <div class="card-top">
+            <span class="subject-badge badge-chemical">化學 Chemistry</span>
+            <span class="type-tag">即將上架</span>
+          </div>
+          <h2>高二化學 練習卷專區</h2>
+          <p>已預留 <code>chemical/</code> 資料夾位置，未來新增化學練習卷（如氣體定律、反應熱、化學平衡等）後即可直接加入連結。</p>
+        </div>
+        <div class="card-footer">
+          <span class="meta-text">敬請期待</span>
+          <span class="go-link">準備中</span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    高二自主學習與自我檢測中心｜託管於 GitHub Pages
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab-btn');
+    const cards = document.querySelectorAll('.resource-card');
+    const visibleCount = document.getElementById('visible-count');
+
+    function applyFilter(subject) {
+      let count = 0;
+      cards.forEach((card) => {
+        const match = subject === 'all' || card.dataset.subject === subject;
+        card.classList.toggle('hidden', !match);
+        if (match) count++;
+      });
+      visibleCount.textContent = count;
+    }
+
+    tabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabs.forEach((t) => t.classList.remove('active'));
+        btn.classList.add('active');
+        applyFilter(btn.dataset.filter);
+      });
+    });
+
+    applyFilter('all');
+  </script>
+</body>
+</html>
