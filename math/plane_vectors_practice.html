@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高二數學｜平面向量自我檢測練習卷</title>
+
+  <!-- Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for crisp math rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --success: #16a34a;
+      --success-soft: #f0fdf4;
+      --warning: #d97706;
+      --warning-soft: #fffbeb;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --accent: #0f766e;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    /* Top Sticky Toolbar */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+
+    .toolbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .timer-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .timer-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .score-pill {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .score-pill strong {
+      color: var(--text);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 960px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+
+    /* Exam Header */
+    .exam-header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #0284c7 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 32px 36px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .exam-header h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      letter-spacing: 0.5px;
+    }
+
+    .exam-header p {
+      margin: 0 0 18px;
+      opacity: 0.92;
+      font-size: 0.98rem;
+    }
+
+    .exam-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+
+    .meta-chip {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Section Header */
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 34px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: #0f172a;
+    }
+
+    .section-title span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Question Card */
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease;
+    }
+
+    .question-card.status-correct {
+      border-left: 5px solid var(--success);
+    }
+
+    .question-card.status-review {
+      border-left: 5px solid var(--danger);
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .q-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .q-num {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .badge-basic {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-mid {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .badge-hard {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .badge-topic {
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .q-points {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .q-body {
+      font-size: 1.02rem;
+      margin-bottom: 16px;
+    }
+
+    .q-body p {
+      margin: 0 0 10px;
+    }
+
+    .diagram-box {
+      display: flex;
+      justify-content: center;
+      margin: 14px 0 18px;
+      padding: 14px;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+    }
+
+    /* Options (Multiple Choice) */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      background: #fff;
+    }
+
+    .option-label:hover {
+      background: var(--primary-soft);
+      border-color: #93c5fd;
+    }
+
+    .option-label input[type="radio"] {
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    /* Fill-in & Calculation Inputs */
+    .answer-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .answer-input {
+      padding: 8px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      font-family: inherit;
+      min-width: 220px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .answer-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    .scratchpad {
+      width: 100%;
+      min-height: 92px;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      resize: vertical;
+      margin-bottom: 14px;
+      background: #fcfdff;
+    }
+
+    .scratchpad:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    /* Solution Toggle Area */
+    .q-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .toggle-sol-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 7px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .toggle-sol-btn:hover {
+      background: #dbeafe;
+    }
+
+    .toggle-sol-btn[aria-expanded="true"] {
+      background: #e2e8f0;
+      color: #334155;
+      border-color: #cbd5e1;
+    }
+
+    /* Solution Box (Hidden by default) */
+    .solution-box {
+      display: none;
+      margin-top: 16px;
+      padding: 18px 20px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .solution-box.open {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sol-answer {
+      display: inline-block;
+      background: #ccfbf1;
+      color: #115e59;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    .sol-steps {
+      font-size: 0.96rem;
+      color: #334155;
+    }
+
+    .sol-steps p {
+      margin: 0 0 8px;
+    }
+
+    .sol-tip {
+      margin-top: 12px;
+      padding: 10px 14px;
+      background: var(--warning-soft);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #92400e;
+    }
+
+    /* Self-check buttons inside solution */
+    .self-check-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+      flex-wrap: wrap;
+    }
+
+    .self-check-label {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .check-btn {
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+
+    .check-btn.correct:hover,
+    .check-btn.correct.active {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+
+    .check-btn.review:hover,
+    .check-btn.review.active {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    /* Summary Diagnostic Card */
+    .summary-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      margin-top: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: #0f172a;
+    }
+
+    .summary-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .stat-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .stat-box .stat-val {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .stat-box .stat-label {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .review-list {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--danger-soft);
+      border-radius: 10px;
+      color: #991b1b;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .review-list.has-items {
+      display: block;
+    }
+
+    .all-good-msg {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--success-soft);
+      border-radius: 10px;
+      color: #166534;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .all-good-msg.show {
+      display: block;
+    }
+
+    /* Print Styles */
+    @media print {
+      .toolbar, .toggle-sol-btn, .self-check-bar, .summary-card {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+      }
+      .question-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      .exam-header {
+        background: #1e3a8a !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .exam-header {
+        padding: 22px 20px;
+      }
+      .question-card {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Toolbar -->
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="toolbar-left">
+        <div class="timer-box">
+          <span>計時：<span id="timer-display">00:00</span></span>
+          <button class="timer-btn" id="timer-toggle" type="button">開始</button>
+          <button class="timer-btn" id="timer-reset" type="button" style="background:#64748b;">重設</button>
+        </div>
+        <div class="score-pill">
+          已核對：<strong id="checked-count">0</strong> / 12 題｜預估得分：<strong id="current-score">0</strong> / 100
+        </div>
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn" id="expand-all-btn" type="button">全部展開詳解</button>
+        <button class="btn" id="collapse-all-btn" type="button">全部隱藏詳解</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">列印練習卷</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Exam Header -->
+    <header class="exam-header">
+      <h1>高二數學｜平面向量 自我檢測練習卷</h1>
+      <p>適用範圍：108 課綱高中二年級「平面向量」全單元（座標運算、分點公式、線性組合、內積、正射影、柯西不等式、直線法向量與參數式）。</p>
+      <div class="exam-meta">
+        <span class="meta-chip">共 12 題｜滿分 100 分</span>
+        <span class="meta-chip">建議作答時間：50 分鐘</span>
+        <span class="meta-chip">作答後可逐題展開詳解並標記自我診斷</span>
+      </div>
+    </header>
+
+    <!-- ==================== 第一部分：單選題 ==================== -->
+    <div class="section-title">
+      <h2>第一部分：單選題</h2>
+      <span>共 4 題，每題 6 分，計 24 分</span>
+    </div>
+
+    <!-- Q1 -->
+    <article class="question-card" data-qid="1" data-points="6" data-topic="向量座標與相等">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 1 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">向量座標運算</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>已知坐標平面上三點 $A(1, -2)$、$B(4, 2)$、$C(-2, 6)$。若點 $D$ 滿足 $\overrightarrow{AB} = \overrightarrow{DC}$，則點 $D$ 的坐標為何？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q1" value="A" /> (A) $(1, 10)$</label>
+        <label class="option-label"><input type="radio" name="q1" value="B" /> (B) $(-5, 2)$</label>
+        <label class="option-label"><input type="radio" name="q1" value="C" /> (C) $(5, -2)$</label>
+        <label class="option-label"><input type="radio" name="q1" value="D" /> (D) $(-1, 2)$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) $(-5, 2)$</div>
+        <div class="sol-steps">
+          <p>設 $D$ 點坐標為 $(x, y)$。</p>
+          <p>1. 計算 $\overrightarrow{AB} = (4 - 1,\; 2 - (-2)) = (3, 4)$。</p>
+          <p>2. 計算 $\overrightarrow{DC} = (-2 - x,\; 6 - y)$。</p>
+          <p>3. 因為 $\overrightarrow{AB} = \overrightarrow{DC}$，故對應分量相等：
+            $$-2 - x = 3 \implies x = -5$$
+            $$6 - y = 4 \implies y = 2$$
+          </p>
+          <p>因此，點 $D$ 的坐標為 $(-5, 2)$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>向量座標一律是「終點減起點」，注意 $\overrightarrow{DC}$ 是 $C - D$ 而非 $D - C$！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q2 -->
+    <article class="question-card" data-qid="2" data-points="6" data-topic="內積與兩向量夾角">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 2 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">內積與夾角</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>已知兩向量 $\vec{a} = (1, \sqrt{3})$、$\vec{b} = (-2, 2\sqrt{3})$，則 $\vec{a}$ 與 $\vec{b}$ 的夾角 $\theta$ 為何？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q2" value="A" /> (A) $30^\circ$</label>
+        <label class="option-label"><input type="radio" name="q2" value="B" /> (B) $45^\circ$</label>
+        <label class="option-label"><input type="radio" name="q2" value="C" /> (C) $60^\circ$</label>
+        <label class="option-label"><input type="radio" name="q2" value="D" /> (D) $120^\circ$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(C) $60^\circ$</div>
+        <div class="sol-steps">
+          <p>利用內積夾角公式 $\cos\theta = \dfrac{\vec{a} \cdot \vec{b}}{|\vec{a}||\vec{b}|}$：</p>
+          <p>1. $\vec{a} \cdot \vec{b} = 1 \times (-2) + \sqrt{3} \times 2\sqrt{3} = -2 + 6 = 4$。</p>
+          <p>2. $|\vec{a}| = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{4} = 2$。</p>
+          <p>3. $|\vec{b}| = \sqrt{(-2)^2 + (2\sqrt{3})^2} = \sqrt{4 + 12} = 4$。</p>
+          <p>4. 代入公式得 $\cos\theta = \dfrac{4}{2 \times 4} = \dfrac{1}{2}$。</p>
+          <p>因為 $0^\circ \le \theta \le 180^\circ$，故 $\theta = 60^\circ$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>兩向量的夾角範圍規定在 $0^\circ \le \theta \le 180^\circ$，因此由 $\cos\theta$ 的值可唯一決定夾角大小。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q3 -->
+    <article class="question-card" data-qid="3" data-points="6" data-topic="向量垂直與內積性質">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 3 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">垂直條件</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>設向量 $\vec{u} = (k, 2)$、$\vec{v} = (3, k - 5)$。若 $(\vec{u} + \vec{v}) \perp (\vec{u} - \vec{v})$，則實數 $k$ 的值為何？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q3" value="A" /> (A) $2$</label>
+        <label class="option-label"><input type="radio" name="q3" value="B" /> (B) $3$</label>
+        <label class="option-label"><input type="radio" name="q3" value="C" /> (C) $4$</label>
+        <label class="option-label"><input type="radio" name="q3" value="D" /> (D) $5$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) $3$</div>
+        <div class="sol-steps">
+          <p>因為 $(\vec{u} + \vec{v}) \perp (\vec{u} - \vec{v})$，所以兩向量內積為 $0$：</p>
+          <p>$$(\vec{u} + \vec{v}) \cdot (\vec{u} - \vec{v}) = 0 \implies |\vec{u}|^2 - |\vec{v}|^2 = 0 \implies |\vec{u}|^2 = |\vec{v}|^2$$</p>
+          <p>代入分量長度平方：</p>
+          <p>$$k^2 + 2^2 = 3^2 + (k - 5)^2$$</p>
+          <p>$$k^2 + 4 = 9 + k^2 - 10k + 25 \implies 10k = 30 \implies k = 3$$</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>幾何上，平行四邊形的對角線 $\vec{u}+\vec{v}$ 與 $\vec{u}-\vec{v}$ 互相垂直，代表此圖形為「菱形」，即兩鄰邊等長 $|\vec{u}| = |\vec{v}|$！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q4 -->
+    <article class="question-card" data-qid="4" data-points="6" data-topic="分點公式與線性組合">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 4 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">分點公式</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>在 $\triangle ABC$ 中，點 $P$ 在邊 $\overline{BC}$ 上，且 $\overline{BP} : \overline{PC} = 2 : 3$。若 $Q$ 為線段 $\overline{AP}$ 的中點，且 $\overrightarrow{AQ} = x\overrightarrow{AB} + y\overrightarrow{AC}$，則 $x - y$ 的值為何？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q4" value="A" /> (A) $-\dfrac{1}{5}$</label>
+        <label class="option-label"><input type="radio" name="q4" value="B" /> (B) $-\dfrac{1}{10}$</label>
+        <label class="option-label"><input type="radio" name="q4" value="C" /> (C) $\dfrac{1}{10}$</label>
+        <label class="option-label"><input type="radio" name="q4" value="D" /> (D) $\dfrac{1}{5}$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(C) $\dfrac{1}{10}$</div>
+        <div class="sol-steps">
+          <p>1. 由內分點公式，因為 $\overline{BP} : \overline{PC} = 2 : 3$，所以：
+            $$\overrightarrow{AP} = \frac{3}{2+3}\overrightarrow{AB} + \frac{2}{2+3}\overrightarrow{AC} = \frac{3}{5}\overrightarrow{AB} + \frac{2}{5}\overrightarrow{AC}$$
+          </p>
+          <p>2. 又 $Q$ 為 $\overline{AP}$ 中點，故 $\overrightarrow{AQ} = \dfrac{1}{2}\overrightarrow{AP}$：
+            $$\overrightarrow{AQ} = \frac{1}{2}\left(\frac{3}{5}\overrightarrow{AB} + \frac{2}{5}\overrightarrow{AC}\right) = \frac{3}{10}\overrightarrow{AB} + \frac{2}{10}\overrightarrow{AC}$$
+          </p>
+          <p>3. 比較係數得 $x = \dfrac{3}{10}$、$y = \dfrac{2}{10}$，因此 $x - y = \dfrac{3}{10} - \dfrac{2}{10} = \dfrac{1}{10}$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>內分點公式口訣「交叉相乘除以比例和」，$\overline{BP}:\overline{PC} = m:n$ 時，$\overrightarrow{AB}$ 配的是對面的比例 $n$。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第二部分：填充題 ==================== -->
+    <div class="section-title">
+      <h2>第二部分：填充題</h2>
+      <span>共 5 題，每題 8 分，計 40 分</span>
+    </div>
+
+    <!-- Q5 -->
+    <article class="question-card" data-qid="5" data-points="8" data-topic="向量長度與內積展開">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 5 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">內積展開求長度</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>已知 $|\vec{a}| = 3$，$|\vec{b}| = 4$，且 $\vec{a}$ 與 $\vec{b}$ 的夾角為 $120^\circ$，則 $|2\vec{a} + \vec{b}| =$ __________。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>你的答案：</label>
+        <input class="answer-input" type="text" placeholder="請輸入答案（例如 2√7）" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$2\sqrt{7}$</div>
+        <div class="sol-steps">
+          <p>1. 先求內積 $\vec{a} \cdot \vec{b} = |\vec{a}||\vec{b}|\cos 120^\circ = 3 \times 4 \times \left(-\dfrac{1}{2}\right) = -6$。</p>
+          <p>2. 利用「長度平方等於自己與自己的內積」展開：
+            $$|2\vec{a} + \vec{b}|^2 = (2\vec{a} + \vec{b}) \cdot (2\vec{a} + \vec{b}) = 4|\vec{a}|^2 + 4(\vec{a} \cdot \vec{b}) + |\vec{b}|^2$$
+          </p>
+          <p>3. 代入數值：
+            $$|2\vec{a} + \vec{b}|^2 = 4(3^2) + 4(-6) + 4^2 = 36 - 24 + 16 = 28$$
+          </p>
+          <p>4. 開根號得 $|2\vec{a} + \vec{b}| = \sqrt{28} = 2\sqrt{7}$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>看到向量線性組合的絕對值（長度），第一反應就是「先平方再展開」，最後記得開根號並化簡！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q6 -->
+    <article class="question-card" data-qid="6" data-points="8" data-topic="正射影向量">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 6 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">正射影</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>設向量 $\vec{a} = (3, 4)$、$\vec{b} = (2, -1)$，則 $\vec{a}$ 在 $\vec{b}$ 方向上的正射影向量為 __________。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>你的答案：</label>
+        <input class="answer-input" type="text" placeholder="請輸入向量坐標 (x, y)" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$\left(\dfrac{4}{5},\; -\dfrac{2}{5}\right)$</div>
+        <div class="sol-steps">
+          <p>$\vec{a}$ 在 $\vec{b}$ 上的正射影公式為：$\dfrac{\vec{a} \cdot \vec{b}}{|\vec{b}|^2}\,\vec{b}$。</p>
+          <p>1. 計算內積：$\vec{a} \cdot \vec{b} = 3(2) + 4(-1) = 6 - 4 = 2$。</p>
+          <p>2. 計算 $|\vec{b}|^2 = 2^2 + (-1)^2 = 5$。</p>
+          <p>3. 代入公式：
+            $$\frac{2}{5}(2, -1) = \left(\frac{4}{5},\; -\frac{2}{5}\right)$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>「誰在誰上」很容易搞混！投影在 $\vec{b}$ 上，結果一定是 $\vec{b}$ 的倍數，且分母是 $|\vec{b}|^2$。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q7 -->
+    <article class="question-card" data-qid="7" data-points="8" data-topic="二階行列式與三角形面積">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 7 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">三角形面積</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>已知 $\triangle ABC$ 的三個頂點坐標分別為 $A(1, 2)$、$B(4, 3)$、$C(2, 6)$，則 $\triangle ABC$ 的面積為 __________。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>你的答案：</label>
+        <input class="answer-input" type="text" placeholder="請輸入面積值" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$\dfrac{11}{2}$（或 $5.5$）</div>
+        <div class="sol-steps">
+          <p>1. 以 $A$ 為共同起點，求出兩邊向量：
+            $$\overrightarrow{AB} = (4 - 1,\; 3 - 2) = (3, 1)$$
+            $$\overrightarrow{AC} = (2 - 1,\; 6 - 2) = (1, 4)$$
+          </p>
+          <p>2. 利用二階行列式面積公式：
+            $$\triangle ABC = \frac{1}{2}\left|\begin{vmatrix} 3 & 1 \\ 1 & 4 \end{vmatrix}\right| = \frac{1}{2}|3 \times 4 - 1 \times 1| = \frac{11}{2}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>平行四邊形面積是行列式的絕對值，三角形面積別忘了乘上 $\dfrac{1}{2}$！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q8 -->
+    <article class="question-card" data-qid="8" data-points="8" data-topic="柯西不等式與極值">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 8 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">柯西不等式</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>已知實數 $x, y$ 滿足 $x^2 + y^2 = 25$，則 $3x + 4y$ 的最大值為 __________，此時數對 $(x, y) =$ __________。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>最大值：</label>
+        <input class="answer-input" type="text" style="min-width:120px;" placeholder="例如 25" />
+        <label>此時 $(x, y)$：</label>
+        <input class="answer-input" type="text" style="min-width:140px;" placeholder="例如 (3, 4)" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：最大值為 $25$；此時 $(x, y) = (3, 4)$</div>
+        <div class="sol-steps">
+          <p>1. 由柯西不等式，取 $\vec{u} = (x, y)$、$\vec{v} = (3, 4)$：
+            $$(x^2 + y^2)(3^2 + 4^2) \ge (3x + 4y)^2$$
+          </p>
+          <p>2. 代入 $x^2 + y^2 = 25$：
+            $$25 \times 25 \ge (3x + 4y)^2 \implies -25 \le 3x + 4y \le 25$$
+            故最大值為 $25$。
+          </p>
+          <p>3. 等號成立時，$\vec{u} \parallel \vec{v}$ 且同向（因內積為正），即 $\dfrac{x}{3} = \dfrac{y}{4} = t\;(t > 0)$：
+            $$(3t)^2 + (4t)^2 = 25 \implies 25t^2 = 25 \implies t = 1$$
+            因此 $(x, y) = (3, 4)$。
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>求「等號成立條件」時，一定要檢查 $t$ 的正負號（最大值同向取正，最小值反向取負）。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q9 -->
+    <article class="question-card" data-qid="9" data-points="8" data-topic="直線法向量與距離公式">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 9 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">法向量與距離</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>已知兩平行直線 $L_1: 3x - 4y + 5 = 0$ 與 $L_2: 3x - 4y - 10 = 0$，則 $L_1$ 與 $L_2$ 之間的距離為 __________；又若直線 $L_3$ 通過點 $P(2, 1)$ 且與 $L_1$ 垂直，則 $L_3$ 的方程式為 __________。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>距離：</label>
+        <input class="answer-input" type="text" style="min-width:100px;" placeholder="距離" />
+        <label>$L_3$ 方程式：</label>
+        <input class="answer-input" type="text" style="min-width:180px;" placeholder="ax + by + c = 0" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：距離為 $3$；$L_3: 4x + 3y - 11 = 0$</div>
+        <div class="sol-steps">
+          <p>1. 兩平行線距離公式（$x, y$ 係數已相同）：
+            $$d(L_1, L_2) = \frac{|5 - (-10)|}{\sqrt{3^2 + (-4)^2}} = \frac{15}{5} = 3$$
+          </p>
+          <p>2. $L_1$ 的法向量為 $\vec{n}_1 = (3, -4)$。因為 $L_3 \perp L_1$，可取 $L_3$ 的法向量為 $\vec{n}_3 = (4, 3)$（滿足 $\vec{n}_1 \cdot \vec{n}_3 = 0$）。</p>
+          <p>3. 設 $L_3: 4x + 3y = k$，代入點 $P(2, 1)$：
+            $$4(2) + 3(1) = 11 \implies L_3: 4x + 3y - 11 = 0$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>與 $ax + by + c = 0$ 垂直的直線，直接將係數「互換、其一變號」設為 $bx - ay = k$ 最快！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第三部分：計算與素養應用題 ==================== -->
+    <div class="section-title">
+      <h2>第三部分：計算與素養應用題</h2>
+      <span>共 3 題，每題 12 分，計 36 分</span>
+    </div>
+
+    <!-- Q10 -->
+    <article class="question-card" data-qid="10" data-points="12" data-topic="三角形外心與內積">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 10 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">外心與內積</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>在 $\triangle ABC$ 中，已知 $\overline{AB} = 4$，$\overline{AC} = 6$，$\angle A = 60^\circ$，設 $O$ 為 $\triangle ABC$ 的外心。</p>
+        <p>(1) 求 $\overrightarrow{AO} \cdot \overrightarrow{AB}$ 與 $\overrightarrow{AO} \cdot \overrightarrow{AC}$ 的值。（6 分）</p>
+        <p>(2) 若 $\overrightarrow{AO} = x\overrightarrow{AB} + y\overrightarrow{AC}$，求實數 $x, y$ 的值。（6 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $\overrightarrow{AO} \cdot \overrightarrow{AB} = 8$，$\overrightarrow{AO} \cdot \overrightarrow{AC} = 18$；(2) $x = \dfrac{1}{6}$，$y = \dfrac{4}{9}$</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 因為 $O$ 為外心，過 $O$ 對 $\overline{AB}$ 作垂線必平分 $\overline{AB}$，故 $\overrightarrow{AO}$ 在 $\overrightarrow{AB}$ 上的正射影為 $\dfrac{1}{2}\overrightarrow{AB}$。</p>
+          <p>由內積幾何意義得：
+            $$\overrightarrow{AO} \cdot \overrightarrow{AB} = \frac{1}{2}|\overrightarrow{AB}|^2 = \frac{1}{2}(4^2) = 8$$
+            $$\overrightarrow{AO} \cdot \overrightarrow{AC} = \frac{1}{2}|\overrightarrow{AC}|^2 = \frac{1}{2}(6^2) = 18$$
+          </p>
+          <p><strong>(2)</strong> 先求 $\overrightarrow{AB} \cdot \overrightarrow{AC} = 4 \times 6 \times \cos 60^\circ = 12$。</p>
+          <p>將 $\overrightarrow{AO} = x\overrightarrow{AB} + y\overrightarrow{AC}$ 兩邊分別與 $\overrightarrow{AB}$、$\overrightarrow{AC}$ 作內積：
+            $$\begin{cases} \overrightarrow{AO} \cdot \overrightarrow{AB} = x|\overrightarrow{AB}|^2 + y(\overrightarrow{AC} \cdot \overrightarrow{AB}) \\ \overrightarrow{AO} \cdot \overrightarrow{AC} = x(\overrightarrow{AB} \cdot \overrightarrow{AC}) + y|\overrightarrow{AC}|^2 \end{cases} \implies \begin{cases} 16x + 12y = 8 \\ 12x + 36y = 18 \end{cases}$$
+          </p>
+          <p>化簡聯立方程式得：
+            $$\begin{cases} 4x + 3y = 2 \quad \cdots (i) \\ 2x + 6y = 3 \quad \cdots (ii) \end{cases}$$
+          </p>
+          <p>由 $2 \times (i) - (ii)$ 得 $6x = 1 \implies x = \dfrac{1}{6}$，代回 $(i)$ 得 $y = \dfrac{4}{9}$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>外心向量考題的必殺技就是 $\overrightarrow{AO} \cdot \overrightarrow{AB} = \dfrac{1}{2}|\overrightarrow{AB}|^2$，搭配對兩邊向量作內積解聯立，幾乎百試百靈！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q11 -->
+    <article class="question-card" data-qid="11" data-points="12" data-topic="三點共線定理與面積比">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 11 題</span>
+          <span class="badge badge-hard">挑戰</span>
+          <span class="badge badge-topic">共線定理與面積比</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>如圖，在 $\triangle ABC$ 中，點 $D$ 在 $\overline{AB}$ 上且 $\overline{AD} : \overline{DB} = 1 : 2$，點 $E$ 在 $\overline{AC}$ 上且 $\overline{AE} : \overline{EC} = 3 : 2$。設線段 $\overline{BE}$ 與 $\overline{CD}$ 交於點 $P$。</p>
+        <div class="diagram-box">
+          <svg width="300" height="210" viewBox="0 0 300 210" aria-label="三角形ABC與交點P示意圖">
+            <!-- Triangle ABC: A(130, 22), B(40, 185), C(260, 185) -->
+            <!-- D on AB (1:2): (100, 76.3) -->
+            <!-- E on AC (3:2): (208, 119.8) -->
+            <!-- P = 1/6 B + 1/2 C + 1/3 A = (180, 130.7) approx -->
+            <polygon points="130,22 40,185 260,185" fill="#eff6ff" stroke="#1e293b" stroke-width="2" />
+            <!-- Segment BE -->
+            <line x1="40" y1="185" x2="208" y2="119.8" stroke="#2563eb" stroke-width="1.8" />
+            <!-- Segment CD -->
+            <line x1="260" y1="185" x2="100" y2="76.3" stroke="#0f766e" stroke-width="1.8" />
+            <!-- Points -->
+            <circle cx="130" cy="22" r="3.5" fill="#1e293b" />
+            <circle cx="40" cy="185" r="3.5" fill="#1e293b" />
+            <circle cx="260" cy="185" r="3.5" fill="#1e293b" />
+            <circle cx="100" cy="76.3" r="4" fill="#0f766e" />
+            <circle cx="208" cy="119.8" r="4" fill="#2563eb" />
+            <circle cx="180" cy="130.7" r="4.5" fill="#dc2626" />
+            <!-- Labels -->
+            <text x="125" y="15" font-size="14" font-weight="700" fill="#1e293b">A</text>
+            <text x="23" y="192" font-size="14" font-weight="700" fill="#1e293b">B</text>
+            <text x="267" y="192" font-size="14" font-weight="700" fill="#1e293b">C</text>
+            <text x="80" y="74" font-size="14" font-weight="700" fill="#0f766e">D</text>
+            <text x="216" y="118" font-size="14" font-weight="700" fill="#2563eb">E</text>
+            <text x="184" y="122" font-size="14" font-weight="700" fill="#dc2626">P</text>
+          </svg>
+        </div>
+        <p>(1) 若 $\overrightarrow{AP} = x\overrightarrow{AB} + y\overrightarrow{AC}$，求數對 $(x, y)$。（8 分）</p>
+        <p>(2) 求面積比 $\triangle PBC : \triangle ABC$。（4 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $(x, y) = \left(\dfrac{1}{6},\; \dfrac{1}{2}\right)$；(2) $1 : 3$</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 由邊長比例可得：
+            $$\overrightarrow{AD} = \frac{1}{3}\overrightarrow{AB} \implies \overrightarrow{AB} = 3\overrightarrow{AD}$$
+            $$\overrightarrow{AE} = \frac{3}{5}\overrightarrow{AC} \implies \overrightarrow{AC} = \frac{5}{3}\overrightarrow{AE}$$
+          </p>
+          <p>利用「三點共線，係數和為 $1$」列式：</p>
+          <p>• 因為 $B, P, E$ 三點共線，將 $\overrightarrow{AP}$ 改寫為 $\overrightarrow{AB}$ 與 $\overrightarrow{AE}$ 的線性組合：
+            $$\overrightarrow{AP} = x\overrightarrow{AB} + \frac{5}{3}y\overrightarrow{AE} \implies x + \frac{5}{3}y = 1 \quad \cdots (i)$$
+          </p>
+          <p>• 因為 $C, P, D$ 三點共線，將 $\overrightarrow{AP}$ 改寫為 $\overrightarrow{AD}$ 與 $\overrightarrow{AC}$ 的線性組合：
+            $$\overrightarrow{AP} = 3x\overrightarrow{AD} + y\overrightarrow{AC} \implies 3x + y = 1 \quad \cdots (ii)$$
+          </p>
+          <p>由 $(ii)$ 得 $y = 1 - 3x$，代入 $(i)$：
+            $$x + \frac{5}{3}(1 - 3x) = 1 \implies 3x + 5 - 15x = 3 \implies 12x = 2 \implies x = \frac{1}{6}$$
+            代回得 $y = 1 - 3\left(\dfrac{1}{6}\right) = \dfrac{1}{2}$。
+          </p>
+          <p><strong>(2)</strong> 延長 $\overline{AP}$ 交 $\overline{BC}$ 於 $F$，則：
+            $$\overrightarrow{AP} = \frac{1}{6}\overrightarrow{AB} + \frac{1}{2}\overrightarrow{AC} = \frac{2}{3}\left(\frac{1}{4}\overrightarrow{AB} + \frac{3}{4}\overrightarrow{AC}\right) = \frac{2}{3}\overrightarrow{AF}$$
+            故 $\overline{AP} : \overline{PF} = 2 : 1$，因此：
+            $$\frac{\triangle PBC}{\triangle ABC} = \frac{\overline{PF}}{\overline{AF}} = \frac{1}{3} \implies 1 : 3$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>當 $\overrightarrow{AP} = x\overrightarrow{AB} + y\overrightarrow{AC}$ 且 $P$ 在三角形內部時，面積比滿足 $\triangle PBC : \triangle PCA : \triangle PAB = (1 - x - y) : x : y$，非常好用！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q12 -->
+    <article class="question-card" data-qid="12" data-points="12" data-topic="直線參數式與點到直線距離">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 12 題</span>
+          <span class="badge badge-hard">素養應用</span>
+          <span class="badge badge-topic">直線參數式與距離</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>一艘無人偵測船在坐標平面海域中以等速度直線航行。在時間 $t = 0$（小時）時，船位於 $A(-2, 1)$；在時間 $t = 2$（小時）時，船位於 $B(4, 9)$。海域中有一座燈塔位於 $C(7, 3)$，其雷達偵測半徑為 $5$ 單位。</p>
+        <p>(1) 寫出無人船在時間 $t$（小時）時的位置坐標（直線參數式），並求其航行速率（單位/小時）。（4 分）</p>
+        <p>(2) 無人船在航行過程中，距離燈塔 $C$ 最近時的時間 $t$ 為何？此最近距離為何？（6 分）</p>
+        <p>(3) 承 (2)，請問無人船是否會進入燈塔的雷達偵測範圍內？請說明理由。（2 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $(-2 + 3t,\; 1 + 4t)$，速率為 $5$；(2) $t = 1.4$ 小時，最近距離為 $6$；(3) 不會</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> $2$ 小時的位移向量為 $\overrightarrow{AB} = (4 - (-2),\; 9 - 1) = (6, 8)$。</p>
+          <p>故速度向量（每小時位移）為 $\vec{v} = \dfrac{1}{2}\overrightarrow{AB} = (3, 4)$。</p>
+          <p>• 時間 $t$ 時的位置參數式為：$P(t) = (-2 + 3t,\; 1 + 4t)$（$t \ge 0$）。</p>
+          <p>• 航行速率為 $|\vec{v}| = \sqrt{3^2 + 4^2} = 5$（單位/小時）。</p>
+          <p><strong>(2)</strong> 燈塔到船的向量為 $\overrightarrow{CP} = (-2 + 3t - 7,\; 1 + 4t - 3) = (3t - 9,\; 4t - 2)$。</p>
+          <p>當距離最近時，$\overrightarrow{CP} \perp \vec{v}$，故內積為 $0$：
+            $$(3t - 9)(3) + (4t - 2)(4) = 0 \implies 9t - 27 + 16t - 8 = 0 \implies 25t = 35 \implies t = \frac{7}{5} = 1.4\text{（小時）}$$
+          </p>
+          <p>代入 $t = 1.4$ 得 $\overrightarrow{CP} = (4.2 - 9,\; 5.6 - 2) = (-4.8,\; 3.6)$，故最近距離為：
+            $$|\overrightarrow{CP}| = \sqrt{(-4.8)^2 + 3.6^2} = 1.2 \times \sqrt{(-4)^2 + 3^2} = 1.2 \times 5 = 6$$
+          </p>
+          <p>（另解：可先求直線 $AB$ 方程式 $4x - 3y + 11 = 0$，再用點到直線距離公式 $d = \dfrac{|4(7) - 3(3) + 11|}{\sqrt{4^2 + (-3)^2}} = \dfrac{30}{5} = 6$。）</p>
+          <p><strong>(3)</strong> 因為無人船與燈塔的最近距離為 $6$，大於雷達偵測半徑 $5$，所以<strong>不會</strong>進入雷達偵測範圍內。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>利用參數式搭配「垂直內積為 $0$」可直接同時解出「最近時間 $t$」與「垂足坐標」，是處理運動軌跡題的高效工具！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 自我診斷報告 ==================== -->
+    <section class="summary-card" id="summary-section">
+      <h3>📊 學習狀況自我診斷</h3>
+      <p style="margin:0; color:var(--muted); font-size:0.92rem;">
+        作答完畢並展開各題詳解後，點選每題下方的「我答對了 ✓」或「觀念還不熟 ✗」，系統會自動整理你的得分與需要加強的單元。
+      </p>
+      <div class="summary-stats">
+        <div class="stat-box">
+          <div class="stat-val" id="sum-score">0</div>
+          <div class="stat-label">預估得分（滿分 100）</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="sum-correct" style="color:var(--success);">0</div>
+          <div class="stat-label">已掌握題數</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="sum-review" style="color:var(--danger);">0</div>
+          <div class="stat-label">建議複習題數</div>
+        </div>
+      </div>
+
+      <div class="review-list" id="review-list">
+        <strong>建議優先複習的觀念：</strong>
+        <ul id="review-topics" style="margin:8px 0 0; padding-left:20px;"></ul>
+      </div>
+
+      <div class="all-good-msg" id="all-good-msg">
+        🎉 太棒了！你已完成全部 12 題的檢核，且每個觀念都掌握得非常穩固，平面向量這章已經準備充分囉！
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // 1. Toggle individual solutions
+    document.querySelectorAll('.toggle-sol-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const solBox = card.querySelector('.solution-box');
+        const isOpen = solBox.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen);
+        btn.textContent = isOpen ? '隱藏詳解 ▲' : '查看詳解 ▼';
+      });
+    });
+
+    // 2. Expand / Collapse All
+    document.getElementById('expand-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        const solBox = card.querySelector('.solution-box');
+        const btn = card.querySelector('.toggle-sol-btn');
+        solBox.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = '隱藏詳解 ▲';
+      });
+    });
+
+    document.getElementById('collapse-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        const solBox = card.querySelector('.solution-box');
+        const btn = card.querySelector('.toggle-sol-btn');
+        solBox.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.textContent = '查看詳解 ▼';
+      });
+    });
+
+    // 3. Self-check tracking
+    const state = {}; // qid -> 'correct' | 'review'
+
+    function updateSummary() {
+      const cards = document.querySelectorAll('.question-card');
+      let checked = 0;
+      let correctCount = 0;
+      let reviewCount = 0;
+      let score = 0;
+      const reviewItems = [];
+
+      cards.forEach((card) => {
+        const qid = card.dataset.qid;
+        const pts = Number(card.dataset.points);
+        const topic = card.dataset.topic;
+        const st = state[qid];
+
+        if (st === 'correct') {
+          checked++;
+          correctCount++;
+          score += pts;
+        } else if (st === 'review') {
+          checked++;
+          reviewCount++;
+          reviewItems.push(`第 ${qid} 題：${topic}`);
+        }
+      });
+
+      document.getElementById('checked-count').textContent = checked;
+      document.getElementById('current-score').textContent = score;
+      document.getElementById('sum-score').textContent = score;
+      document.getElementById('sum-correct').textContent = correctCount;
+      document.getElementById('sum-review').textContent = reviewCount;
+
+      const reviewListEl = document.getElementById('review-list');
+      const reviewTopicsEl = document.getElementById('review-topics');
+      const allGoodEl = document.getElementById('all-good-msg');
+
+      if (reviewItems.length > 0) {
+        reviewTopicsEl.innerHTML = reviewItems.map((item) => `<li>${item}</li>`).join('');
+        reviewListEl.classList.add('has-items');
+        allGoodEl.classList.remove('show');
+      } else {
+        reviewListEl.classList.remove('has-items');
+        if (checked === cards.length && correctCount === cards.length) {
+          allGoodEl.classList.add('show');
+        } else {
+          allGoodEl.classList.remove('show');
+        }
+      }
+    }
+
+    document.querySelectorAll('.check-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const qid = card.dataset.qid;
+        const status = btn.dataset.status;
+
+        // Toggle off if already selected
+        if (state[qid] === status) {
+          delete state[qid];
+          card.classList.remove('status-correct', 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => b.classList.remove('active'));
+        } else {
+          state[qid] = status;
+          card.classList.remove('status-correct', 'status-review');
+          card.classList.add(status === 'correct' ? 'status-correct' : 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => {
+            b.classList.toggle('active', b.dataset.status === status);
+          });
+        }
+        updateSummary();
+      });
+    });
+
+    // 4. Stopwatch Timer
+    let seconds = 0;
+    let timerId = null;
+    const timerDisplay = document.getElementById('timer-display');
+    const timerToggle = document.getElementById('timer-toggle');
+    const timerReset = document.getElementById('timer-reset');
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    timerToggle.addEventListener('click', () => {
+      if (timerId) {
+        clearInterval(timerId);
+        timerId = null;
+        timerToggle.textContent = '繼續';
+      } else {
+        timerId = setInterval(() => {
+          seconds++;
+          timerDisplay.textContent = formatTime(seconds);
+        }, 1000);
+        timerToggle.textContent = '暫停';
+      }
+    });
+
+    timerReset.addEventListener('click', () => {
+      clearInterval(timerId);
+      timerId = null;
+      seconds = 0;
+      timerDisplay.textContent = '00:00';
+      timerToggle.textContent = '開始';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高二物理｜等速圓周運動、向心力與曲率半徑、錐動擺 練習卷</title>
+
+  <!-- Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for crisp math & physics formula rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    :root {
+      --bg: #f6f5fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e0ee;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --primary-soft: #eef2ff;
+      --success: #16a34a;
+      --success-soft: #f0fdf4;
+      --warning: #d97706;
+      --warning-soft: #fffbeb;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --accent: #7c3aed;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    /* Top Sticky Toolbar */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+
+    .toolbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .timer-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .timer-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .score-pill {
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .score-pill strong {
+      color: var(--text);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 960px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+
+    /* Exam Header */
+    .exam-header {
+      background: linear-gradient(135deg, #312e81 0%, #4f46e5 55%, #7c3aed 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 32px 36px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .exam-header h1 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+      letter-spacing: 0.5px;
+    }
+
+    .exam-header p {
+      margin: 0 0 18px;
+      opacity: 0.93;
+      font-size: 0.97rem;
+    }
+
+    .exam-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+    }
+
+    .meta-chip {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Section Header */
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 34px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: #0f172a;
+    }
+
+    .section-title span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Question Card */
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease;
+    }
+
+    .question-card.status-correct {
+      border-left: 5px solid var(--success);
+    }
+
+    .question-card.status-review {
+      border-left: 5px solid var(--danger);
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .q-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .q-num {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .badge-basic {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-mid {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .badge-hard {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .badge-topic {
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .q-points {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .q-body {
+      font-size: 1.02rem;
+      margin-bottom: 16px;
+    }
+
+    .q-body p {
+      margin: 0 0 10px;
+    }
+
+    .diagram-box {
+      display: flex;
+      justify-content: center;
+      margin: 14px 0 18px;
+      padding: 14px;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+    }
+
+    /* Options (Multiple Choice) */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      background: #fff;
+    }
+
+    .option-label:hover {
+      background: var(--primary-soft);
+      border-color: #a5b4fc;
+    }
+
+    .option-label input[type="radio"] {
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Fill-in & Calculation Inputs */
+    .answer-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .answer-input {
+      padding: 8px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      font-family: inherit;
+      min-width: 150px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .answer-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+    }
+
+    .scratchpad {
+      width: 100%;
+      min-height: 92px;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      resize: vertical;
+      margin-bottom: 14px;
+      background: #fdfdff;
+    }
+
+    .scratchpad:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+    }
+
+    /* Solution Toggle Area */
+    .q-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .toggle-sol-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #c7d2fe;
+      padding: 7px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .toggle-sol-btn:hover {
+      background: #e0e7ff;
+    }
+
+    .toggle-sol-btn[aria-expanded="true"] {
+      background: #e2e8f0;
+      color: #334155;
+      border-color: #cbd5e1;
+    }
+
+    /* Solution Box (Hidden by default) */
+    .solution-box {
+      display: none;
+      margin-top: 16px;
+      padding: 18px 20px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .solution-box.open {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sol-answer {
+      display: inline-block;
+      background: #ede9fe;
+      color: #5b21b6;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    .sol-steps {
+      font-size: 0.96rem;
+      color: #334155;
+    }
+
+    .sol-steps p {
+      margin: 0 0 8px;
+    }
+
+    .sol-tip {
+      margin-top: 12px;
+      padding: 10px 14px;
+      background: var(--warning-soft);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #92400e;
+    }
+
+    /* Self-check buttons inside solution */
+    .self-check-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+      flex-wrap: wrap;
+    }
+
+    .self-check-label {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .check-btn {
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+
+    .check-btn.correct:hover,
+    .check-btn.correct.active {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+
+    .check-btn.review:hover,
+    .check-btn.review.active {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    /* Summary Diagnostic Card */
+    .summary-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      margin-top: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: #0f172a;
+    }
+
+    .summary-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .stat-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .stat-box .stat-val {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .stat-box .stat-label {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .review-list {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--danger-soft);
+      border-radius: 10px;
+      color: #991b1b;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .review-list.has-items {
+      display: block;
+    }
+
+    .all-good-msg {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--success-soft);
+      border-radius: 10px;
+      color: #166534;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .all-good-msg.show {
+      display: block;
+    }
+
+    /* Print Styles */
+    @media print {
+      .toolbar, .toggle-sol-btn, .self-check-bar, .summary-card {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+      }
+      .question-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      .exam-header {
+        background: #4f46e5 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .exam-header {
+        padding: 22px 20px;
+      }
+      .question-card {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Toolbar -->
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="toolbar-left">
+        <div class="timer-box">
+          <span>計時：<span id="timer-display">00:00</span></span>
+          <button class="timer-btn" id="timer-toggle" type="button">開始</button>
+          <button class="timer-btn" id="timer-reset" type="button" style="background:#64748b;">重設</button>
+        </div>
+        <div class="score-pill">
+          已核對：<strong id="checked-count">0</strong> / 12 題｜預估得分：<strong id="current-score">0</strong> / 100
+        </div>
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn" id="expand-all-btn" type="button">全部展開詳解</button>
+        <button class="btn" id="collapse-all-btn" type="button">全部隱藏詳解</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">列印練習卷</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Exam Header -->
+    <header class="exam-header">
+      <h1>高二物理｜週期運動（等速圓周運動、向心力與曲率半徑、錐動擺）練習卷</h1>
+      <p>適用範圍：108 課綱選修物理 I「週期運動」核心主題，包含角速率與向心加速度、水平／傾斜彎道、拱橋正向力、拋體曲率半徑、單繩／雙繩錐動擺與圓錐漏斗。</p>
+      <div class="exam-meta">
+        <span class="meta-chip">共 12 題｜滿分 100 分</span>
+        <span class="meta-chip">重力加速度一律取 $g = 10\text{ m/s}^2$</span>
+        <span class="meta-chip">建議作答時間：50 分鐘</span>
+      </div>
+    </header>
+
+    <!-- ==================== 第一部分：單選題 ==================== -->
+    <div class="section-title">
+      <h2>第一部分：單選題</h2>
+      <span>共 4 題，每題 6 分，計 24 分</span>
+    </div>
+
+    <!-- Q1 -->
+    <article class="question-card" data-qid="1" data-points="6" data-topic="等速圓周運動基本觀念與平均加速度">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 1 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">等速圓周運動</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>關於物體作等速圓周運動的敘述，下列何者<strong>正確</strong>？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q1" value="A" /> (A) 物體的速度與加速度皆為定值</label>
+        <label class="option-label"><input type="radio" name="q1" value="B" /> (B) 物體所受的合力為零，故速率保持不變</label>
+        <label class="option-label"><input type="radio" name="q1" value="C" /> (C) 向心力是一種獨立的新力，畫力圖時須與重力、張力並列</label>
+        <label class="option-label"><input type="radio" name="q1" value="D" /> (D) 任意四分之一週期內的平均加速度量值，與瞬時向心加速度量值之比為 $\dfrac{2\sqrt{2}}{\pi}$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(D)</div>
+        <div class="sol-steps">
+          <p>• (A) 錯誤：速度與向心加速度的「量值」不變，但「方向」時刻在改變，兩者皆非定值。</p>
+          <p>• (B) 錯誤：合力不為零，合力方向恆指向圓心（與速度垂直），只改變速度方向而不改變速率。</p>
+          <p>• (C) 錯誤：向心力是真實外力（如張力、摩擦力、正向力、重力）在指向圓心方向的「合力」，不可重複畫入受力分析圖。</p>
+          <p>• (D) 正確：在 $\Delta t = \dfrac{T}{4} = \dfrac{\pi r}{2v}$ 內，速度方向轉過 $90^\circ$，故 $|\Delta\vec{v}| = \sqrt{2}v$，平均加速度量值為：
+            $$|\vec{a}_{\text{avg}}| = \frac{|\Delta\vec{v}|}{\Delta t} = \frac{\sqrt{2}v}{\frac{\pi r}{2v}} = \frac{2\sqrt{2}}{\pi}\cdot\frac{v^2}{r} = \frac{2\sqrt{2}}{\pi}\,a_c$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>「等速圓周運動」的「等速」是指「等速率」，其實是一種<strong>變加速度運動</strong>！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q2 -->
+    <article class="question-card" data-qid="2" data-points="6" data-topic="水平轉彎與靜摩擦提供向心力">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 2 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">水平轉彎向心力</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>一輛質量為 $1200\text{ kg}$ 的汽車在水平路面上行駛，欲通過一個曲率半徑為 $100\text{ m}$ 的圓弧彎道。已知輪胎與地面間的靜摩擦係數 $\mu_s = 0.4$，為避免汽車向外側打滑，此汽車過彎的最大安全速率為何？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q2" value="A" /> (A) $10\text{ m/s}$</label>
+        <label class="option-label"><input type="radio" name="q2" value="B" /> (B) $20\text{ m/s}$</label>
+        <label class="option-label"><input type="radio" name="q2" value="C" /> (C) $25\text{ m/s}$</label>
+        <label class="option-label"><input type="radio" name="q2" value="D" /> (D) $40\text{ m/s}$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) $20\text{ m/s}$</div>
+        <div class="sol-steps">
+          <p>汽車在水平面轉彎時，向心力由輪胎與地面的靜摩擦力提供。臨界打滑時達最大靜摩擦力：</p>
+          <p>$$f_{s,\max} = \mu_s mg = m\frac{v_{\max}^2}{r}$$</p>
+          <p>消去質量 $m$ 得：</p>
+          <p>$$v_{\max} = \sqrt{\mu_s g r} = \sqrt{0.4 \times 10 \times 100} = \sqrt{400} = 20\text{ m/s}$$</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>最大安全過彎速率 $v_{\max} = \sqrt{\mu_s gr}$ 與車重無關，這也是公路限速標誌不必區分車重的原因之一！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q3 -->
+    <article class="question-card" data-qid="3" data-points="6" data-topic="同水平面錐動擺週期與角速率比較">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 3 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">錐動擺比較</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>如圖，天花板同一懸點 $O$ 掛有兩條長度不同（$L_1 > L_2$）的細繩，下端分別繫有質量為 $m_1$、$m_2$ 的小球，兩球在<strong>同一水平面</strong>上作等速圓周運動（錐動擺）。關於兩小球的運動，下列敘述何者正確？</p>
+        <div class="diagram-box">
+          <svg width="310" height="175" viewBox="0 0 310 175" aria-label="同水平面雙錐動擺示意圖">
+            <!-- Ceiling -->
+            <line x1="60" y1="20" x2="250" y2="20" stroke="#334155" stroke-width="3" />
+            <!-- Vertical axis -->
+            <line x1="155" y1="20" x2="155" y2="155" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.5" />
+            <!-- Horizontal orbits (ellipses) -->
+            <ellipse cx="155" cy="130" rx="105" ry="20" fill="none" stroke="#c7d2fe" stroke-width="1.8" stroke-dasharray="5 3" />
+            <ellipse cx="155" cy="130" rx="52" ry="11" fill="none" stroke="#a5b4fc" stroke-width="1.8" stroke-dasharray="5 3" />
+            <!-- Rope 1 (longer) -->
+            <line x1="155" y1="20" x2="260" y2="130" stroke="#4f46e5" stroke-width="2" />
+            <!-- Rope 2 (shorter) -->
+            <line x1="155" y1="20" x2="207" y2="130" stroke="#0f766e" stroke-width="2" />
+            <!-- Height marker h -->
+            <text x="140" y="85" font-size="13" font-weight="700" fill="#64748b">h</text>
+            <!-- Pivot O -->
+            <circle cx="155" cy="20" r="3.5" fill="#1e293b" />
+            <text x="150" y="13" font-size="13" font-weight="700" fill="#1e293b">O</text>
+            <!-- Balls -->
+            <circle cx="260" cy="130" r="7" fill="#4f46e5" />
+            <circle cx="207" cy="130" r="6" fill="#0f766e" />
+            <text x="270" y="135" font-size="13" font-weight="700" fill="#4f46e5">m₁</text>
+            <text x="216" y="135" font-size="13" font-weight="700" fill="#0f766e">m₂</text>
+            <text x="218" y="68" font-size="12" font-weight="600" fill="#4f46e5">L₁</text>
+            <text x="172" y="75" font-size="12" font-weight="600" fill="#0f766e">L₂</text>
+          </svg>
+        </div>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q3" value="A" /> (A) 兩球的週期 $T_1 > T_2$</label>
+        <label class="option-label"><input type="radio" name="q3" value="B" /> (B) 兩球的角速率 $\omega_1 = \omega_2$</label>
+        <label class="option-label"><input type="radio" name="q3" value="C" /> (C) 兩球的線速率 $v_1 = v_2$</label>
+        <label class="option-label"><input type="radio" name="q3" value="D" /> (D) 兩球的向心加速度 $a_{c1} < a_{c2}$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) 兩球的角速率 $\omega_1 = \omega_2$</div>
+        <div class="sol-steps">
+          <p>錐動擺的週期公式為：
+            $$T = 2\pi\sqrt{\frac{L\cos\theta}{g}} = 2\pi\sqrt{\frac{h}{g}}$$
+            其中 $h = L\cos\theta$ 為懸點 $O$ 到旋轉平面的鉛直高度。
+          </p>
+          <p>• 兩球在同一水平面，代表鉛直高度 $h$ 相同，因此週期 $T_1 = T_2$，角速率 $\omega = \dfrac{2\pi}{T} = \sqrt{\dfrac{g}{h}}$ 也必然相等（$\omega_1 = \omega_2$）。</p>
+          <p>• 因 $L_1 > L_2$ 且 $h$ 相同，故旋轉半徑 $r_1 > r_2$，所以線速率 $v = \omega r$ 滿足 $v_1 > v_2$，向心加速度 $a_c = \omega^2 r$ 亦滿足 $a_{c1} > a_{c2}$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>看到多個錐動擺在「同一水平面」旋轉，立刻聯想：<strong>同高即同週期、同角速率</strong>，且與擺球質量無關！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q4 -->
+    <article class="question-card" data-qid="4" data-points="6" data-topic="斜拋最高點的曲率半徑">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 4 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">曲率半徑</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>將一小球以初速度 $v_0 = 25\text{ m/s}$、仰角 $37^\circ$ 斜向拋出（不計空氣阻力，取 $\sin 37^\circ = 0.6$、$\cos 37^\circ = 0.8$）。則小球運動至<strong>軌跡最高點</strong>時，該處軌跡的曲率半徑 $R$ 為何？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q4" value="A" /> (A) $22.5\text{ m}$</label>
+        <label class="option-label"><input type="radio" name="q4" value="B" /> (B) $40\text{ m}$</label>
+        <label class="option-label"><input type="radio" name="q4" value="C" /> (C) $62.5\text{ m}$</label>
+        <label class="option-label"><input type="radio" name="q4" value="D" /> (D) $80\text{ m}$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) $40\text{ m}$</div>
+        <div class="sol-steps">
+          <p>1. 小球在軌跡最高點時，鉛直速度為 $0$，瞬時速率即為水平速度：
+            $$v = v_x = v_0\cos 37^\circ = 25 \times 0.8 = 20\text{ m/s}$$
+          </p>
+          <p>2. 此時重力加速度 $g = 10\text{ m/s}^2$ 鉛直向下，恰好與水平速度完全垂直，故法線加速度 $a_n = g = 10\text{ m/s}^2$。</p>
+          <p>3. 代入曲率半徑公式 $R = \dfrac{v^2}{a_n}$：
+            $$R = \frac{20^2}{10} = 40\text{ m}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>曲率半徑公式 $R = \dfrac{v^2}{a_n}$ 是由 $a_n = \dfrac{v^2}{R}$ 移項而來，關鍵在於找出「垂直於速度方向」的法線加速度 $a_n$！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第二部分：填充題 ==================== -->
+    <div class="section-title">
+      <h2>第二部分：填充題</h2>
+      <span>共 5 題，每題 8 分，計 40 分</span>
+    </div>
+
+    <!-- Q5 -->
+    <article class="question-card" data-qid="5" data-points="8" data-topic="轉速 rpm、角速率與線速率換算">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 5 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">角速率與線速率</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>一圓盤繞其中心軸以每分鐘 $30$ 轉（$30\text{ rpm}$）的頻率作等速圓周運動。則此圓盤轉動的角速率 $\omega =$ ______ $\text{rad/s}$；盤面上距圓心 $0.5\text{ m}$ 處質點的線速率 $v =$ ______ $\text{m/s}$。（答案以 $\pi$ 表示）</p>
+      </div>
+      <div class="answer-input-row">
+        <label>角速率 $\omega$：</label>
+        <input class="answer-input" type="text" placeholder="rad/s" />
+        <label>線速率 $v$：</label>
+        <input class="answer-input" type="text" placeholder="m/s" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$\omega = \pi\text{ rad/s}$；$v = 0.5\pi\text{ m/s}$（或 $\dfrac{\pi}{2}\text{ m/s}$）</div>
+        <div class="sol-steps">
+          <p>1. 將轉速換算為頻率（每秒轉數）：$f = \dfrac{30}{60} = 0.5\text{ Hz}$。</p>
+          <p>2. 角速率：$\omega = 2\pi f = 2\pi \times 0.5 = \pi\text{ rad/s}$。</p>
+          <p>3. 線速率：$v = \omega r = \pi \times 0.5 = 0.5\pi\text{ m/s}$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>物理計算中一律將 $\text{rpm}$（每分鐘轉數）除以 $60$ 換成 $\text{Hz}$（每秒轉數），再乘上 $2\pi$ 得到角速率 $\omega$。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q6 -->
+    <article class="question-card" data-qid="6" data-points="8" data-topic="光滑桌面圓孔向心力實驗">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 6 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">向心力實驗裝置</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>如圖，在光滑水平桌面中央有一光滑小孔，一條輕繩穿過小孔，上端繫有質量 $m = 1\text{ kg}$ 的小球在桌面上以半徑 $r = 0.8\text{ m}$ 作等速圓周運動，下端懸掛一質量 $M = 2\text{ kg}$ 的物體靜止不動。則此小球作等速圓周運動的線速率 $v =$ ______ $\text{m/s}$。</p>
+        <div class="diagram-box">
+          <svg width="300" height="145" viewBox="0 0 300 145" aria-label="光滑桌面小孔向心力實驗圖">
+            <!-- Tabletop (perspective parallelogram) -->
+            <polygon points="55,28 245,28 275,72 25,72" fill="#eef2ff" stroke="#475569" stroke-width="2" />
+            <!-- Orbit -->
+            <ellipse cx="150" cy="50" rx="68" ry="15" fill="none" stroke="#818cf8" stroke-dasharray="4 3" stroke-width="1.6" />
+            <!-- Center hole -->
+            <ellipse cx="150" cy="50" rx="6" ry="3" fill="#1e293b" />
+            <!-- String on table -->
+            <line x1="150" y1="50" x2="218" y2="50" stroke="#1e293b" stroke-width="2" />
+            <!-- Ball m -->
+            <circle cx="218" cy="50" r="6.5" fill="#4f46e5" />
+            <text x="228" y="54" font-size="13" font-weight="700" fill="#4f46e5">m (1 kg)</text>
+            <text x="174" y="44" font-size="12" fill="#334155">r = 0.8 m</text>
+            <!-- Hanging string -->
+            <line x1="150" y1="53" x2="150" y2="105" stroke="#1e293b" stroke-width="2" />
+            <!-- Hanging mass M -->
+            <rect x="130" y="105" width="40" height="30" rx="4" fill="#ddd6fe" stroke="#6d28d9" stroke-width="2" />
+            <text x="135" y="125" font-size="12" font-weight="700" fill="#1e293b">M 2kg</text>
+          </svg>
+        </div>
+      </div>
+      <div class="answer-input-row">
+        <label>你的答案：</label>
+        <input class="answer-input" type="text" placeholder="請輸入速率 (m/s)" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$4\text{ m/s}$</div>
+        <div class="sol-steps">
+          <p>1. 下方物體 $M$ 靜止平衡，故繩張力 $T = Mg = 2 \times 10 = 20\text{ N}$。</p>
+          <p>2. 桌面上小球 $m$ 所需的向心力完全由同一條繩的張力 $T$ 提供：
+            $$T = m\frac{v^2}{r} \implies 20 = 1 \times \frac{v^2}{0.8} \implies v^2 = 16 \implies v = 4\text{ m/s}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>這是高中物理實驗「向心力的測量」經典裝置，用下方砝碼重力 $Mg$ 精確控制繩張力（向心力）。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q7 -->
+    <article class="question-card" data-qid="7" data-points="8" data-topic="汽車過圓弧拱橋與正向力">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 7 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">拱橋與向心力</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>一輛質量為 $1000\text{ kg}$ 的汽車，以 $10\text{ m/s}$ 的等速率行駛通過一個半徑為 $40\text{ m}$ 的圓弧形拱橋。當汽車行至拱橋<strong>最高點</strong>時，橋面對汽車的正向力大小為 ______ $\text{N}$；若汽車剛好在最高點騰空（正向力為零），其速率至少須為 ______ $\text{m/s}$。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>正向力 $N$：</label>
+        <input class="answer-input" type="text" placeholder="N" />
+        <label>騰空最小速率：</label>
+        <input class="answer-input" type="text" placeholder="m/s" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：正向力 $7500\text{ N}$；騰空速率 $20\text{ m/s}$</div>
+        <div class="sol-steps">
+          <p>1. 在拱橋最高點，曲率中心在<strong>正下方</strong>，故指向圓心的合力為 $mg - N$：
+            $$mg - N = m\frac{v^2}{R} \implies 1000(10) - N = 1000 \times \frac{10^2}{40} = 2500 \implies N = 7500\text{ N}$$
+          </p>
+          <p>2. 剛好騰空時 $N = 0$，重力完全提供向心力：
+            $$mg = m\frac{v_{\min}^2}{R} \implies v_{\min} = \sqrt{gR} = \sqrt{10 \times 40} = 20\text{ m/s}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>過「拱橋頂點」時會感覺變輕（失重，$N < mg$）；反之過「凹谷最低點」時圓心在上方，會感覺變重（超重，$N = mg + m\frac{v^2}{R}$）。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q8 -->
+    <article class="question-card" data-qid="8" data-points="8" data-topic="錐動擺的張力與週期計算">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 8 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">錐動擺計算</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>一長度為 $L = 2\text{ m}$ 的輕繩，一端固定於天花板，另一端繫有質量 $m = 0.6\text{ kg}$ 的小球作錐動擺運動。若細繩與鉛垂線的夾角恆為 $37^\circ$（取 $\sin 37^\circ = 0.6$、$\cos 37^\circ = 0.8$），則細繩的張力大小為 ______ $\text{N}$，小球的旋轉週期為 ______ $\text{s}$（週期答案以 $\pi$ 表示）。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>繩張力 $T$：</label>
+        <input class="answer-input" type="text" placeholder="N" />
+        <label>週期：</label>
+        <input class="answer-input" type="text" placeholder="s（含 π）" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：張力 $7.5\text{ N}$；週期 $0.8\pi\text{ s}$（或 $\dfrac{4\pi}{5}\text{ s}$）</div>
+        <div class="sol-steps">
+          <p>1. 鉛直方向力平衡：
+            $$T\cos 37^\circ = mg \implies T(0.8) = 0.6 \times 10 = 6 \implies T = 7.5\text{ N}$$
+          </p>
+          <p>2. 代入錐動擺週期公式 $T_{\text{週期}} = 2\pi\sqrt{\dfrac{L\cos\theta}{g}}$：
+            $$T_{\text{週期}} = 2\pi\sqrt{\frac{2 \times 0.8}{10}} = 2\pi\sqrt{0.16} = 0.8\pi\text{ s}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>錐動擺列式永遠是兩條：「鉛直平衡 $T\cos\theta = mg$」、「水平向心 $T\sin\theta = m\omega^2(L\sin\theta)$」，相除即可快速推出所有結論！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q9 -->
+    <article class="question-card" data-qid="9" data-points="8" data-topic="平拋運動任意點的曲率半徑">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 9 題</span>
+          <span class="badge badge-hard">挑戰</span>
+          <span class="badge badge-topic">拋體曲率半徑</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>將一物體以水平初速度 $v_0 = 16\text{ m/s}$ 自高處水平拋出（不計空氣阻力）。在拋出後經過 $t = 1.2\text{ s}$ 的瞬間，該物體運動軌跡的曲率半徑 $R =$ ______ $\text{m}$。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>你的答案：</label>
+        <input class="answer-input" type="text" placeholder="請輸入曲率半徑 (m)" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$50\text{ m}$</div>
+        <div class="sol-steps">
+          <p>1. 求 $t = 1.2\text{ s}$ 時的瞬時速度分量與速率：
+            $$v_x = 16\text{ m/s},\quad v_y = gt = 10 \times 1.2 = 12\text{ m/s}$$
+            $$v = \sqrt{v_x^2 + v_y^2} = \sqrt{16^2 + 12^2} = 20\text{ m/s}$$
+          </p>
+          <p>2. 設瞬時速度與水平方向夾角為 $\theta$，則 $\cos\theta = \dfrac{v_x}{v} = \dfrac{16}{20} = 0.8$。</p>
+          <p>3. 將鉛直向下的重力加速度 $g$ 分解為「切線」與「法線」兩分量，法線加速度為：
+            $$a_n = g\cos\theta = 10 \times 0.8 = 8\text{ m/s}^2$$
+          </p>
+          <p>4. 代入曲率半徑公式：
+            $$R = \frac{v^2}{a_n} = \frac{20^2}{8} = 50\text{ m}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>拋體軌跡任意點的曲率半徑可記為快捷式 $R = \dfrac{v^3}{g v_x}$，因為 $a_n = g\cos\theta = g\dfrac{v_x}{v}$！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第三部分：計算與素養應用題 ==================== -->
+    <div class="section-title">
+      <h2>第三部分：計算與素養應用題</h2>
+      <span>共 3 題，每題 12 分，計 36 分</span>
+    </div>
+
+    <!-- Q10 -->
+    <article class="question-card" data-qid="10" data-points="12" data-topic="光滑圓錐漏斗內壁的等速圓周運動">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 10 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">圓錐漏斗（錐動擺變形）</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>如圖，一頂角朝下的光滑圓錐形漏斗固定不動，其內壁母線與鉛垂中心軸的夾角為 $\theta = 53^\circ$（$\sin 53^\circ = 0.8$、$\cos 53^\circ = 0.6$）。一質量為 $m = 0.4\text{ kg}$ 的小鋼珠在漏斗內壁距中心軸水平半徑 $r = 1.2\text{ m}$ 的高度處作等速圓周運動。</p>
+        <div class="diagram-box">
+          <svg width="290" height="165" viewBox="0 0 290 165" aria-label="光滑圓錐漏斗內壁等速圓周運動示意圖">
+            <!-- Cone walls -->
+            <line x1="40" y1="30" x2="145" y2="145" stroke="#334155" stroke-width="2.5" />
+            <line x1="250" y1="30" x2="145" y2="145" stroke="#334155" stroke-width="2.5" />
+            <!-- Top ellipse -->
+            <ellipse cx="145" cy="30" rx="105" ry="14" fill="none" stroke="#94a3b8" stroke-width="1.5" />
+            <!-- Vertical axis -->
+            <line x1="145" y1="15" x2="145" y2="155" stroke="#94a3b8" stroke-dasharray="4 4" stroke-width="1.5" />
+            <!-- Orbit ellipse at y=75 -->
+            <ellipse cx="145" cy="75" rx="64" ry="12" fill="none" stroke="#818cf8" stroke-dasharray="4 3" stroke-width="1.8" />
+            <!-- Radius r -->
+            <line x1="145" y1="75" x2="209" y2="75" stroke="#4f46e5" stroke-width="1.6" />
+            <text x="172" y="70" font-size="12" font-weight="700" fill="#4f46e5">r = 1.2 m</text>
+            <!-- Ball -->
+            <circle cx="209" cy="75" r="6" fill="#dc2626" />
+            <!-- Angle arc -->
+            <path d="M 145 118 A 27 27 0 0 1 163 125" fill="none" stroke="#0f766e" stroke-width="1.8" />
+            <text x="150" y="113" font-size="12" font-weight="700" fill="#0f766e">53°</text>
+          </svg>
+        </div>
+        <p>(1) 求漏斗內壁作用於小鋼珠的正向力大小 $N$。（4 分）</p>
+        <p>(2) 求小鋼珠作等速圓周運動的線速率 $v$。（4 分）</p>
+        <p>(3) 若將小鋼珠改置於較高的水平面（半徑變為 $2r$）作等速圓周運動，則其正向力 $N$、線速率 $v$ 與角速率 $\omega$ 各自會「變大、變小或不變」？（4 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $N = 5\text{ N}$；(2) $v = 3\text{ m/s}$；(3) $N$ 不變、$v$ 變大、$\omega$ 變小</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 漏斗內壁與鉛垂軸夾角為 $\theta = 53^\circ$，正向力 $N$ 垂直於內壁（斜向內上方），故 $N$ 與<strong>水平方向</strong>夾角為 $53^\circ$、與鉛垂方向夾角為 $37^\circ$。</p>
+          <p>由鉛直方向力平衡：
+            $$N\sin 53^\circ = mg \implies N(0.8) = 0.4 \times 10 = 4 \implies N = 5\text{ N}$$
+          </p>
+          <p><strong>(2)</strong> 由水平指向圓心方向提供向心力：
+            $$N\cos 53^\circ = m\frac{v^2}{r} \implies 5(0.6) = 0.4 \times \frac{v^2}{1.2} \implies 3 = \frac{v^2}{3} \implies v = 3\text{ m/s}$$
+          </p>
+          <p><strong>(3)</strong> 半徑變為 $2r$ 但漏斗傾角 $\theta$ 不變：
+            • $N = \dfrac{mg}{\sin\theta}$ → <strong>不變</strong>。<br />
+            • $v = \sqrt{gr\cot\theta} \propto \sqrt{r}$ → <strong>變大</strong>（變為 $\sqrt{2}$ 倍）。<br />
+            • $\omega = \dfrac{v}{r} = \sqrt{\dfrac{g\cot\theta}{r}} \propto \dfrac{1}{\sqrt{r}}$ → <strong>變小</strong>（變為 $\dfrac{1}{\sqrt{2}}$ 倍）。
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>在漏斗內壁中，「越高的軌道半徑越大，速率越快，但轉一圈花的時間反而更長（角速率變小）」！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q11 -->
+    <article class="question-card" data-qid="11" data-points="12" data-topic="雙繩錐動擺臨界角速率與張力">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 11 題</span>
+          <span class="badge badge-hard">挑戰</span>
+          <span class="badge badge-topic">雙繩錐動擺</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>如圖，一鉛直細桿上相距 $d = 0.8\text{ m}$ 的 $A$、$B$ 兩點，各以一條長 $L = 0.5\text{ m}$ 的輕繩連接同一質量 $m = 1.0\text{ kg}$ 的小球 $C$。當細桿帶動小球以角速率 $\omega$ 繞鉛直軸作等速圓周運動時：</p>
+        <div class="diagram-box">
+          <svg width="260" height="175" viewBox="0 0 260 175" aria-label="雙繩錐動擺示意圖">
+            <!-- Vertical rod -->
+            <line x1="90" y1="15" x2="90" y2="160" stroke="#334155" stroke-width="4" />
+            <!-- Points A and B -->
+            <circle cx="90" cy="35" r="4" fill="#1e293b" />
+            <circle cx="90" cy="145" r="4" fill="#1e293b" />
+            <text x="72" y="40" font-size="14" font-weight="700" fill="#1e293b">A</text>
+            <text x="72" y="150" font-size="14" font-weight="700" fill="#1e293b">B</text>
+            <!-- Radius dashed line -->
+            <line x1="90" y1="90" x2="175" y2="90" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.5" />
+            <text x="122" y="85" font-size="12" fill="#64748b">r</text>
+            <!-- Ropes AC and BC -->
+            <line x1="90" y1="35" x2="175" y2="90" stroke="#4f46e5" stroke-width="2" />
+            <line x1="90" y1="145" x2="175" y2="90" stroke="#0f766e" stroke-width="2" />
+            <text x="138" y="57" font-size="12" font-weight="700" fill="#4f46e5">T₁ (0.5 m)</text>
+            <text x="138" y="132" font-size="12" font-weight="700" fill="#0f766e">T₂ (0.5 m)</text>
+            <!-- Ball C -->
+            <circle cx="175" cy="90" r="7" fill="#dc2626" />
+            <text x="186" y="95" font-size="14" font-weight="700" fill="#dc2626">C (1 kg)</text>
+            <!-- Rotation arrow -->
+            <path d="M 74 22 A 18 6 0 1 0 106 22" fill="none" stroke="#4f46e5" stroke-width="1.6" />
+            <polygon points="109,22 103,18 103,26" fill="#4f46e5" />
+            <text x="114" y="26" font-size="13" font-weight="700" fill="#4f46e5">ω</text>
+          </svg>
+        </div>
+        <p>(1) 若下方細繩 $BC$ 剛好拉直但張力為零（$T_2 = 0$），求此時細桿的臨界角速率 $\omega_0$。（4 分）</p>
+        <p>(2) 當細桿以角速率 $\omega = 10\text{ rad/s}$ 轉動時，求上方細繩張力 $T_1$ 與下方細繩張力 $T_2$ 各自的大小。（8 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $\omega_0 = 5\text{ rad/s}$；(2) $T_1 = 31.25\text{ N}$、$T_2 = 18.75\text{ N}$</div>
+        <div class="sol-steps">
+          <p>先由對稱幾何求角度與半徑：兩繩拉直時，半高 $h = \dfrac{d}{2} = 0.4\text{ m}$，繩長 $L = 0.5\text{ m}$，故旋轉半徑 $r = \sqrt{0.5^2 - 0.4^2} = 0.3\text{ m}$；兩繩與鉛垂軸夾角 $\theta$ 滿足 $\cos\theta = 0.8$、$\sin\theta = 0.6$。</p>
+          <p><strong>(1)</strong> 當 $T_2 = 0$ 時，退化為普通單繩錐動擺：
+            $$\omega_0 = \sqrt{\frac{g}{h}} = \sqrt{\frac{10}{0.4}} = \sqrt{25} = 5\text{ rad/s}$$
+          </p>
+          <p><strong>(2)</strong> 因 $\omega = 10\text{ rad/s} > \omega_0$，故兩繩皆繃緊有張力。分別對鉛直與水平方向列式：</p>
+          <p>• 鉛直方向平衡：$(T_1 - T_2)\cos\theta = mg \implies (T_1 - T_2)(0.8) = 10 \implies T_1 - T_2 = 12.5 \quad \cdots (i)$</p>
+          <p>• 水平方向向心：$(T_1 + T_2)\sin\theta = m\omega^2 r \implies (T_1 + T_2)(0.6) = 1 \times 10^2 \times 0.3 = 30 \implies T_1 + T_2 = 50 \quad \cdots (ii)$</p>
+          <p>聯立 $(i)$、$(ii)$ 解得：
+            $$T_1 = \frac{50 + 12.5}{2} = 31.25\text{ N},\quad T_2 = \frac{50 - 12.5}{2} = 18.75\text{ N}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>雙繩錐動擺的核心在於先找「下繩剛好繃直（$T_2 = 0$）」的臨界角速率 $\omega_0$：大於 $\omega_0$ 兩繩同拉，小於 $\omega_0$ 下繩鬆弛！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q12 -->
+    <article class="question-card" data-qid="12" data-points="12" data-topic="傾斜彎道設計與向心力素養應用">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 12 題</span>
+          <span class="badge badge-mid">素養應用</span>
+          <span class="badge badge-topic">傾斜彎道與曲率半徑</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>高速公路與賽車場的彎道常設計成「外側高、內側低」的傾斜路面，以減少輪胎側向磨耗並提升過彎安全。某賽車場有一圓弧彎道，曲率半徑為 $R = 100\text{ m}$，路面與水平面的傾角為 $\theta$，已知 $\tan\theta = 0.4$。</p>
+        <p>(1) 若賽車通過此彎道時，輪胎與路面之間<strong>完全不需要側向摩擦力</strong>（即純靠路面正向力的水平分量提供向心力），則此「設計過彎速率」$v_0$ 應為多少 $\text{m/s}$？（5 分）</p>
+        <p>(2) 若一輛質量 $m = 1000\text{ kg}$ 的賽車以高於設計速率的速度 $v = 24\text{ m/s}$ 通過此彎道，請問路面給輪胎的靜摩擦力方向是「沿斜面向上」還是「沿斜面向下」？請說明理由。（4 分）</p>
+        <p>(3) 若該賽道彎道的曲率半徑縮小為原來的一半（$R' = 50\text{ m}$），但希望維持相同的設計過彎速率 $v_0$，則路面的傾斜角正切值 $\tan\theta'$ 應調整為多少？（3 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $v_0 = 20\text{ m/s}$；(2) 沿斜面向下；(3) $\tan\theta' = 0.8$</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 無側向摩擦力時，僅受重力 $mg$ 與路面正向力 $N$：</p>
+          <p>• 鉛直方向平衡：$N\cos\theta = mg$</p>
+          <p>• 水平方向指向圓心：$N\sin\theta = m\dfrac{v_0^2}{R}$</p>
+          <p>兩式相除得 $\tan\theta = \dfrac{v_0^2}{gR}$，代入數值：
+            $$v_0 = \sqrt{gR\tan\theta} = \sqrt{10 \times 100 \times 0.4} = \sqrt{400} = 20\text{ m/s}$$
+          </p>
+          <p><strong>(2)</strong> 方向為<strong>沿斜面向下</strong>。理由：當 $v = 24\text{ m/s} > v_0$ 時，賽車所需的向心力大於正向力所能提供的水平分量，車輛有向外側（沿斜面向上）滑出的趨勢，故靜摩擦力必須沿斜面向下（指向彎道內側）以補充不足的向心力。</p>
+          <p><strong>(3)</strong> 由 $\tan\theta' = \dfrac{v_0^2}{gR'}$ 可知，當 $v_0$ 不變且 $R'$ 減半時，$\tan\theta'$ 變為原來的 $2$ 倍：
+            $$\tan\theta' = \frac{20^2}{10 \times 50} = 0.8$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>傾斜彎道的受力結構與「錐動擺、圓錐漏斗」完全同源，皆滿足 $\tan\theta = \dfrac{v^2}{gR}$！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 自我診斷報告 ==================== -->
+    <section class="summary-card" id="summary-section">
+      <h3>📊 學習狀況自我診斷</h3>
+      <p style="margin:0; color:var(--muted); font-size:0.92rem;">
+        作答完畢並展開各題詳解後，點選每題下方的「我答對了 ✓」或「觀念還不熟 ✗」，系統會自動整理你的得分與需要加強的單元。
+      </p>
+      <div class="summary-stats">
+        <div class="stat-box">
+          <div class="stat-val" id="sum-score">0</div>
+          <div class="stat-label">預估得分（滿分 100）</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="sum-correct" style="color:var(--success);">0</div>
+          <div class="stat-label">已掌握題數</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="sum-review" style="color:var(--danger);">0</div>
+          <div class="stat-label">建議複習題數</div>
+        </div>
+      </div>
+
+      <div class="review-list" id="review-list">
+        <strong>建議優先複習的觀念：</strong>
+        <ul id="review-topics" style="margin:8px 0 0; padding-left:20px;"></ul>
+      </div>
+
+      <div class="all-good-msg" id="all-good-msg">
+        🎉 太棒了！你已完成全部 12 題的檢核，等速圓周運動、向心力、曲率半徑與錐動擺的觀念都掌握得非常紮實囉！
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // 1. Toggle individual solutions
+    document.querySelectorAll('.toggle-sol-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const solBox = card.querySelector('.solution-box');
+        const isOpen = solBox.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen);
+        btn.textContent = isOpen ? '隱藏詳解 ▲' : '查看詳解 ▼';
+      });
+    });
+
+    // 2. Expand / Collapse All
+    document.getElementById('expand-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        const solBox = card.querySelector('.solution-box');
+        const btn = card.querySelector('.toggle-sol-btn');
+        solBox.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = '隱藏詳解 ▲';
+      });
+    });
+
+    document.getElementById('collapse-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        const solBox = card.querySelector('.solution-box');
+        const btn = card.querySelector('.toggle-sol-btn');
+        solBox.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.textContent = '查看詳解 ▼';
+      });
+    });
+
+    // 3. Self-check tracking
+    const state = {};
+
+    function updateSummary() {
+      const cards = document.querySelectorAll('.question-card');
+      let checked = 0;
+      let correctCount = 0;
+      let reviewCount = 0;
+      let score = 0;
+      const reviewItems = [];
+
+      cards.forEach((card) => {
+        const qid = card.dataset.qid;
+        const pts = Number(card.dataset.points);
+        const topic = card.dataset.topic;
+        const st = state[qid];
+
+        if (st === 'correct') {
+          checked++;
+          correctCount++;
+          score += pts;
+        } else if (st === 'review') {
+          checked++;
+          reviewCount++;
+          reviewItems.push(`第 ${qid} 題：${topic}`);
+        }
+      });
+
+      document.getElementById('checked-count').textContent = checked;
+      document.getElementById('current-score').textContent = score;
+      document.getElementById('sum-score').textContent = score;
+      document.getElementById('sum-correct').textContent = correctCount;
+      document.getElementById('sum-review').textContent = reviewCount;
+
+      const reviewListEl = document.getElementById('review-list');
+      const reviewTopicsEl = document.getElementById('review-topics');
+      const allGoodEl = document.getElementById('all-good-msg');
+
+      if (reviewItems.length > 0) {
+        reviewTopicsEl.innerHTML = reviewItems.map((item) => `<li>${item}</li>`).join('');
+        reviewListEl.classList.add('has-items');
+        allGoodEl.classList.remove('show');
+      } else {
+        reviewListEl.classList.remove('has-items');
+        if (checked === cards.length && correctCount === cards.length) {
+          allGoodEl.classList.add('show');
+        } else {
+          allGoodEl.classList.remove('show');
+        }
+      }
+    }
+
+    document.querySelectorAll('.check-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const qid = card.dataset.qid;
+        const status = btn.dataset.status;
+
+        if (state[qid] === status) {
+          delete state[qid];
+          card.classList.remove('status-correct', 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => b.classList.remove('active'));
+        } else {
+          state[qid] = status;
+          card.classList.remove('status-correct', 'status-review');
+          card.classList.add(status === 'correct' ? 'status-correct' : 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => {
+            b.classList.toggle('active', b.dataset.status === status);
+          });
+        }
+        updateSummary();
+      });
+    });
+
+    // 4. Stopwatch Timer
+    let seconds = 0;
+    let timerId = null;
+    const timerDisplay = document.getElementById('timer-display');
+    const timerToggle = document.getElementById('timer-toggle');
+    const timerReset = document.getElementById('timer-reset');
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    timerToggle.addEventListener('click', () => {
+      if (timerId) {
+        clearInterval(timerId);
+        timerId = null;
+        timerToggle.textContent = '繼續';
+      } else {
+        timerId = setInterval(() => {
+          seconds++;
+          timerDisplay.textContent = formatTime(seconds);
+        }, 1000);
+        timerToggle.textContent = '暫停';
+      }
+    });
+
+    timerReset.addEventListener('click', () => {
+      clearInterval(timerId);
+      timerId = null;
+      seconds = 0;
+      timerDisplay.textContent = '00:00';
+      timerToggle.textContent = '開始';
+    });
+  </script>
+</body>
+</html>

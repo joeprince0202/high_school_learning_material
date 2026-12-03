@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高二英文期末考衝刺計畫｜65 → 80 分＋學測雙軌攻略</title>
+
+  <!-- Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e5e2dc;
+      --primary: #d97706;
+      --primary-dark: #b45309;
+      --primary-soft: #fffbeb;
+      --navy: #1e3a5f;
+      --navy-soft: #eff6ff;
+      --teal: #0f766e;
+      --teal-soft: #f0fdfa;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --success: #16a34a;
+      --success-soft: #f0fdf4;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(30, 41, 59, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    /* Sticky Top Nav & Progress */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+    }
+
+    .topbar-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 6px;
+      transition: all 0.15s;
+    }
+
+    .nav-links a:hover {
+      color: var(--navy);
+      background: var(--navy-soft);
+    }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .progress-bar-bg {
+      width: 110px;
+      height: 8px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--success));
+      transition: width 0.25s ease;
+    }
+
+    .btn-sm {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .btn-sm:hover {
+      background: #f1f5f9;
+    }
+
+    .btn-print {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .btn-print:hover {
+      background: #152c4a;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1000px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #1e3a5f 0%, #2b5876 55%, #b45309 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 34px 36px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 1.8rem;
+      letter-spacing: 0.5px;
+    }
+
+    .hero p {
+      margin: 0 0 20px;
+      opacity: 0.93;
+      font-size: 0.98rem;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+    }
+
+    .kpi-item {
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(4px);
+      padding: 12px 15px;
+      border-radius: 10px;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      opacity: 0.85;
+    }
+
+    .kpi-val {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-top: 38px;
+      scroll-margin-top: 72px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--navy);
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      color: var(--navy);
+    }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 1.08rem;
+      color: #0f172a;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+    }
+
+    /* Step Cards (Translation 4 steps) */
+    .step-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .step-badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .step-card h4 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: #0f172a;
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    /* 5-Second Checklist Box */
+    .checklist-banner {
+      background: var(--primary-soft);
+      border: 1px solid #fde68a;
+      border-left: 5px solid var(--primary);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-top: 16px;
+    }
+
+    .checklist-banner h4 {
+      margin: 0 0 10px;
+      color: var(--primary-dark);
+      font-size: 1.02rem;
+    }
+
+    .check-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .check-pill {
+      background: #fff;
+      border: 1px solid #fcd34d;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #78350f;
+      font-weight: 500;
+    }
+
+    /* Allocation Bar */
+    .alloc-bar {
+      display: flex;
+      height: 28px;
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 12px 0 16px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .alloc-new {
+      width: 55%;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .alloc-old {
+      width: 30%;
+      background: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .alloc-mag {
+      width: 15%;
+      background: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #f1f5f9;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    /* Week Cards with Interactive Checkboxes */
+    .week-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .week-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .week-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .week-badge {
+      background: var(--navy);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .week-badge.final {
+      background: var(--danger);
+    }
+
+    .week-title h3 {
+      margin: 0;
+      font-size: 1.08rem;
+      color: #0f172a;
+    }
+
+    .week-goal {
+      font-size: 0.84rem;
+      color: var(--teal);
+      background: var(--teal-soft);
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .task-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .task-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      transition: background 0.15s;
+    }
+
+    .task-item:hover {
+      background: #f8fafc;
+    }
+
+    .task-item input[type="checkbox"] {
+      margin-top: 5px;
+      width: 17px;
+      height: 17px;
+      accent-color: var(--success);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .task-item label {
+      cursor: pointer;
+      font-size: 0.95rem;
+      flex: 1;
+    }
+
+    .task-item.done label {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    .tag-mini {
+      display: inline-block;
+      font-size: 0.74rem;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-weight: 600;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .tag-weekday { background: #e0e7ff; color: #3730a3; }
+    .tag-weekend { background: #fef3c7; color: #92400e; }
+    .tag-trans { background: #fee2e2; color: #991b1b; }
+
+    /* Grammar Landmine Cards */
+    .landmine-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--danger);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .landmine-card h4 {
+      margin: 0 0 8px;
+      font-size: 0.98rem;
+      color: #991b1b;
+    }
+
+    .landmine-card p {
+      margin: 0 0 8px;
+      font-size: 0.89rem;
+      color: #334155;
+    }
+
+    .example-box {
+      background: #f8fafc;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.86rem;
+      font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+    }
+
+    .ex-bad { color: var(--danger); display: block; margin-bottom: 3px; }
+    .ex-good { color: var(--success); font-weight: 600; display: block; }
+
+    /* Score Diagnosis Calculator */
+    .diag-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+
+    .diag-field label {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .diag-field input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+
+    .diag-result {
+      background: var(--navy-soft);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 0.93rem;
+      color: var(--navy);
+      margin-top: 10px;
+    }
+
+    /* Print Styles */
+    @media print {
+      .topbar, .btn-sm { display: none !important; }
+      body { background: #fff; }
+      .card, .week-card, .step-card, .landmine-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      .hero {
+        background: #1e3a5f !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 24px 20px; }
+      .hero h1 { font-size: 1.45rem; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Topbar -->
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-links">
+        <a href="#sec-trans">翻譯急救</a>
+        <a href="#sec-strategy">全冊配重</a>
+        <a href="#sec-routine">每週課表</a>
+        <a href="#sec-5weeks">5 週進度</a>
+        <a href="#sec-landmines">6 大地雷</a>
+        <a href="#sec-diag">失分體檢</a>
+      </div>
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <div class="progress-wrap">
+          <span>進度：<span id="prog-text">0 / 0</span></span>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" id="prog-bar"></div>
+          </div>
+        </div>
+        <button class="btn-sm" id="reset-btn" type="button">重設勾選</button>
+        <button class="btn-sm btn-print" onclick="window.print()" type="button">列印計畫</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- Hero Banner -->
+    <header class="hero">
+      <span class="hero-tag">高二英文期末考 × 學測雙軌衝刺計畫</span>
+      <h1>龍騰全冊 ＋ LiveABC｜從 65 分衝向 80 分實戰指南</h1>
+      <p>針對「中譯英扣分最多」的痛點量身打造：用「減法複習」吃下全冊基本盤，用「句型回譯＋5 秒防扣分法」把翻譯失分砍半，同時累積高三學測中譯英與作文的關鍵實力。</p>
+      <div class="kpi-grid">
+        <div class="kpi-item">
+          <div class="kpi-label">分數目標</div>
+          <div class="kpi-val">65 分 → 80 分（+15 分）</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-label">考試範圍</div>
+          <div class="kpi-val">龍騰版全冊 ＋ LiveABC</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-label">首要突破口</div>
+          <div class="kpi-val">中譯英與核心句型（+8~10 分）</div>
+        </div>
+        <div class="kpi-item">
+          <div class="kpi-label">每日投入時間</div>
+          <div class="kpi-val">平日 50 分｜假日 1.5 小時</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== 區塊一：翻譯急救 ==================== -->
+    <section class="section" id="sec-trans">
+      <div class="section-head">
+        <span class="section-num">1</span>
+        <h2>攻克最大痛點：「中譯英」4 步拆解法 ＋ 5 秒防扣分清單</h2>
+      </div>
+      <p style="margin-top:0; color:var(--muted);">
+        龍騰版段考翻譯 85% 以上都是由<strong>「當課 Patterns in Use 句型 ＋ Idioms 片語 ＋ 核心動詞」</strong>拼裝而成。寫翻譯時嚴格照下面 4 步驟，避免邊想邊寫造成語序錯亂：
+      </p>
+
+      <div class="grid-4">
+        <div class="step-card">
+          <span class="step-badge">STEP 1</span>
+          <h4>抓主詞與主要動詞</h4>
+          <p>先寫出中文最核心的「誰＋做了什麼」，建立英文主幹，不要照中文逐字硬翻。</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">STEP 2</span>
+          <h4>套句型與片語</h4>
+          <p>看到提示語氣（如「不僅…而且…」、「伴隨著…」），立刻套用龍騰課本的 Patterns 與片語。</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">STEP 3</span>
+          <h4>補修飾語與時地</h4>
+          <p>把形容詞子句、介係詞片語放回正確位置（英文習慣先講重點，最後放時間、地點）。</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">STEP 4</span>
+          <h4>5 秒防扣分檢查</h4>
+          <p>每寫完一句停 5 秒掃描五大扣分點，單靠這一步通常就能多撿回 4～6 分！</p>
+        </div>
+      </div>
+
+      <div class="checklist-banner">
+        <h4>⚡ 考場「5 秒防扣分檢查清單」（每寫完一句翻譯必查！）</h4>
+        <div class="check-pills">
+          <span class="check-pill">① 時態一致嗎？（現在 / 過去 / 完成）</span>
+          <span class="check-pill">② 主詞三單加 -s 了嗎？</span>
+          <span class="check-pill">③ 主動還是被動（be + p.p.）？</span>
+          <span class="check-pill">④ 可數名詞有沒有裸奔（a / the / -s）？</span>
+          <span class="check-pill">⑤ 片語介係詞與關鍵拼字正確嗎？</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊二：全冊配重與讀法 ==================== -->
+    <section class="section" id="sec-strategy">
+      <div class="section-head">
+        <span class="section-num">2</span>
+        <h2>龍騰全冊 × LiveABC 精力配重與精準讀法</h2>
+      </div>
+
+      <div class="card">
+        <h3>🎯 期末考「全冊減法複習」精力分配原則</h3>
+        <p style="margin:0; font-size:0.92rem; color:var(--muted);">
+          考全冊時老師不可能考太冷門的細節，切忌每課平均用力！請把主力押在新進度與舊進度的「高頻骨架」上：
+        </p>
+        <div class="alloc-bar">
+          <div class="alloc-new">新進度（最後 3 課）55%</div>
+          <div class="alloc-old">舊進度（前 6 課）30%</div>
+          <div class="alloc-mag">雜誌 15%</div>
+        </div>
+
+        <div class="grid-2" style="margin-top:16px;">
+          <div style="background:#f8fafc; padding:16px; border-radius:10px; border:1px solid var(--border);">
+            <h4 style="margin:0 0 8px; color:var(--navy);">📘 龍騰課本怎麼讀最有效？</h4>
+            <ul style="margin:0; padding-left:18px; font-size:0.91rem;">
+              <li><strong>新進度（L7～L9）精讀</strong>：核心動詞／名詞手寫拼字、片語必背、課文內用到句型的句子反覆朗讀與回譯。</li>
+              <li><strong>舊進度（L1～L6）減法複習</strong>：不重讀整篇課文！只搶三樣東西：① 前兩次段考錯題 ② 每課 2 個 <em>Patterns in Use</em> 句型 ③ <em>Idioms and Phrases</em> 片語。</li>
+              <li><strong>必做「遮英文回譯」</strong>：蓋住習作／講義例句的英文，看中文重寫英文，紅筆圈出扣分處。</li>
+            </ul>
+          </div>
+          <div style="background:#f8fafc; padding:16px; border-radius:10px; border:1px solid var(--border);">
+            <h4 style="margin:0 0 8px; color:var(--teal);">📰 LiveABC 雜誌（兼顧學測閱讀＋作文）</h4>
+            <ul style="margin:0; padding-left:18px; font-size:0.91rem;">
+              <li><strong>第 1 遍（5 分鐘）</strong>：不查字典直接速讀，練學測閱讀速度，用一句中文總結大意。</li>
+              <li><strong>第 2 遍（8 分鐘）</strong>：畫出 Word Bank 單字、實用片語與一字多義（段考克漏字常客）。</li>
+              <li><strong>學測加值（2 分鐘）</strong>：每篇挑 1 個生活化好句抄進筆記本，直接累積高三學測作文素材！</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊三：每週雙軌作息 ==================== -->
+    <section class="section" id="sec-routine">
+      <div class="section-head">
+        <span class="section-num">3</span>
+        <h2>每週雙軌固定節奏（可長期執行的時間表）</h2>
+      </div>
+      <div class="card" style="padding:0; overflow:hidden;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:18%;">時段</th>
+              <th style="width:16%;">時間</th>
+              <th style="width:42%;">具體執行內容</th>
+              <th style="width:24%;">對應目標</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>週一～週五</strong></td>
+              <td>15 分鐘</td>
+              <td>龍騰單字手寫（必拼動詞／名詞）＋片語搭配詞</td>
+              <td>穩拿字彙與克漏字</td>
+            </tr>
+            <tr>
+              <td><strong>週一～週五</strong></td>
+              <td>15 分鐘</td>
+              <td><strong>每日翻譯特訓</strong>：3 句龍騰句型回譯 ＋ 5 秒自改檢查</td>
+              <td><strong style="color:var(--danger);">直接救回 8～10 分</strong></td>
+            </tr>
+            <tr>
+              <td><strong>週一～週五</strong></td>
+              <td>15～20 分鐘</td>
+              <td>LiveABC 當月文章 1 篇（速讀＋畫重點片語）</td>
+              <td>顧段考雜誌＋學測閱測</td>
+            </tr>
+            <tr>
+              <td><strong>週六</strong></td>
+              <td>1.5 小時</td>
+              <td>① 總測驗本週龍騰＋LiveABC 單字片語<br />② 寫 2 篇學測型閱讀測驗（限時 15 分鐘）</td>
+              <td>累積學測閱讀語感與速度</td>
+            </tr>
+            <tr>
+              <td><strong>週日</strong></td>
+              <td>1.5 小時</td>
+              <td>① 重寫本週錯過的翻譯句（直到零錯誤）<br />② 練 4 句學測歷屆中譯英 ＋ 寫 1 段 80 字短文（套用本週 2 個句型）</td>
+              <td>高二文法轉化為學測作文力</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊四：5 週期末考衝刺進度表 ==================== -->
+    <section class="section" id="sec-5weeks">
+      <div class="section-head">
+        <span class="section-num">4</span>
+        <h2>期末考 5 週全冊衝刺進度表（可勾選打卡，自動存檔）</h2>
+      </div>
+
+      <!-- Week 1 -->
+      <div class="week-card">
+        <div class="week-header">
+          <div class="week-title">
+            <span class="week-badge">第 1 週</span>
+            <h3>新進度啟動 ＋ 舊進度 L1～L2 回溫</h3>
+          </div>
+          <span class="week-goal">目標：補齊前兩次段考舊漏洞</span>
+        </div>
+        <ul class="task-list">
+          <li class="task-item">
+            <input type="checkbox" id="t-w1-1" />
+            <label for="t-w1-1"><span class="tag-mini tag-weekday">平日</span>跟緊學校新進度（L7），每天手寫核心單字與 3 句句型回譯。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w1-2" />
+            <label for="t-w1-2"><span class="tag-mini tag-weekday">平日</span>舊進度減法複習：快速掃過 L1、L2 的片語與 4 個核心句型，只背忘記的字。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w1-3" />
+            <label for="t-w1-3"><span class="tag-mini tag-weekday">平日</span>LiveABC 照進度每天讀 1 篇並標記片語。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w1-4" />
+            <label for="t-w1-4"><span class="tag-mini tag-weekend">週末</span>拿出「第一次、第二次段考考卷」，把當初錯的翻譯與文法題全部重寫一遍！</label>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Week 2 -->
+      <div class="week-card">
+        <div class="week-header">
+          <div class="week-title">
+            <span class="week-badge">第 2 週</span>
+            <h3>新進度推進 ＋ 舊進度 L3～L4 回溫</h3>
+          </div>
+          <span class="week-goal">目標：建立翻譯 5 秒檢查反射動作</span>
+        </div>
+        <ul class="task-list">
+          <li class="task-item">
+            <input type="checkbox" id="t-w2-1" />
+            <label for="t-w2-1"><span class="tag-mini tag-weekday">平日</span>完成新進度（L8）單字、片語與課文重點句標記。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w2-2" />
+            <label for="t-w2-2"><span class="tag-mini tag-weekday">平日</span>舊進度減法複習：掃完 L3、L4 的片語與 4 個核心句型。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w2-3" />
+            <label for="t-w2-3"><span class="tag-mini tag-trans">翻譯特訓</span>週末從 L1～L4 各抽 2 句做「遮英文中翻英」（共 8 句），嚴格執行 5 秒檢查自改。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w2-4" />
+            <label for="t-w2-4"><span class="tag-mini tag-weekend">週末</span>寫 2 篇學測型閱讀測驗（限時 15 分鐘）維持課外閱讀手感。</label>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Week 3 -->
+      <div class="week-card">
+        <div class="week-header">
+          <div class="week-title">
+            <span class="week-badge">第 3 週</span>
+            <h3>新進度收尾 ＋ 製作「全冊句型總表」</h3>
+          </div>
+          <span class="week-goal">目標：全冊 9 課骨架全部打通</span>
+        </div>
+        <ul class="task-list">
+          <li class="task-item">
+            <input type="checkbox" id="t-w3-1" />
+            <label for="t-w3-1"><span class="tag-mini tag-weekday">平日</span>完成新進度最後一課（L9）單字、片語與句型消化。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w3-2" />
+            <label for="t-w3-2"><span class="tag-mini tag-weekday">平日</span>掃完舊進度 L5、L6 的片語與核心句型，LiveABC 持續每日 1 篇。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w3-3" />
+            <label for="t-w3-3"><span class="tag-mini tag-weekend">週末</span><strong>製作 1～2 張 A4「全冊句型總表」</strong>：列出全冊約 18 個 Patterns in Use，每個句型配 1 句中英對照例句。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w3-4" />
+            <label for="t-w3-4"><span class="tag-mini tag-trans">翻譯特訓</span>專攻新進度 L7～L9 核心句型＋片語，手寫 8 句中翻英並徹底訂正。</label>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Week 4 -->
+      <div class="week-card">
+        <div class="week-header">
+          <div class="week-title">
+            <span class="week-badge">第 4 週</span>
+            <h3>全冊整合刷題 ＋ 實戰配速模擬</h3>
+          </div>
+          <span class="week-goal">目標：抓出最後漏洞並練足翻譯時間</span>
+        </div>
+        <ul class="task-list">
+          <li class="task-item">
+            <input type="checkbox" id="t-w4-1" />
+            <label for="t-w4-1"><span class="tag-mini tag-weekday">平日</span>每 2 天完成 1 份全冊複習卷或段考考古題（選擇＋翻譯都要寫，絕不跳過非選）。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w4-2" />
+            <label for="t-w4-2"><span class="tag-mini tag-trans">急救本</span>把寫錯的翻譯字彙、片語介係詞、時態錯誤全部集中抄進「考前急救小本本」。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w4-3" />
+            <label for="t-w4-3"><span class="tag-mini tag-weekend">週六模考</span>嚴格計時 50～60 分鐘完成 1 份完整全冊模擬考，確保留至少 15 分鐘給翻譯與非選。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w4-4" />
+            <label for="t-w4-4"><span class="tag-mini tag-weekend">週日驗收</span>將全冊 9 課的 <em>Idioms and Phrases</em> 做一次「看中寫英」總驗收。</label>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Week 5 -->
+      <div class="week-card" style="border-left: 5px solid var(--danger);">
+        <div class="week-header">
+          <div class="week-title">
+            <span class="week-badge final">第 5 週（考前 7 天）</span>
+            <h3>收斂搶分期：把 80 分鎖進口袋</h3>
+          </div>
+          <span class="week-goal" style="background:var(--danger-soft); color:var(--danger);">目標：基本分零失誤</span>
+        </div>
+        <ul class="task-list">
+          <li class="task-item">
+            <input type="checkbox" id="t-w5-1" />
+            <label for="t-w5-1"><span class="tag-mini tag-weekday">Day -7 ~ -4</span>每天複習 2～3 課的「打星號單字」＋「全冊句型總表」，每天手寫 5 句跨課綜合翻譯。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w5-2" />
+            <label for="t-w5-2"><span class="tag-mini tag-weekday">Day -3 ~ -2</span>LiveABC 考試範圍單字片語總掃描 ＋ 重做本週模考與前兩次段考所有錯題。</label>
+          </li>
+          <li class="task-item">
+            <input type="checkbox" id="t-w5-3" />
+            <label for="t-w5-3"><span class="tag-mini tag-trans">考前一天</span><strong>不碰新難題！</strong>只看「全冊句型總表」與「考前急救小本本」，晚上 11 點前就寢。</label>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊五：6 大翻譯句型地雷 ==================== -->
+    <section class="section" id="sec-landmines">
+      <div class="section-head">
+        <span class="section-num">5</span>
+        <h2>高二全冊 × 學測：最容易扣分的 6 大翻譯句型地雷</h2>
+      </div>
+      <div class="grid-2">
+        <div class="landmine-card">
+          <h4>1. 分詞構句（V-ing / p.p. 開頭）</h4>
+          <p>最常錯在「主被動判斷錯誤」，以及前後兩句主詞不一致。</p>
+          <div class="example-box">
+            <span class="ex-bad">✗ Surprising by the news, he couldn't say a word.</span>
+            <span class="ex-good">✓ Surprised by the news, he couldn't say a word.</span>
+          </div>
+        </div>
+
+        <div class="landmine-card">
+          <h4>2. 附帶狀況 with + O + OC</h4>
+          <p>看受詞與動作的關係：主動用 V-ing、被動用 p.p.、狀態用形容詞或介詞片語。</p>
+          <div class="example-box">
+            <span class="ex-bad">✗ He sat there with his arms crossing.</span>
+            <span class="ex-good">✓ He sat there with his arms crossed.</span>
+          </div>
+        </div>
+
+        <div class="landmine-card">
+          <h4>3. 虛受詞 find / make / consider + it + adj. + to V</h4>
+          <p>最常犯的致命失誤就是漏掉虛受詞 <strong>it</strong>！</p>
+          <div class="example-box">
+            <span class="ex-bad">✗ I find difficult to memorize all the words.</span>
+            <span class="ex-good">✓ I find it difficult to memorize all the words.</span>
+          </div>
+        </div>
+
+        <div class="landmine-card">
+          <h4>4. 關係子句（逗點後禁 that／介詞＋which）</h4>
+          <p>非限定用法（逗點後）不可用 that；關係副詞 where / when 後面要接完整句。</p>
+          <div class="example-box">
+            <span class="ex-bad">✗ He failed the test, that made him sad.</span>
+            <span class="ex-good">✓ He failed the test, which made him sad.</span>
+          </div>
+        </div>
+
+        <div class="landmine-card">
+          <h4>5. 假設語氣與 as if</h4>
+          <p>與現在事實相反用過去式（be 動詞用 were）；與過去事實相反用 had + p.p.。</p>
+          <div class="example-box">
+            <span class="ex-bad">✗ He talks as if he knows everything.</span>
+            <span class="ex-good">✓ He talks as if he knew everything.</span>
+          </div>
+        </div>
+
+        <div class="landmine-card">
+          <h4>6. 否定副詞開頭倒裝（Not only / Never / Only when）</h4>
+          <p>否定詞放句首時，後面的主句一定要把「助動詞提到主詞前面」。</p>
+          <div class="example-box">
+            <span class="ex-bad">✗ Not only he speaks English, but he also writes well.</span>
+            <span class="ex-good">✓ Not only does he speak English, but he also writes well.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 區塊六：考後失分體檢器 ==================== -->
+    <section class="section" id="sec-diag">
+      <div class="section-head">
+        <span class="section-num">6</span>
+        <h2>段考失分體檢器（考完立刻定位下次搶分點）</h2>
+      </div>
+      <div class="card">
+        <p style="margin:0 0 10px; font-size:0.92rem; color:var(--muted);">
+          輸入你上次（或模擬考）各題型被扣掉的分數，系統會自動幫你計算目前分數並標出最優先的搶分項目：
+        </p>
+        <div class="diag-grid">
+          <div class="diag-field">
+            <label for="loss-vocab">單字與詞彙扣分</label>
+            <input type="number" id="loss-vocab" min="0" max="100" value="8" />
+          </div>
+          <div class="diag-field">
+            <label for="loss-cloze">克漏字／文意選填扣分</label>
+            <input type="number" id="loss-cloze" min="0" max="100" value="7" />
+          </div>
+          <div class="diag-field">
+            <label for="loss-read">閱讀／LiveABC 扣分</label>
+            <input type="number" id="loss-read" min="0" max="100" value="6" />
+          </div>
+          <div class="diag-field">
+            <label for="loss-trans">翻譯與句型非選扣分</label>
+            <input type="number" id="loss-trans" min="0" max="100" value="14" />
+          </div>
+        </div>
+        <div class="diag-result" id="diag-output"></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // 1. LocalStorage persistence for checkboxes
+    const STORAGE_KEY = 'eng_final_plan_checks_v1';
+    const checkboxes = document.querySelectorAll('.task-item input[type="checkbox"]');
+    const progText = document.getElementById('prog-text');
+    const progBar = document.getElementById('prog-bar');
+
+    function loadChecks() {
+      let saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      } catch (e) {}
+      checkboxes.forEach((cb) => {
+        if (saved[cb.id]) {
+          cb.checked = true;
+          cb.closest('.task-item').classList.add('done');
+        }
+      });
+      updateProgress();
+    }
+
+    function saveChecks() {
+      const data = {};
+      checkboxes.forEach((cb) => {
+        if (cb.checked) data[cb.id] = true;
+      });
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      } catch (e) {}
+    }
+
+    function updateProgress() {
+      const total = checkboxes.length;
+      let done = 0;
+      checkboxes.forEach((cb) => {
+        if (cb.checked) done++;
+      });
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      progText.textContent = `${done} / ${total} (${pct}%)`;
+      progBar.style.width = `${pct}%`;
+    }
+
+    checkboxes.forEach((cb) => {
+      cb.addEventListener('change', () => {
+        cb.closest('.task-item').classList.toggle('done', cb.checked);
+        saveChecks();
+        updateProgress();
+      });
+    });
+
+    document.getElementById('reset-btn').addEventListener('click', () => {
+      if (confirm('確定要重設所有進度勾選嗎？')) {
+        checkboxes.forEach((cb) => {
+          cb.checked = false;
+          cb.closest('.task-item').classList.remove('done');
+        });
+        saveChecks();
+        updateProgress();
+      }
+    });
+
+    loadChecks();
+
+    // 2. Score loss diagnosis calculator
+    const lossInputs = [
+      { id: 'loss-vocab', name: '單字與詞彙' },
+      { id: 'loss-cloze', name: '克漏字／文意選填' },
+      { id: 'loss-read', name: '閱讀／LiveABC' },
+      { id: 'loss-trans', name: '翻譯與句型非選' }
+    ];
+
+    function updateDiagnosis() {
+      let totalLoss = 0;
+      const items = lossInputs.map((item) => {
+        const val = Math.max(0, Number(document.getElementById(item.id).value) || 0);
+        totalLoss += val;
+        return { name: item.name, loss: val };
+      });
+      const score = Math.max(0, 100 - totalLoss);
+      items.sort((a, b) => b.loss - a.loss);
+
+      const gap = Math.max(0, 80 - score);
+      const out = document.getElementById('diag-output');
+
+      if (score >= 80) {
+        out.innerHTML = `<strong>目前分數：${score} 分</strong> 🎉 已經達成 80 分目標！接下來可以針對扣分最多的「<strong>${items[0].name}</strong>（-${items[0].loss} 分）」再微調，往 85～90 分邁進。`;
+      } else {
+        out.innerHTML = `<strong>目前分數：${score} 分</strong>（距離 80 分還差 <strong>${gap} 分</strong>）。<br />優先搶分順序：① <strong>${items[0].name}</strong>（扣 ${items[0].loss} 分）→ ② <strong>${items[1].name}</strong>（扣 ${items[1].loss} 分）。只要把前兩大失分區各救回一半以上，就能穩穩突破 80 分！`;
+      }
+    }
+
+    lossInputs.forEach((item) => {
+      document.getElementById(item.id).addEventListener('input', updateDiagnosis);
+    });
+    updateDiagnosis();
+  </script>
+</body>
+</html>
