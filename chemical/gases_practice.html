@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高二化學｜氣體單元自我檢測練習卷</title>
+
+  <!-- Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for crisp math & chemistry formula rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '$', right: '$', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+
+  <style>
+    :root {
+      --bg: #f7f5fb;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e4dff0;
+      --primary: #7c3aed;
+      --primary-hover: #6d28d9;
+      --primary-soft: #f5f3ff;
+      --success: #16a34a;
+      --success-soft: #f0fdf4;
+      --warning: #d97706;
+      --warning-soft: #fffbeb;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --accent: #0f766e;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    /* Top Sticky Toolbar */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+    }
+
+    .toolbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .home-link {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      border: 1px solid #ddd6fe;
+    }
+
+    .home-link:hover {
+      background: #ede9fe;
+    }
+
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .timer-btn {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .timer-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .score-pill {
+      font-size: 0.88rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .score-pill strong {
+      color: var(--text);
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 960px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+
+    /* Exam Header */
+    .exam-header {
+      background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 58%, #9333ea 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 32px 36px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .exam-header h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      letter-spacing: 0.5px;
+    }
+
+    .exam-header p {
+      margin: 0 0 18px;
+      opacity: 0.93;
+      font-size: 0.96rem;
+    }
+
+    .exam-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.86rem;
+    }
+
+    .meta-chip {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    /* Section Header */
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 34px 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary);
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: #0f172a;
+    }
+
+    .section-title span {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    /* Question Card */
+    .question-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease;
+    }
+
+    .question-card.status-correct {
+      border-left: 5px solid var(--success);
+    }
+
+    .question-card.status-review {
+      border-left: 5px solid var(--danger);
+    }
+
+    .q-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .q-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .q-num {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .badge {
+      font-size: 0.78rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .badge-basic {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-mid {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .badge-hard {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    .badge-topic {
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .q-points {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .q-body {
+      font-size: 1.02rem;
+      margin-bottom: 16px;
+    }
+
+    .q-body p {
+      margin: 0 0 10px;
+    }
+
+    .diagram-box {
+      display: flex;
+      justify-content: center;
+      margin: 14px 0 18px;
+      padding: 14px;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 10px;
+    }
+
+    /* Options (Multiple Choice) */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      background: #fff;
+    }
+
+    .option-label:hover {
+      background: var(--primary-soft);
+      border-color: #c4b5fd;
+    }
+
+    .option-label input[type="radio"] {
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Fill-in & Calculation Inputs */
+    .answer-input-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .answer-input {
+      padding: 8px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      font-family: inherit;
+      min-width: 150px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    .answer-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+    }
+
+    .scratchpad {
+      width: 100%;
+      min-height: 92px;
+      padding: 10px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      resize: vertical;
+      margin-bottom: 14px;
+      background: #fdfcff;
+    }
+
+    .scratchpad:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+    }
+
+    /* Solution Toggle Area */
+    .q-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .toggle-sol-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #ddd6fe;
+      padding: 7px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .toggle-sol-btn:hover {
+      background: #ede9fe;
+    }
+
+    .toggle-sol-btn[aria-expanded="true"] {
+      background: #e2e8f0;
+      color: #334155;
+      border-color: #cbd5e1;
+    }
+
+    /* Solution Box (Hidden by default) */
+    .solution-box {
+      display: none;
+      margin-top: 16px;
+      padding: 18px 20px;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      animation: fadeIn 0.22s ease;
+    }
+
+    .solution-box.open {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sol-answer {
+      display: inline-block;
+      background: #ccfbf1;
+      color: #115e59;
+      padding: 4px 12px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    .sol-steps {
+      font-size: 0.96rem;
+      color: #334155;
+    }
+
+    .sol-steps p {
+      margin: 0 0 8px;
+    }
+
+    .sol-tip {
+      margin-top: 12px;
+      padding: 10px 14px;
+      background: var(--warning-soft);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #92400e;
+    }
+
+    /* Self-check buttons inside solution */
+    .self-check-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #e2e8f0;
+      flex-wrap: wrap;
+    }
+
+    .self-check-label {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .check-btn {
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+
+    .check-btn.correct:hover,
+    .check-btn.correct.active {
+      background: var(--success);
+      color: #fff;
+      border-color: var(--success);
+    }
+
+    .check-btn.review:hover,
+    .check-btn.review.active {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    /* Summary Diagnostic Card */
+    .summary-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      margin-top: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .summary-card h3 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: #0f172a;
+    }
+
+    .summary-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .stat-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+    }
+
+    .stat-box .stat-val {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .stat-box .stat-label {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .review-list {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--danger-soft);
+      border-radius: 10px;
+      color: #991b1b;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .review-list.has-items {
+      display: block;
+    }
+
+    .all-good-msg {
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--success-soft);
+      border-radius: 10px;
+      color: #166534;
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .all-good-msg.show {
+      display: block;
+    }
+
+    /* Print Styles */
+    @media print {
+      .toolbar, .toggle-sol-btn, .self-check-bar, .summary-card {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+      }
+      .question-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      .exam-header {
+        background: #6d28d9 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .exam-header {
+        padding: 22px 20px;
+      }
+      .question-card {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Toolbar -->
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="toolbar-left">
+        <a class="home-link" href="../index.html">← 回首頁</a>
+        <div class="timer-box">
+          <span>計時：<span id="timer-display">00:00</span></span>
+          <button class="timer-btn" id="timer-toggle" type="button">開始</button>
+          <button class="timer-btn" id="timer-reset" type="button" style="background:#64748b;">重設</button>
+        </div>
+        <div class="score-pill">
+          已核對：<strong id="checked-count">0</strong> / 12 題｜預估得分：<strong id="current-score">0</strong> / 100
+        </div>
+      </div>
+      <div class="toolbar-actions">
+        <button class="btn" id="expand-all-btn" type="button">全部展開詳解</button>
+        <button class="btn" id="collapse-all-btn" type="button">全部隱藏詳解</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">列印練習卷</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Exam Header -->
+    <header class="exam-header">
+      <h1>高二化學｜氣體（Gases）自我檢測練習卷</h1>
+      <p>適用範圍：108 課綱選修化學 I「氣體」全單元（壓力計、波以耳／查理定律、理想氣體方程式、道耳頓分壓定律、排水集氣法、格雷姆擴散定律、氣體動力論與真實氣體）。</p>
+      <div class="exam-meta">
+        <span class="meta-chip">共 12 題｜滿分 100 分</span>
+        <span class="meta-chip">$R = 0.082\text{ atm}\cdot\text{L/(mol}\cdot\text{K)}$，$0^\circ\text{C} = 273\text{ K}$</span>
+        <span class="meta-chip">原子量：$\text{H}=1,\;\text{He}=4,\;\text{C}=12,\;\text{N}=14,\;\text{O}=16,\;\text{Na}=23,\;\text{S}=32$</span>
+      </div>
+    </header>
+
+    <!-- ==================== 第一部分：單選題 ==================== -->
+    <div class="section-title">
+      <h2>第一部分：單選題</h2>
+      <span>共 4 題，每題 6 分，計 24 分</span>
+    </div>
+
+    <!-- Q1 -->
+    <article class="question-card" data-qid="1" data-points="6" data-topic="查理定律與絕對溫度">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 1 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">查理定律</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>定量理想氣體在定壓下，將溫度由 $27^\circ\text{C}$ 升高至 $327^\circ\text{C}$ 時，其體積將變為原來的多少倍？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q1" value="A" /> (A) $1.5$ 倍</label>
+        <label class="option-label"><input type="radio" name="q1" value="B" /> (B) $2$ 倍</label>
+        <label class="option-label"><input type="radio" name="q1" value="C" /> (C) $4$ 倍</label>
+        <label class="option-label"><input type="radio" name="q1" value="D" /> (D) $12.1$ 倍</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) $2$ 倍</div>
+        <div class="sol-steps">
+          <p>1. 氣體定律中的溫度一律須換算為<strong>絕對溫度（$\text{K}$）</strong>：
+            $$T_1 = 27 + 273 = 300\text{ K}$$
+            $$T_2 = 327 + 273 = 600\text{ K}$$
+          </p>
+          <p>2. 由查理定律（定壓、定量時 $V \propto T$）：
+            $$\frac{V_2}{V_1} = \frac{T_2}{T_1} = \frac{600}{300} = 2\text{ 倍}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>氣體計算的第一個陷阱就是直接拿攝氏溫度相除！只要看到 ${}^\circ\text{C}$，第一件事就是加上 $273$ 換成 $\text{K}$。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q2 -->
+    <article class="question-card" data-qid="2" data-points="6" data-topic="氣體動力論與真實氣體">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 2 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">動力論與真實氣體</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>關於理想氣體與真實氣體的敘述，下列何者<strong>正確</strong>？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q2" value="A" /> (A) 真實氣體在「低溫、高壓」條件下，最接近理想氣體</label>
+        <label class="option-label"><input type="radio" name="q2" value="B" /> (B) 同溫下，不同種類氣體分子的平均動能與分子量成反比</label>
+        <label class="option-label"><input type="radio" name="q2" value="C" /> (C) 同溫下，分子量越小的氣體，其分子方均根速率越快</label>
+        <label class="option-label"><input type="radio" name="q2" value="D" /> (D) 理想氣體分子間具微弱凡得瓦力，且分子本體佔有固定體積</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(C)</div>
+        <div class="sol-steps">
+          <p>• (A) 錯誤：真實氣體在「<strong>高溫、低壓</strong>」下，分子間距大且動能高，分子體積與分子間引力可忽略，最接近理想氣體。</p>
+          <p>• (B) 錯誤：氣體分子平均動能 $E_k = \dfrac{3}{2}RT$ <strong>只與絕對溫度有關</strong>，與氣體種類或分子量無關。</p>
+          <p>• (C) 正確：由方均根速率公式 $u_{\text{rms}} = \sqrt{\dfrac{3RT}{M}}$，同溫下 $M$ 越小，分子移動速率越快。</p>
+          <p>• (D) 錯誤：理想氣體假設分子間「完全無作用力」且分子本身「不佔體積」。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>記住兩句黃金口訣：「同溫即同平均動能」、「高溫低壓最理想」！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q3 -->
+    <article class="question-card" data-qid="3" data-points="6" data-topic="開管式水銀壓力計">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 3 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">壓力計與單位換算</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>如圖，在一大氣壓（$76\text{ cmHg}$）下，以開管式水銀壓力計測量某密閉容器內的氣體壓力，測得右側（大氣端）水銀面比左側（氣體端）水銀面高出 $19\text{ cm}$。則該容器內的氣體壓力為何？</p>
+        <div class="diagram-box">
+          <svg width="300" height="175" viewBox="0 0 300 175" aria-label="開管式水銀壓力計示意圖">
+            <!-- Bulb -->
+            <circle cx="70" cy="68" r="34" fill="#f5f3ff" stroke="#4c1d95" stroke-width="2.2" />
+            <text x="53" y="73" font-size="14" font-weight="700" fill="#4c1d95">Gas</text>
+            <!-- Connecting neck to U-tube -->
+            <path d="M 103 68 L 145 68 L 145 140 A 25 25 0 0 0 195 140 L 195 25" fill="none" stroke="#334155" stroke-width="14" stroke-linecap="butt" />
+            <path d="M 103 68 L 145 68 L 145 140 A 25 25 0 0 0 195 140 L 195 25" fill="none" stroke="#ffffff" stroke-width="10" />
+            <!-- Mercury fill: left level y=115, right level y=55 -->
+            <path d="M 145 115 L 145 140 A 25 25 0 0 0 195 140 L 195 55" fill="none" stroke="#94a3b8" stroke-width="10" />
+            <!-- Height diff markers -->
+            <line x1="152" y1="115" x2="225" y2="115" stroke="#dc2626" stroke-dasharray="3 3" stroke-width="1.3" />
+            <line x1="202" y1="55" x2="225" y2="55" stroke="#dc2626" stroke-dasharray="3 3" stroke-width="1.3" />
+            <line x1="218" y1="55" x2="218" y2="115" stroke="#dc2626" stroke-width="1.6" />
+            <text x="226" y="90" font-size="13" font-weight="700" fill="#dc2626">19 cm</text>
+            <!-- Atmosphere label -->
+            <text x="173" y="18" font-size="12" font-weight="700" fill="#0f766e">大氣 (76 cmHg)</text>
+          </svg>
+        </div>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q3" value="A" /> (A) $0.75\text{ atm}$</label>
+        <label class="option-label"><input type="radio" name="q3" value="B" /> (B) $1.00\text{ atm}$</label>
+        <label class="option-label"><input type="radio" name="q3" value="C" /> (C) $1.25\text{ atm}$</label>
+        <label class="option-label"><input type="radio" name="q3" value="D" /> (D) $1.50\text{ atm}$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(C) $1.25\text{ atm}$</div>
+        <div class="sol-steps">
+          <p>1. 因為氣體把水銀往右側（大氣端）推高了 $19\text{ cm}$，代表容器內氣體壓力<strong>大於</strong>大氣壓力：</p>
+          <p>$$P_{\text{gas}} = P_{\text{atm}} + 19\text{ cmHg} = 76 + 19 = 95\text{ cmHg}$$</p>
+          <p>2. 換算為大氣壓（$\text{atm}$）：
+            $$P_{\text{gas}} = \frac{95}{76}\text{ atm} = \frac{5}{4}\text{ atm} = 1.25\text{ atm}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>開管壓力計判讀原則：「哪一邊液面較低，那一邊壓力就較大」，直接取兩管同水平面壓力相等列式最不易出錯！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q4 -->
+    <article class="question-card" data-qid="4" data-points="6" data-topic="格雷姆擴散定律">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 4 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">格雷姆擴散定律</span>
+        </div>
+        <span class="q-points">6 分</span>
+      </div>
+      <div class="q-body">
+        <p>同溫同壓下，氦氣（$\text{He}$）與二氧化硫（$\text{SO}_2$）的擴散速率比 $r_{\text{He}} : r_{\text{SO}_2}$ 為何？</p>
+      </div>
+      <div class="options-grid">
+        <label class="option-label"><input type="radio" name="q4" value="A" /> (A) $1 : 4$</label>
+        <label class="option-label"><input type="radio" name="q4" value="B" /> (B) $4 : 1$</label>
+        <label class="option-label"><input type="radio" name="q4" value="C" /> (C) $16 : 1$</label>
+        <label class="option-label"><input type="radio" name="q4" value="D" /> (D) $1 : 16$</label>
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(B) $4 : 1$</div>
+        <div class="sol-steps">
+          <p>1. 計算分子量：$M_{\text{He}} = 4$，$M_{\text{SO}_2} = 32 + 16 \times 2 = 64$。</p>
+          <p>2. 由格雷姆擴散定律，同溫同壓下擴散速率與分子量平方根成反比：
+            $$\frac{r_{\text{He}}}{r_{\text{SO}_2}} = \sqrt{\frac{M_{\text{SO}_2}}{M_{\text{He}}}} = \sqrt{\frac{64}{4}} = \sqrt{16} = 4 \implies 4 : 1$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>質量越輕的氣體跑越快！如果題目改問「逸散相同莫耳數所需的<strong>時間比</strong>」，則是與速率成反比（$t_1 : t_2 = \sqrt{M_1} : \sqrt{M_2}$）。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第二部分：填充題 ==================== -->
+    <div class="section-title">
+      <h2>第二部分：填充題</h2>
+      <span>共 5 題，每題 8 分，計 40 分</span>
+    </div>
+
+    <!-- Q5 -->
+    <article class="question-card" data-qid="5" data-points="8" data-topic="波以耳定律">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 5 題</span>
+          <span class="badge badge-basic">基礎</span>
+          <span class="badge badge-topic">波以耳定律</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>某定溫下，將 $2\text{ L}$、壓力為 $3\text{ atm}$ 的氮氣，壓縮至體積變為 $0.5\text{ L}$，則壓縮後的氣體壓力變為 ______ $\text{atm}$。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>你的答案：</label>
+        <input class="answer-input" type="text" placeholder="請輸入壓力 (atm)" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$12\text{ atm}$</div>
+        <div class="sol-steps">
+          <p>由波以耳定律（定溫、定量時 $P_1 V_1 = P_2 V_2$）：</p>
+          <p>$$3 \times 2 = P_2 \times 0.5 \implies P_2 = \frac{6}{0.5} = 12\text{ atm}$$</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>體積壓縮為原來的 $\dfrac{1}{4}$，壓力即變為原來的 $4$ 倍。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q6 -->
+    <article class="question-card" data-qid="6" data-points="8" data-topic="理想氣體方程式求分子量（PM=dRT）">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 6 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">$PM = dRT$ 求分子量</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>在 $27^\circ\text{C}$、$1.64\text{ atm}$ 下，測得某未知氣體的密度為 $2.0\text{ g/L}$，則此未知氣體的分子量為 ______。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>你的答案：</label>
+        <input class="answer-input" type="text" placeholder="請輸入分子量" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$30$</div>
+        <div class="sol-steps">
+          <p>由理想氣體方程式變形 $PV = \dfrac{w}{M}RT \implies PM = dRT$：</p>
+          <p>1. 溫度 $T = 27 + 273 = 300\text{ K}$。</p>
+          <p>2. 代入數值：
+            $$1.64 \times M = 2.0 \times 0.082 \times 300 = 2.0 \times 24.6 = 49.2$$
+            $$M = \frac{49.2}{1.64} = 30$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>遇到「密度 $d$（$\text{g/L}$）」與「分子量 $M$」立刻默念口訣「<strong>$PM = dRT$</strong>」，並記得 $0.082 \times 300 = 24.6$，考試約分超快！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q7 -->
+    <article class="question-card" data-qid="7" data-points="8" data-topic="道耳頓分壓定律與連通容器混合">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 7 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">連通容器分壓</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>如圖，定溫下兩球形容器以細管（體積不計）及活栓相連：左球容積 $2\text{ L}$，裝有 $3\text{ atm}$ 的 $\text{N}_2$；右球容積 $3\text{ L}$，裝有 $2\text{ atm}$ 的 $\text{O}_2$。打開活栓使兩氣體充分混合（溫度不變，兩者不反應），則混合後 $\text{N}_2$ 的分壓為 ______ $\text{atm}$，容器內的總壓力為 ______ $\text{atm}$。</p>
+        <div class="diagram-box">
+          <svg width="310" height="120" viewBox="0 0 310 120" aria-label="雙球形容器連通管混合氣體圖">
+            <!-- Connecting tube -->
+            <rect x="115" y="54" width="80" height="12" fill="#e2e8f0" stroke="#475569" stroke-width="1.6" />
+            <!-- Valve -->
+            <rect x="148" y="46" width="14" height="28" rx="3" fill="#dc2626" />
+            <text x="142" y="40" font-size="11" font-weight="700" fill="#dc2626">活栓</text>
+            <!-- Left bulb -->
+            <circle cx="75" cy="60" r="42" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2" />
+            <text x="64" y="52" font-size="14" font-weight="700" fill="#1e3a8a">N₂</text>
+            <text x="49" y="70" font-size="12" fill="#334155">2 L, 3 atm</text>
+            <!-- Right bulb -->
+            <circle cx="235" cy="60" r="48" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.2" />
+            <text x="224" y="52" font-size="14" font-weight="700" fill="#166534">O₂</text>
+            <text x="208" y="70" font-size="12" fill="#334155">3 L, 2 atm</text>
+          </svg>
+        </div>
+      </div>
+      <div class="answer-input-row">
+        <label>$\text{N}_2$ 分壓：</label>
+        <input class="answer-input" type="text" placeholder="atm" />
+        <label>總壓力：</label>
+        <input class="answer-input" type="text" placeholder="atm" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$\text{N}_2$ 分壓為 $1.2\text{ atm}$；總壓力為 $2.4\text{ atm}$</div>
+        <div class="sol-steps">
+          <p>打開活栓後，總體積 $V_{\text{total}} = 2 + 3 = 5\text{ L}$，各氣體各自遵守波以耳定律：</p>
+          <p>1. $P_{\text{N}_2} = \dfrac{3 \times 2}{5} = 1.2\text{ atm}$。</p>
+          <p>2. $P_{\text{O}_2} = \dfrac{2 \times 3}{5} = 1.2\text{ atm}$。</p>
+          <p>3. 由道耳頓分壓定律：$P_{\text{total}} = P_{\text{N}_2} + P_{\text{O}_2} = 1.2 + 1.2 = 2.4\text{ atm}$。</p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>定溫混合不反應氣體，直接套用 $P_{\text{total}} V_{\text{total}} = P_1 V_1 + P_2 V_2$ 即可秒算總壓！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q8 -->
+    <article class="question-card" data-qid="8" data-points="8" data-topic="排水集氣法與飽和蒸氣壓">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 8 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">排水集氣法</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>在 $25^\circ\text{C}$、大氣壓力為 $760\text{ mmHg}$ 下，以排水集氣法收集氧氣（已知 $25^\circ\text{C}$ 水的飽和蒸氣壓為 $24\text{ mmHg}$，水銀密度為 $13.6\text{ g/cm}^3$）。</p>
+        <p>(1) 若集氣瓶內外水面等高，瓶內氧氣分壓為 ______ $\text{mmHg}$。</p>
+        <p>(2) 若集氣瓶內水面比瓶外高出 $13.6\text{ cm}$，則此時瓶內氧氣分壓為 ______ $\text{mmHg}$。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>(1) 等高時：</label>
+        <input class="answer-input" type="text" placeholder="mmHg" />
+        <label>(2) 高出 13.6 cm：</label>
+        <input class="answer-input" type="text" placeholder="mmHg" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $736\text{ mmHg}$；(2) $726\text{ mmHg}$</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 瓶內外水面等高時，瓶內總壓等於大氣壓：
+            $$P_{\text{O}_2} + P_{\text{H}_2\text{O}} = 760 \implies P_{\text{O}_2} = 760 - 24 = 736\text{ mmHg}$$
+          </p>
+          <p><strong>(2)</strong> 水柱高 $13.6\text{ cm}$ 相當於水銀柱高 $\dfrac{13.6}{13.6} = 1\text{ cmHg} = 10\text{ mmHg}$。</p>
+          <p>因瓶內水面較高，故瓶內總壓加上水柱壓才等於大氣壓：
+            $$(P_{\text{O}_2} + 24) + 10 = 760 \implies P_{\text{O}_2} = 726\text{ mmHg}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>排水集氣法兩大必查：① 記得扣掉「水的飽和蒸氣壓」；② 水柱高度除以 $13.6$ 才能換成水銀柱高！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q9 -->
+    <article class="question-card" data-qid="9" data-points="8" data-topic="氣體擴散相遇位置">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 9 題</span>
+          <span class="badge badge-hard">挑戰</span>
+          <span class="badge badge-topic">擴散相遇位置</span>
+        </div>
+        <span class="q-points">8 分</span>
+      </div>
+      <div class="q-body">
+        <p>有一長 $100\text{ cm}$ 的玻璃管，在同溫同壓下，同時由左端通入氨氣（$\text{NH}_3$）與右端通入氯化氫氣體（$\text{HCl}$），兩氣體相遇會產生白煙（$\text{NH}_4\text{Cl}$）。為簡化計算，將兩者分子量近似取為 $\text{NH}_3 \approx 16$、$\text{HCl} \approx 36$，則白煙最先生成的位置距離<strong>左端</strong>約 ______ $\text{cm}$。</p>
+      </div>
+      <div class="answer-input-row">
+        <label>距離左端：</label>
+        <input class="answer-input" type="text" placeholder="cm" />
+      </div>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：$60\text{ cm}$</div>
+        <div class="sol-steps">
+          <p>1. 由格雷姆擴散定律求速率比：
+            $$\frac{r_{\text{NH}_3}}{r_{\text{HCl}}} = \sqrt{\frac{M_{\text{HCl}}}{M_{\text{NH}_3}}} = \sqrt{\frac{36}{16}} = \frac{6}{4} = \frac{3}{2}$$
+          </p>
+          <p>2. 相同時間內，兩氣體走過的距離比等於速率比（$3 : 2$），故白煙生成處距左端（$\text{NH}_3$ 端）為：
+            $$100 \times \frac{3}{3 + 2} = 60\text{ cm}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>白煙一定會生成在「分子量較大、跑得較慢的那一端（$\text{HCl}$ 端）」附近，可用來快速檢查答案是否合理！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 第三部分：計算與素養應用題 ==================== -->
+    <div class="section-title">
+      <h2>第三部分：計算與素養應用題</h2>
+      <span>共 3 題，每題 12 分，計 36 分</span>
+    </div>
+
+    <!-- Q10 -->
+    <article class="question-card" data-qid="10" data-points="12" data-topic="氣體化學反應與分壓變化">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 10 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">氣體反應與限量試劑</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>定溫下，將 $2\text{ L}$、$3\text{ atm}$ 的 $\text{NO}_{(g)}$ 與 $1\text{ L}$、$4.5\text{ atm}$ 的 $\text{O}_{2(g)}$ 一同充入一容積固定為 $3\text{ L}$ 的密閉鋼瓶中，兩者完全反應生成 $\text{NO}_{2(g)}$：
+          $$2\text{NO}_{(g)} + \text{O}_{2(g)} \longrightarrow 2\text{NO}_{2(g)}$$
+          （假設反應前後溫度不變，且不考慮 $\text{NO}_2$ 聚合為 $\text{N}_2\text{O}_4$）
+        </p>
+        <p>(1) 剛充入鋼瓶尚未反應前，兩氣體各自的初始分壓 $P_{\text{NO}}$ 與 $P_{\text{O}_2}$ 為何？（4 分）</p>
+        <p>(2) 指出限量試劑，並求反應完全後，鋼瓶內各種氣體的分壓。（4 分）</p>
+        <p>(3) 求反應完全後，鋼瓶內的總壓力為多少 $\text{atm}$？（4 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $P_{\text{NO}} = 2\text{ atm}$、$P_{\text{O}_2} = 1.5\text{ atm}$；(2) $\text{NO}$ 為限量試劑，反應後 $P_{\text{NO}}=0$、$P_{\text{O}_2}=0.5\text{ atm}$、$P_{\text{NO}_2}=2.0\text{ atm}$；(3) 總壓 $2.5\text{ atm}$</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 充入 $3\text{ L}$ 鋼瓶時，由波以耳定律求初始分壓：
+            $$P_{\text{NO},0} = \frac{3 \times 2}{3} = 2\text{ atm},\quad P_{\text{O}_2,0} = \frac{4.5 \times 1}{3} = 1.5\text{ atm}$$
+          </p>
+          <p><strong>(2)</strong> 定溫定容下 $P \propto n$，可直接用壓力（$\text{atm}$）做反應係數計算：</p>
+          <p>• 反應式：$2\text{NO} + \text{O}_2 \longrightarrow 2\text{NO}_2$<br />
+             • 初壓：$2.0\text{ atm}$、$1.5\text{ atm}$、$0\text{ atm}$<br />
+             • 變化：$-2.0\text{ atm}$、$-1.0\text{ atm}$、$+2.0\text{ atm}$（故 <strong>$\text{NO}$ 為限量試劑</strong>）<br />
+             • 末壓：$P_{\text{NO}} = 0\text{ atm}$、$P_{\text{O}_2} = 0.5\text{ atm}$、$P_{\text{NO}_2} = 2.0\text{ atm}$。
+          </p>
+          <p><strong>(3)</strong> 反應後總壓力：
+            $$P_{\text{total}} = 0.5 + 2.0 = 2.5\text{ atm}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>在「定溫定容」下，壓力變化直接正比於莫耳數變化，不需要算出實際莫耳數就能快速解題！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q11 -->
+    <article class="question-card" data-qid="11" data-points="12" data-topic="莫耳分率、總壓與理想氣體方程式">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 11 題</span>
+          <span class="badge badge-mid">進階</span>
+          <span class="badge badge-topic">莫耳分率與理想氣體方程式</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>將 $3.2\text{ g}$ 甲烷（$\text{CH}_4$）與 $13.2\text{ g}$ 二氧化碳（$\text{CO}_2$）一同注入一容積為 $4.1\text{ L}$ 的密閉容器中，並將溫度維持在 $27^\circ\text{C}$。</p>
+        <p>(1) 求容器中 $\text{CH}_4$ 與 $\text{CO}_2$ 各自的莫耳數與莫耳分率。（4 分）</p>
+        <p>(2) 求容器內的總壓力 $P_{\text{total}}$。（4 分）</p>
+        <p>(3) 求 $\text{CH}_4$ 的分壓 $P_{\text{CH}_4}$。（4 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $n_{\text{CH}_4}=0.2\text{ mol}\;(X=0.4)$、$n_{\text{CO}_2}=0.3\text{ mol}\;(X=0.6)$；(2) $3.0\text{ atm}$；(3) $1.2\text{ atm}$</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 分子量 $M_{\text{CH}_4} = 16$、$M_{\text{CO}_2} = 44$：
+            $$n_{\text{CH}_4} = \frac{3.2}{16} = 0.2\text{ mol},\quad n_{\text{CO}_2} = \frac{13.2}{44} = 0.3\text{ mol}$$
+            總莫耳數 $n_{\text{total}} = 0.2 + 0.3 = 0.5\text{ mol}$，故莫耳分率為：
+            $$X_{\text{CH}_4} = \frac{0.2}{0.5} = 0.4,\quad X_{\text{CO}_2} = \frac{0.3}{0.5} = 0.6$$
+          </p>
+          <p><strong>(2)</strong> 溫度 $T = 300\text{ K}$，由 $P_{\text{total}} V = n_{\text{total}} RT$：
+            $$P_{\text{total}} = \frac{0.5 \times 0.082 \times 300}{4.1} = \frac{0.5 \times 24.6}{4.1} = 0.5 \times 6 = 3.0\text{ atm}$$
+          </p>
+          <p><strong>(3)</strong> 由道耳頓分壓定律 $P_i = X_i \cdot P_{\text{total}}$：
+            $$P_{\text{CH}_4} = 0.4 \times 3.0 = 1.2\text{ atm}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>混合氣體中，總壓只取決於「總莫耳數」，不看氣體種類；各成分分壓則等於「莫耳分率 × 總壓」。</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q12 -->
+    <article class="question-card" data-qid="12" data-points="12" data-topic="安全氣囊化學計量與理想氣體素養">
+      <div class="q-header">
+        <div class="q-title-group">
+          <span class="q-num">第 12 題</span>
+          <span class="badge badge-hard">素養應用</span>
+          <span class="badge badge-topic">安全氣囊與化學計量</span>
+        </div>
+        <span class="q-points">12 分</span>
+      </div>
+      <div class="q-body">
+        <p>汽車安全氣囊在發生撞擊時，內部的疊氮化鈉（$\text{NaN}_3$）會在數十毫秒內受熱劇烈分解，產生大量氮氣使氣囊迅速膨脹，其未平衡反應式如下：
+          $$\text{NaN}_{3(s)} \longrightarrow \text{Na}_{(s)} + \text{N}_{2(g)}$$
+          假設某安全氣囊完全膨脹後的體積為 $49.2\text{ L}$，內部溫度為 $27^\circ\text{C}$，壓力為 $1.5\text{ atm}$。
+        </p>
+        <p>(1) 寫出上述反應的完整平衡化學反應式。（2 分）</p>
+        <p>(2) 氣囊完全膨脹時，內部含有多少莫耳的氮氣（$\text{N}_2$）？（5 分）</p>
+        <p>(3) 承 (2)，至少需要多少克的疊氮化鈉（$\text{NaN}_3$）完全分解，才能產生足夠的氮氣？（5 分）</p>
+      </div>
+      <textarea class="scratchpad" placeholder="可在此區記錄你的計算過程與答案..."></textarea>
+      <div class="q-footer">
+        <button class="toggle-sol-btn" type="button" aria-expanded="false">查看詳解 ▼</button>
+      </div>
+      <div class="solution-box">
+        <div class="sol-answer">標準答案：(1) $2\text{NaN}_{3(s)} \longrightarrow 2\text{Na}_{(s)} + 3\text{N}_{2(g)}$；(2) $3.0\text{ mol}$；(3) $130\text{ g}$</div>
+        <div class="sol-steps">
+          <p><strong>(1)</strong> 平衡反應式：
+            $$2\text{NaN}_{3(s)} \longrightarrow 2\text{Na}_{(s)} + 3\text{N}_{2(g)}$$
+          </p>
+          <p><strong>(2)</strong> 由理想氣體方程式 $n = \dfrac{PV}{RT}$（$T = 300\text{ K}$）：
+            $$n_{\text{N}_2} = \frac{1.5 \times 49.2}{0.082 \times 300} = \frac{1.5 \times 49.2}{24.6} = 1.5 \times 2 = 3.0\text{ mol}$$
+          </p>
+          <p><strong>(3)</strong> 由係數比 $n_{\text{NaN}_3} : n_{\text{N}_2} = 2 : 3$，生成 $3.0\text{ mol}$ 氮氣需消耗 $2.0\text{ mol}$ 疊氮化鈉。</p>
+          <p>計算 $\text{NaN}_3$ 莫耳質量：$23 + 14 \times 3 = 65\text{ g/mol}$，故所需質量為：
+            $$2.0 \times 65 = 130\text{ g}$$
+          </p>
+        </div>
+        <div class="sol-tip"><strong>觀念提示：</strong>學測與分科測驗最愛考「生活情境＋平衡反應式＋$PV=nRT$＋化學計量」一條龍題型，牢記 $24.6$ 與其倍數（$49.2$、$73.8$）能大幅加快心算速度！</div>
+        <div class="self-check-bar">
+          <span class="self-check-label">自我檢核：</span>
+          <button class="check-btn correct" type="button" data-status="correct">我答對了 ✓</button>
+          <button class="check-btn review" type="button" data-status="review">觀念還不熟 ✗</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- ==================== 自我診斷報告 ==================== -->
+    <section class="summary-card" id="summary-section">
+      <h3>📊 學習狀況自我診斷</h3>
+      <p style="margin:0; color:var(--muted); font-size:0.92rem;">
+        作答完畢並展開各題詳解後，點選每題下方的「我答對了 ✓」或「觀念還不熟 ✗」，系統會自動整理你的得分與需要加強的單元。
+      </p>
+      <div class="summary-stats">
+        <div class="stat-box">
+          <div class="stat-val" id="sum-score">0</div>
+          <div class="stat-label">預估得分（滿分 100）</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="sum-correct" style="color:var(--success);">0</div>
+          <div class="stat-label">已掌握題數</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="sum-review" style="color:var(--danger);">0</div>
+          <div class="stat-label">建議複習題數</div>
+        </div>
+      </div>
+
+      <div class="review-list" id="review-list">
+        <strong>建議優先複習的觀念：</strong>
+        <ul id="review-topics" style="margin:8px 0 0; padding-left:20px;"></ul>
+      </div>
+
+      <div class="all-good-msg" id="all-good-msg">
+        🎉 太棒了！你已完成全部 12 題的檢核，化學「氣體」單元的觀念與計算都掌握得非常穩固囉！
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // 1. Toggle individual solutions
+    document.querySelectorAll('.toggle-sol-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const solBox = card.querySelector('.solution-box');
+        const isOpen = solBox.classList.toggle('open');
+        btn.setAttribute('aria-expanded', isOpen);
+        btn.textContent = isOpen ? '隱藏詳解 ▲' : '查看詳解 ▼';
+      });
+    });
+
+    // 2. Expand / Collapse All
+    document.getElementById('expand-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        const solBox = card.querySelector('.solution-box');
+        const btn = card.querySelector('.toggle-sol-btn');
+        solBox.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = '隱藏詳解 ▲';
+      });
+    });
+
+    document.getElementById('collapse-all-btn').addEventListener('click', () => {
+      document.querySelectorAll('.question-card').forEach((card) => {
+        const solBox = card.querySelector('.solution-box');
+        const btn = card.querySelector('.toggle-sol-btn');
+        solBox.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.textContent = '查看詳解 ▼';
+      });
+    });
+
+    // 3. Self-check tracking
+    const state = {};
+
+    function updateSummary() {
+      const cards = document.querySelectorAll('.question-card');
+      let checked = 0;
+      let correctCount = 0;
+      let reviewCount = 0;
+      let score = 0;
+      const reviewItems = [];
+
+      cards.forEach((card) => {
+        const qid = card.dataset.qid;
+        const pts = Number(card.dataset.points);
+        const topic = card.dataset.topic;
+        const st = state[qid];
+
+        if (st === 'correct') {
+          checked++;
+          correctCount++;
+          score += pts;
+        } else if (st === 'review') {
+          checked++;
+          reviewCount++;
+          reviewItems.push(`第 ${qid} 題：${topic}`);
+        }
+      });
+
+      document.getElementById('checked-count').textContent = checked;
+      document.getElementById('current-score').textContent = score;
+      document.getElementById('sum-score').textContent = score;
+      document.getElementById('sum-correct').textContent = correctCount;
+      document.getElementById('sum-review').textContent = reviewCount;
+
+      const reviewListEl = document.getElementById('review-list');
+      const reviewTopicsEl = document.getElementById('review-topics');
+      const allGoodEl = document.getElementById('all-good-msg');
+
+      if (reviewItems.length > 0) {
+        reviewTopicsEl.innerHTML = reviewItems.map((item) => `<li>${item}</li>`).join('');
+        reviewListEl.classList.add('has-items');
+        allGoodEl.classList.remove('show');
+      } else {
+        reviewListEl.classList.remove('has-items');
+        if (checked === cards.length && correctCount === cards.length) {
+          allGoodEl.classList.add('show');
+        } else {
+          allGoodEl.classList.remove('show');
+        }
+      }
+    }
+
+    document.querySelectorAll('.check-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.question-card');
+        const qid = card.dataset.qid;
+        const status = btn.dataset.status;
+
+        if (state[qid] === status) {
+          delete state[qid];
+          card.classList.remove('status-correct', 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => b.classList.remove('active'));
+        } else {
+          state[qid] = status;
+          card.classList.remove('status-correct', 'status-review');
+          card.classList.add(status === 'correct' ? 'status-correct' : 'status-review');
+          card.querySelectorAll('.check-btn').forEach((b) => {
+            b.classList.toggle('active', b.dataset.status === status);
+          });
+        }
+        updateSummary();
+      });
+    });
+
+    // 4. Stopwatch Timer
+    let seconds = 0;
+    let timerId = null;
+    const timerDisplay = document.getElementById('timer-display');
+    const timerToggle = document.getElementById('timer-toggle');
+    const timerReset = document.getElementById('timer-reset');
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    timerToggle.addEventListener('click', () => {
+      if (timerId) {
+        clearInterval(timerId);
+        timerId = null;
+        timerToggle.textContent = '繼續';
+      } else {
+        timerId = setInterval(() => {
+          seconds++;
+          timerDisplay.textContent = formatTime(seconds);
+        }, 1000);
+        timerToggle.textContent = '暫停';
+      }
+    });
+
+    timerReset.addEventListener('click', () => {
+      clearInterval(timerId);
+      timerId = null;
+      seconds = 0;
+      timerDisplay.textContent = '00:00';
+      timerToggle.textContent = '開始';
+    });
+  </script>
+</body>
+</html>
