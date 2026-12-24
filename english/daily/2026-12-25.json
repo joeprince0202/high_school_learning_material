@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-25",
+  "title": "每日英文 25 題特訓｜2026-12-25",
+  "generatedAt": "2026-12-25T06:53:41+08:00",
+  "engine": "Gemini (gemini-flash-latest) / Gemini (gemini-3.5-flash)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "slogan",
+      "pos": "n.",
+      "stem": "The company's new advertising campaign features a catchy ______ that easily sticks in the minds of young consumers.",
+      "options": [
+        "signal",
+        "shelter",
+        "statue",
+        "slogan"
+      ],
+      "optionNotes": [
+        "信號、暗號",
+        "避難所、庇護所",
+        "雕像",
+        "口號、標語"
+      ],
+      "answer": 3,
+      "translation": "這家公司的新廣告活動主打一句朗朗上口的口號，很容易深植在年輕消費者的心中。",
+      "explanation": "由句中的 advertising campaign（廣告活動）及 catchy（朗朗上口的、容易記住的）等線索可知，此處應填入與廣告行銷相關的「口號、標語」，因此選 slogan 最為合適。",
+      "keyPoint": "slogan (n.) 口號、標語；常見搭配：catchy slogan（朗朗上口的標語）、advertising slogan（廣告標語）。",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "provoke",
+      "pos": "v.",
+      "stem": "The politician's offensive remarks were clearly intended to ______ anger and divide the public during the debate.",
+      "options": [
+        "confirm",
+        "explore",
+        "provoke",
+        "forgive"
+      ],
+      "optionNotes": [
+        "確認、證實",
+        "探索、探究",
+        "激起、挑釁",
+        "原諒、寬恕"
+      ],
+      "answer": 2,
+      "translation": "那位政治人物無禮的言論顯然意在辯論期間激起憤怒並分化大眾。",
+      "explanation": "空格後接受詞 anger（憤怒），且前方提及 offensive remarks（無禮冒犯的言論），語境表示引發、激起負面情緒，故應選 provoke（激起、引發）。",
+      "keyPoint": "provoke (v.) 激起、挑釁；常見搭配：provoke anger / a reaction（激起憤怒／反應）。",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "promote",
+      "pos": "v.",
+      "stem": "The government launched several green projects to ______ environmental awareness among elementary school students.",
+      "options": [
+        "promote",
+        "prevent",
+        "destroy",
+        "pollute"
+      ],
+      "optionNotes": [
+        "提倡、促進",
+        "預防、防止",
+        "摧毀、破壞",
+        "污染"
+      ],
+      "answer": 0,
+      "translation": "政府推動了數個綠色計畫，以提升國教學童的環保意識。",
+      "explanation": "句中提及 launched green projects（推動綠色計畫），目的是為了在學生之間「提倡、促進」環境意識（environmental awareness），故填入 promote 符合文意。",
+      "keyPoint": "promote (v.) 促進、提倡；常見搭配：promote awareness / health（促進意識／健康）。",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "dessert",
+      "pos": "n.",
+      "stem": "After finishing our delicious steak dinner, we ordered a slice of chocolate cake for ______.",
+      "options": [
+        "custom",
+        "dessert",
+        "receipt",
+        "journey"
+      ],
+      "optionNotes": [
+        "習俗、慣例",
+        "甜點",
+        "收據、發票",
+        "旅程、旅行"
+      ],
+      "answer": 1,
+      "translation": "在享用完美味的牛排晚餐後，我們點了一塊巧克力蛋糕當作甜點。",
+      "explanation": "由 steak dinner（牛排晚餐）以及 a slice of chocolate cake（一塊巧克力蛋糕）可知，巧克力蛋糕是作為飯後的「甜點」，故選 dessert。",
+      "keyPoint": "dessert (n.) 甜點；常見搭配：have / order ... for dessert（點／吃……當甜點）。",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "voter",
+      "pos": "n.",
+      "stem": "Every registered ______ in the district has the right to cast a ballot in the upcoming mayoral election.",
+      "options": [
+        "voyage",
+        "vehicle",
+        "victim",
+        "voter"
+      ],
+      "optionNotes": [
+        "航行、旅行",
+        "車輛、交通工具",
+        "受害者",
+        "選民、投票人"
+      ],
+      "answer": 3,
+      "translation": "該選區的每位登記選民都有權在即將到來的市長選舉中投票。",
+      "explanation": "線索包含 registered（登記的）、cast a ballot（投票）以及 election（選舉），可知有權投票的對象是「選民」，故選 voter 最符合語境。",
+      "keyPoint": "voter (n.) 選民、投票者；常見搭配：registered voter（合格選民）、eligible voter（有投票權的選民）。",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "wheat",
+      "pos": "n.",
+      "stem": "The local bakery uses flour made from organic ______ to produce its famous traditional French bread.",
+      "options": [
+        "steel",
+        "wheat",
+        "metal",
+        "cloud"
+      ],
+      "optionNotes": [
+        "鋼鐵",
+        "小麥",
+        "金屬",
+        "雲朵"
+      ],
+      "answer": 1,
+      "translation": "這家當地麵包店使用有機小麥製成的麵粉來製作其著名的傳統法國麵包。",
+      "explanation": "題幹提及 bakery（麵包店）、flour（麵粉）與 French bread（法國麵包），用來磨製麵粉的農作物原料應為 wheat（小麥）。",
+      "keyPoint": "wheat (n.) 小麥；常見搭配：wheat flour（小麥麵粉）、wheat field（麥田）。",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "neglect",
+      "pos": "v.",
+      "stem": "Many busy high school students often ______ their health by staying up late to study for exams.",
+      "options": [
+        "forgive",
+        "neglect",
+        "admire",
+        "defend"
+      ],
+      "optionNotes": [
+        "原諒、寬恕",
+        "忽視、疏忽",
+        "欽佩、欣賞",
+        "防衛、辯護"
+      ],
+      "answer": 1,
+      "translation": "許多忙碌的高中生常因為熬夜準備考試而忽視了自己的健康。",
+      "explanation": "後句 staying up late（熬夜）對 health（健康）是不良的行為，表示學生「忽略、疏於照顧」健康，因此選 neglect 最合邏輯。",
+      "keyPoint": "neglect (v.) 忽視、疏於照顧；常見搭配：neglect one's health / duties（忽視健康／職責）。",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "hose",
+      "pos": "n.",
+      "stem": "The firefighter quickly attached the long water ______ to the hydrant before putting out the flame.",
+      "options": [
+        "gate",
+        "cape",
+        "pill",
+        "hose"
+      ],
+      "optionNotes": [
+        "大門",
+        "披肩、斗篷",
+        "藥丸",
+        "水管、軟管"
+      ],
+      "answer": 3,
+      "translation": "消防員在撲滅火焰之前，迅速將長水管接上了消防栓。",
+      "explanation": "由 firefighter（消防員）、hydrant（消防栓）與 putting out the flame（滅火）等語境線索，可知接在消防栓上的器具是 long water hose（長水管）。",
+      "keyPoint": "hose (n.) 軟管、水管；常見搭配：garden hose（花園水管）、fire hose（消防水帶）。",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "essential",
+      "pos": "adj.",
+      "stem": "Drinking enough clean water is absolutely ______ for keeping our bodies healthy and functioning properly.",
+      "options": [
+        "suspicious",
+        "temporary",
+        "primitive",
+        "essential"
+      ],
+      "optionNotes": [
+        "可疑的",
+        "暫時的",
+        "原始的",
+        "不可或缺的、必要的"
+      ],
+      "answer": 3,
+      "translation": "飲用足夠的乾淨水對於維持身體健康與正常運作絕對是不可或缺的。",
+      "explanation": "句中說明喝水對於維持身體健康與運作的極度重要性，absolutely essential for... 表示「對……而言絕對是必要的」，文意完全吻合。",
+      "keyPoint": "essential (adj.) 必要的、不可或缺的；常見搭配：be essential to / for（對……不可或缺）。",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "artificial",
+      "pos": "adj.",
+      "stem": "This orange juice contains no ______ flavors or colors, so it tastes just like fresh fruit.",
+      "options": [
+        "generous",
+        "passionate",
+        "artificial",
+        "historical"
+      ],
+      "optionNotes": [
+        "慷慨的、大方的",
+        "熱情的",
+        "人造的、人工的",
+        "歷史的"
+      ],
+      "answer": 2,
+      "translation": "這款柳橙汁不含人工香料或色素，因此嘗起來就像新鮮水果一樣。",
+      "explanation": "空格修飾 flavors or colors（調味香料或色素），後文補充 tastes just like fresh fruit（嘗起來就像新鮮水果），可知是不含「人工的」添加物，選 artificial 最恰當。",
+      "keyPoint": "artificial (adj.) 人工的、人造的；常見搭配：artificial flavors / colors / intelligence（人工香料／色素／人工智慧）。",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "paragraph",
+      "pos": "n.",
+      "stem": "The essay was well-structured, but the teacher suggested adding a transitional ______ between the third and fourth sections.",
+      "options": [
+        "paragraph",
+        "monument",
+        "skeleton",
+        "catalogue"
+      ],
+      "optionNotes": [
+        "段落",
+        "紀念碑",
+        "骨骼/架構",
+        "目錄/冊子"
+      ],
+      "answer": 0,
+      "translation": "這篇短文結構很好，但老師建議在第三段與第四段之間加入一個過渡段落。",
+      "explanation": "句意說明老師建議加入過渡「段落」，故選填 paragraph。修飾語 transitional 常與 paragraph 搭配使用。",
+      "keyPoint": "a transitional paragraph 意為「過渡段落」。",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "rehearsal",
+      "pos": "n.",
+      "stem": "Before the grand opening of the play tomorrow night, the actors will have one last dress ______ to ensure everything is perfect.",
+      "options": [
+        "bankruptcy",
+        "applause",
+        "plantation",
+        "rehearsal"
+      ],
+      "optionNotes": [
+        "破產",
+        "掌聲",
+        "農場/種植園",
+        "彩排/預演"
+      ],
+      "answer": 3,
+      "translation": "在明晚舞台劇正式首演之前，演員們將進行最後一次總彩排，以確保一切完美無瑕。",
+      "explanation": "句中提到在舞台劇正式首演前，演員要進行最後一次「彩排」，故選填 rehearsal。dress rehearsal 亦為固定彩排片語。",
+      "keyPoint": "dress rehearsal 表示正式演出前的「總彩排」。",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "offense",
+      "pos": "n.",
+      "stem": "Stealing public property is a serious criminal ______, which can lead to a heavy fine or even imprisonment.",
+      "options": [
+        "sympathy",
+        "offense",
+        "privilege",
+        "glimpse"
+      ],
+      "optionNotes": [
+        "同情心",
+        "罪過/違法行為",
+        "特權",
+        "一瞥"
+      ],
+      "answer": 1,
+      "translation": "偷竊公有財產是嚴重的刑事犯罪行為，可能會導致重罰甚至監禁。",
+      "explanation": "句意強調偷竊屬於嚴重的刑事「犯罪行為/違法行為」，故選填 offense。criminal offense 表示「刑事犯罪」。",
+      "keyPoint": "a criminal offense 指「刑事罪行；違法行為」。",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "recruit",
+      "pos": "v.",
+      "stem": "To expand its market in Asia, the multinational technology company plans to ______ talented software engineers from local universities.",
+      "options": [
+        "subsidize",
+        "suffocate",
+        "demolish",
+        "recruit"
+      ],
+      "optionNotes": [
+        "資助/補助",
+        "使窒息",
+        "拆毀/破壞",
+        "招募/徵求"
+      ],
+      "answer": 3,
+      "translation": "為了擴大在亞洲的市場，這家跨國科技公司計劃從當地大學招募優秀的軟體工程師。",
+      "explanation": "句子提及公司為擴展市場要從大學「招募」工程師，動詞應選填 recruit。",
+      "keyPoint": "recruit talent / engineers 意為「招募人才/工程師」。",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "wig",
+      "pos": "n.",
+      "stem": "To disguise his identity in the play, the actor put on a curly blonde ______ and a fake mustache.",
+      "options": [
+        "wig",
+        "veil",
+        "scarf",
+        "strap"
+      ],
+      "optionNotes": [
+        "假髮",
+        "面紗",
+        "圍巾",
+        "皮帶/肩帶"
+      ],
+      "answer": 0,
+      "translation": "為了在劇中隱藏身分，這位演員戴上了金黃色的捲假髮與假鬍子。",
+      "explanation": "句意表示演員為了喬裝而戴上金黃捲「假髮」，故選填 wig。常與 put on / wear 連用。",
+      "keyPoint": "wear / put on a wig 意為「戴假髮」。",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "transmission",
+      "pos": "n.",
+      "stem": "Wearing masks and washing hands regularly can effectively reduce the airborne ______ of contagious diseases.",
+      "options": [
+        "transmission",
+        "compensation",
+        "subscription",
+        "registration"
+      ],
+      "optionNotes": [
+        "傳播/傳送",
+        "補償/賠償",
+        "訂閱",
+        "登記/註冊"
+      ],
+      "answer": 0,
+      "translation": "配戴口罩與定期洗手能有效減少傳染病經由空氣進行的傳播。",
+      "explanation": "句意說明防疫措施能減少疾病的「傳播」，故選擇疾病傳播的專有名詞 transmission。",
+      "keyPoint": "airborne transmission 指「空氣傳播/飛沫傳播」。",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "trauma",
+      "pos": "n.",
+      "stem": "Surviving the severe car accident left the young victim with deep psychological ______, requiring long-term therapy.",
+      "options": [
+        "diploma",
+        "trauma",
+        "stigma",
+        "dilemma"
+      ],
+      "optionNotes": [
+        "文憑/畢業證書",
+        "創傷/精神打擊",
+        "污名",
+        "進退兩難的困境"
+      ],
+      "answer": 1,
+      "translation": "在嚴重的車禍中倖存下來，給這位年輕受害者留下了深刻的心靈創傷，需要接受長期治療。",
+      "explanation": "句中提到車禍經歷與長期心理治療，可判斷處填入「心理創傷」，故選填 trauma。",
+      "keyPoint": "psychological / emotional trauma 表示「心理/精神創傷」。",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "identification",
+      "pos": "n.",
+      "stem": "Visitors are required to show a valid photo ______ at the security desk before they are allowed to enter the official building.",
+      "options": [
+        "qualification",
+        "identification",
+        "satisfaction",
+        "recommendation"
+      ],
+      "optionNotes": [
+        "資格/條件",
+        "身分證明文件",
+        "滿意",
+        "推薦信"
+      ],
+      "answer": 1,
+      "translation": "訪客在被獲准進入政府大樓前，必須在警衛台出示有效的相片身分證明文件。",
+      "explanation": "進入管制區域需出示「身分證明」，photo identification 即含有照片的身分證件（如 ID、護照等），故選填 identification。",
+      "keyPoint": "photo identification / ID 表示「附有照片的身分證明」。",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "representative",
+      "pos": "n.",
+      "stem": "As a student council ______, Leo attended the national education forum to speak on behalf of his peers.",
+      "options": [
+        "spectator",
+        "ancestor",
+        "architect",
+        "representative"
+      ],
+      "optionNotes": [
+        "觀眾/旁觀者",
+        "祖先",
+        "建築師",
+        "代表"
+      ],
+      "answer": 3,
+      "translation": "作為學生會代表，Leo 出席了全國教育論壇，代表同儕發聲。",
+      "explanation": "句中後段提起 speak on behalf of his peers（代表同儕發聲），可知 Leo 的身分為學生會「代表」，故選代表 representative。",
+      "keyPoint": "student council representative 指「學生會代表」。",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "stool",
+      "pos": "n.",
+      "stem": "Since the kitchen counter was quite tall, we bought several wooden ______ so everyone could sit and enjoy breakfast together.",
+      "options": [
+        "couch",
+        "bench",
+        "stool",
+        "pillow"
+      ],
+      "optionNotes": [
+        "長沙發",
+        "長椅",
+        "高腳凳/無靠背椅",
+        "枕頭"
+      ],
+      "answer": 2,
+      "translation": "由於廚房中島吧檯相當高，我們買了幾張木製高腳凳，這樣大家就能坐在一起享用早餐。",
+      "explanation": "搭配高吧檯（counter）通常會使用高腳凳或無靠背椅，四個選項中僅 stool 符合此類椅子的意思。",
+      "keyPoint": "bar stool / wooden stool 常用於搭配吧檯的高腳椅。",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "account for",
+      "pos": "phr.",
+      "stem": "Bad weather could not entirely ______ the delay of the train; signal malfunctions were later identified as another major cause.",
+      "options": [
+        "put off",
+        "account for",
+        "bring about",
+        "call off"
+      ],
+      "optionNotes": [
+        "延期/推遲",
+        "解釋/說明...的原因",
+        "引起/導致",
+        "取消"
+      ],
+      "answer": 1,
+      "translation": "惡劣天氣無法完全解釋火車誤點的原因；號碼號誌故障隨後被認定為另一個主要原因。",
+      "explanation": "句意表示壞天氣無法完全「解釋/說明」火車延誤的原因。account for 即為「解釋…的原因；佔…比例」。",
+      "keyPoint": "account for N. = explain the cause of N.（解釋…的原因）。",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "live up to",
+      "pos": "phr.",
+      "stem": "The highly anticipated movie failed to ______ the audience's high expectations, receiving poor reviews from critics.",
+      "options": [
+        "get along with",
+        "live up to",
+        "look down on",
+        "catch up with"
+      ],
+      "optionNotes": [
+        "與...和睦相處",
+        "符合/不辜負",
+        "輕視/看不起",
+        "趕上/追上"
+      ],
+      "answer": 1,
+      "translation": "這部深受期待的電影未能符合觀眾的高期望，收到了影評人的差評。",
+      "explanation": "搭配名詞 expectations（期望）時，習慣使用 live up to 意為「符合/不辜負（期待或標準）」。",
+      "keyPoint": "live up to expectations / standards（符合期待/標準）。",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "take ... for granted",
+      "pos": "phr.",
+      "stem": "We should never ______ the sacrifices our parents make for us, but instead express our heartfelt gratitude to them.",
+      "options": [
+        "take for granted",
+        "keep in touch with",
+        "run out of",
+        "pay attention to"
+      ],
+      "optionNotes": [
+        "視為理所當然",
+        "與...保持聯絡",
+        "用盡/耗盡",
+        "注意"
+      ],
+      "answer": 0,
+      "translation": "我們絕不應該將父母為我們所作的犧牲視為理所當然，而應表達我們心底的感激。",
+      "explanation": "後半句提到要表達感激，可知前半句勸誡不要將父母的付出「視為理所當然」，故選 take ... for granted。",
+      "keyPoint": "take A for granted 意為「將 A 視為理所當然」。",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "be accustomed to",
+      "pos": "prep.",
+      "stem": "Having lived in a cold northern country for years, David is fully accustomed ______ freezing winter temperatures.",
+      "options": [
+        "with",
+        "at",
+        "to",
+        "for"
+      ],
+      "optionNotes": [
+        "介係詞 with",
+        "介係詞 at",
+        "介係詞 to",
+        "介係詞 for"
+      ],
+      "answer": 2,
+      "translation": "在寒冷的北方國家生活多年後，David 完全習慣了嚴寒的冬季氣溫。",
+      "explanation": "be accustomed 習慣搭配介係詞 to（其中 to 為介係詞，後接名詞或 V-ing），故選 to。",
+      "keyPoint": "be accustomed to + N / V-ing = be used to + N / V-ing（習慣於...）。",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "consist of",
+      "pos": "prep.",
+      "stem": "The committee, which was established to solve the local traffic problem, consists ______ seven experts from various fields.",
+      "options": [
+        "by",
+        "with",
+        "of",
+        "in"
+      ],
+      "optionNotes": [
+        "介係詞 by（藉由...）",
+        "介係詞 with（帶有/和...）",
+        "介係詞 of（由...組成）",
+        "介係詞 in（在於...）"
+      ],
+      "answer": 2,
+      "translation": "為了解決當地交通問題而成立的委員會，是由來自各個領域的七位專家所組成。",
+      "explanation": "表示「由…組成」時動詞 consist 固定搭配介係詞 of。注意 consist of 主動表示被動含義，不可使用被動語態。",
+      "keyPoint": "consist of + N. = be composed of + N. = be made up of + N.（由...所組成）。",
+      "id": 25
+    }
+  ]
+}
