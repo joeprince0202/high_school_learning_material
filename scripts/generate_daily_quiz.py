@@ -34,7 +34,12 @@ MANIFEST_PATH = DAILY_DIR / "manifest.json"
 
 TAIPEI_TZ = dt.timezone(dt.timedelta(hours=8))
 
-GEMINI_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"]
+GEMINI_FALLBACK_MODELS = [
+    "gemini-flash-latest",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
+]
+_DISCOVERED_GEMINI_MODELS: list[str] | None = None
 GITHUB_MODELS_ENDPOINTS = [
     ("https://models.github.ai/inference/chat/completions", "openai/gpt-4o-mini"),
     ("https://models.github.ai/inference/chat/completions", "openai/gpt-4.1-mini"),
@@ -180,11 +185,75 @@ def select_vocab_words(
     return selected
 
 
+def http_get_json(url: str, headers: dict[str, str] | None = None, timeout: int = 30) -> dict[str, Any]:
+    req = urllib.request.Request(url, headers=headers or {}, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:400]
+        raise RuntimeError(f"HTTP {exc.code} {exc.reason}: {body}") from exc
+
+
 def http_post_json(url: str, headers: dict[str, str], payload: dict[str, Any], timeout: int = 90) -> dict[str, Any]:
     data = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers=headers, method="POST")
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:400]
+        raise RuntimeError(f"HTTP {exc.code} {exc.reason}: {body}") from exc
+
+
+def discover_gemini_models(api_key: str) -> list[str]:
+    """Query Gemini models.list to automatically pick currently available flash models."""
+    global _DISCOVERED_GEMINI_MODELS
+    if _DISCOVERED_GEMINI_MODELS is not None:
+        return _DISCOVERED_GEMINI_MODELS
+
+    override = os.environ.get("GEMINI_MODEL", "").strip()
+    candidates: list[str] = []
+    if override:
+        candidates.append(override.removeprefix("models/"))
+
+    candidates.append("gemini-flash-latest")
+
+    excluded_tokens = ("tts", "image", "audio", "live", "native", "robotics", "computer-use", "embedding", "aqa", "vision")
+    try:
+        data = http_get_json(f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}")
+        discovered: list[tuple[tuple[int, int, int], str]] = []
+        for item in data.get("models", []):
+            methods = item.get("supportedGenerationMethods", [])
+            if "generateContent" not in methods:
+                continue
+            name = str(item.get("name", "")).removeprefix("models/")
+            low = name.lower()
+            if not low.startswith("gemini-") or "flash" not in low:
+                continue
+            if any(tok in low for tok in excluded_tokens):
+                continue
+            # Sort key: prefer higher version number, prefer non-lite/non-preview slightly within same version
+            ver_match = re.search(r"gemini-(\d+)(?:\.(\d+))?", low)
+            major = int(ver_match.group(1)) if ver_match else 0
+            minor = int(ver_match.group(2)) if (ver_match and ver_match.group(2)) else 0
+            stability = 2 if ("preview" not in low and "exp" not in low and "lite" not in low) else (1 if "lite" in low else 0)
+            discovered.append(((major, minor, stability), name))
+
+        discovered.sort(key=lambda x: x[0], reverse=True)
+        for _, name in discovered:
+            if name not in candidates:
+                candidates.append(name)
+        print(f"[info] Discovered Gemini models: {candidates[:6]}", file=sys.stderr)
+    except Exception as exc:
+        print(f"[warn] Could not list Gemini models ({exc}); using fallback list.", file=sys.stderr)
+
+    for fb in GEMINI_FALLBACK_MODELS:
+        if fb not in candidates:
+            candidates.append(fb)
+
+    _DISCOVERED_GEMINI_MODELS = candidates[:8]
+    return _DISCOVERED_GEMINI_MODELS
 
 
 def strip_code_fences(text: str) -> str:
@@ -196,9 +265,11 @@ def strip_code_fences(text: str) -> str:
 
 
 def call_gemini(prompt: str, api_key: str) -> tuple[dict[str, Any], str]:
+    models = discover_gemini_models(api_key)
     last_err: Exception | None = None
-    for model in GEMINI_MODELS:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    for model in models:
+        clean_model = model.removeprefix("models/")
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{clean_model}:generateContent?key={api_key}"
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
@@ -209,10 +280,10 @@ def call_gemini(prompt: str, api_key: str) -> tuple[dict[str, Any], str]:
         try:
             res = http_post_json(url, {"Content-Type": "application/json"}, payload)
             text = res["candidates"][0]["content"]["parts"][0]["text"]
-            return json.loads(strip_code_fences(text)), f"Gemini ({model})"
+            return json.loads(strip_code_fences(text)), f"Gemini ({clean_model})"
         except Exception as exc:
             last_err = exc
-            print(f"[warn] Gemini model {model} failed: {exc}", file=sys.stderr)
+            print(f"[warn] Gemini model {clean_model} failed: {exc}", file=sys.stderr)
     raise RuntimeError(f"All Gemini models failed: {last_err}")
 
 
