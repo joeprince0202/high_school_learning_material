@@ -1,0 +1,90 @@
+name: Daily 25-Question English Quiz
+
+on:
+  schedule:
+    # 每天台灣時間 (UTC+8) 早上 06:00 = UTC 前一天 22:00
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '指定測驗日期 YYYY-MM-DD（留空則使用台灣當日日期）'
+        required: false
+        default: ''
+      force:
+        description: '若該日期已有測驗，是否強制重新產出並覆蓋'
+        type: boolean
+        required: false
+        default: false
+      engine:
+        description: 'AI 引擎選擇（auto = 優先 Gemini，無設定時自動改用 GitHub Models）'
+        type: choice
+        required: false
+        default: 'auto'
+        options:
+          - auto
+          - gemini
+          - github
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: daily-english-quiz
+  cancel-in-progress: false
+
+jobs:
+  generate-quiz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install --no-cache-dir pypdf
+
+      - name: Generate daily 25-question English quiz
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_FORCE: ${{ inputs.force }}
+          INPUT_ENGINE: ${{ inputs.engine }}
+        run: |
+          ARGS=()
+          if [ -n "$INPUT_DATE" ]; then
+            ARGS+=(--date "$INPUT_DATE")
+          fi
+          if [ "$INPUT_FORCE" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          if [ -n "$INPUT_ENGINE" ]; then
+            ARGS+=(--engine "$INPUT_ENGINE")
+          fi
+          python scripts/generate_daily_quiz.py "${ARGS[@]}"
+
+      - name: Commit and push daily quiz
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add english/daily/
+          if git diff --cached --quiet; then
+            echo "No new quiz changes to commit."
+            exit 0
+          fi
+          QUIZ_DATE=$(TZ='Asia/Taipei' date +'%Y-%m-%d')
+          if [ -n "$INPUT_DATE" ]; then
+            QUIZ_DATE="$INPUT_DATE"
+          fi
+          git commit -m "feat(english): add daily 25-question quiz (${QUIZ_DATE})"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

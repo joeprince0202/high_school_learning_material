@@ -1,0 +1,15 @@
+{
+  "updatedAt": "2026-12-24T22:31:07+08:00",
+  "count": 1,
+  "latest": "2026-12-24",
+  "quizzes": [
+    {
+      "date": "2026-12-24",
+      "title": "每日英文 25 題特訓｜2026-12-24",
+      "file": "2026-12-24.json",
+      "questionCount": 25,
+      "engine": "Initial Curated Sample (CEEC 111 L3-5)",
+      "generatedAt": "2026-12-24T22:30:00+08:00"
+    }
+  ]
+}

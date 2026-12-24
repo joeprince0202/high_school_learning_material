@@ -354,6 +354,22 @@
         </div>
       </a>
 
+      <!-- English: Daily 25-Question Auto Quiz -->
+      <a class="resource-card" data-subject="english" href="./english/daily_quiz.html">
+        <div>
+          <div class="card-top">
+            <span class="subject-badge badge-english">英文 English</span>
+            <span class="type-tag">每日自動更新</span>
+          </div>
+          <h2>每日英文 25 題特訓測驗（06:00 更新）</h2>
+          <p>每天早上 6:00 自動由 111 參考詞彙表 Level 3～5 命題：20 題核心單字＋3 題高中常用片語＋2 題介係詞應用，支援自動批改與歷屆日期回顧。</p>
+        </div>
+        <div class="card-footer">
+          <span class="meta-text" id="daily-quiz-meta">25 題｜每日 06:00 自動出題</span>
+          <span class="go-link">去做今日測驗 →</span>
+        </div>
+      </a>
+
       <!-- English: Final Exam Study Plan -->
       <a class="resource-card" data-subject="english" href="./english/english_final_study_plan.html">
         <div>
@@ -465,6 +481,17 @@
     });
 
     applyFilter('all');
+
+    // Load latest daily English quiz info for homepage card
+    fetch('./english/daily/manifest.json?t=' + Date.now())
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        const metaEl = document.getElementById('daily-quiz-meta');
+        if (metaEl && data && data.latest) {
+          metaEl.textContent = `最新：${data.latest}｜累積 ${data.count} 回`;
+        }
+      })
+      .catch(() => {});
   </script>
 </body>
 </html>
