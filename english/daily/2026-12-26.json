@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-26",
+  "title": "每日英文 25 題特訓｜2026-12-26",
+  "generatedAt": "2026-12-26T10:13:22+08:00",
+  "engine": "Gemini (gemini-3.6-flash) / Gemini (gemini-3.5-flash)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "pipeline",
+      "pos": "n.",
+      "stem": "The energy company spent billions of dollars constructing an underground ______ to transport crude oil safely across the country.",
+      "options": [
+        "sanctuary",
+        "threshold",
+        "monument",
+        "pipeline"
+      ],
+      "optionNotes": [
+        "庇護所；聖殿",
+        "門檻；開端",
+        "紀念碑",
+        "輸油管線；管道"
+      ],
+      "answer": 3,
+      "translation": "這家能源公司花費數十億美元建造了一條地下輸油管線，以安全地將原油運輸到全國各地。",
+      "explanation": "句中提及「建造地下設施來運輸原油（transport crude oil）」，根據語境應選表示「管道、輸油管線」的 pipeline。",
+      "keyPoint": "pipeline (n.) 管道、輸油管線（常見搭配：oil pipeline 輸油管線、in the pipeline 在進行中/規劃中）",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "therapist",
+      "pos": "n.",
+      "stem": "After experiencing severe trauma during the earthquake, Leo scheduled weekly sessions with a licensed ______ to process his anxiety.",
+      "options": [
+        "diplomat",
+        "historian",
+        "architect",
+        "therapist"
+      ],
+      "optionNotes": [
+        "外交官",
+        "歷史學家",
+        "建築師",
+        "治療師；心理諮商師"
+      ],
+      "answer": 3,
+      "translation": "在地震中遭受嚴重創傷後，Leo 預約了與持照心理諮商師的每週會談，以處理他的焦慮情緒。",
+      "explanation": "句中提到「經歷嚴重創傷（severe trauma）」以及「預約會談處理焦慮」，屬於心理健康領域，故應選擇 therapist（治療師、心理諮商師）。",
+      "keyPoint": "therapist (n.) 治療師、心理諮商師（常見搭配：physical therapist 物理治療師、speech therapist 語言治療師）",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "citizenship",
+      "pos": "n.",
+      "stem": "Immigrants must pass a comprehensive history exam and reside in the country for five years before applying for full ______.",
+      "options": [
+        "fellowship",
+        "sponsorship",
+        "leadership",
+        "citizenship"
+      ],
+      "optionNotes": [
+        "獎學金；團契",
+        "贊助；資助",
+        "領導才能",
+        "公民權；國籍"
+      ],
+      "answer": 3,
+      "translation": "移民在申請完整的公民權之前，必須通過全面的歷史考試並在該國居住滿五年。",
+      "explanation": "句中提及「移民（Immigrants）」需要居住滿一定年限並通過考試才能申請「完整身分」，由此語境可推知填入代表「公民權、國籍」的 citizenship 最為合適。",
+      "keyPoint": "citizenship (n.) 公民權、國籍（常見搭配：apply for citizenship 申請公民權、dual citizenship 雙重國籍）",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "relieve",
+      "pos": "v.",
+      "stem": "Taking a short walk in the park can effectively help workers ______ mental stress caused by long hours at their desks.",
+      "options": [
+        "inflict",
+        "restrain",
+        "relieve",
+        "subside"
+      ],
+      "optionNotes": [
+        "施加；造成",
+        "克制；抑制",
+        "舒緩；減輕",
+        "平息；消退"
+      ],
+      "answer": 2,
+      "translation": "在公園裡散步一小段時間，能有效幫助上班族舒緩因長時間坐在案前所造成的精神壓力。",
+      "explanation": "句中提及「散步（short walk）」可以對「精神壓力（mental stress）」產生正面作用，語境為減輕壓力，故選 relieve（舒緩、減輕）。",
+      "keyPoint": "relieve (v.) 舒緩、減輕（常見搭配：relieve stress/pain 減輕壓力/疼痛、relieve tension 緩和緊張）",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "illustration",
+      "pos": "n.",
+      "stem": "The children's storybook features a beautiful colored ______ on every page to help young readers better understand the storyline.",
+      "options": [
+        "preservation",
+        "illustration",
+        "declaration",
+        "obligation"
+      ],
+      "optionNotes": [
+        "保存；保護",
+        "插圖；圖解",
+        "宣言；聲明",
+        "義務；責任"
+      ],
+      "answer": 1,
+      "translation": "這本兒童故事書每頁都有美麗的全彩插圖，以幫助幼齡讀者更能理解故事情節。",
+      "explanation": "句中提到「兒童故事書（children's storybook）」以及「幫助幼童讀者理解情節」，可知空格處指書籍中的「插圖」，故應填入 illustration。",
+      "keyPoint": "illustration (n.) 插圖、圖解（常見搭配：book illustration 書籍插圖、by way of illustration 作為例證）",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "pollution",
+      "pos": "n.",
+      "stem": "Heavy industrial activities and traffic congestion have significantly worsened air ______ in the coastal city over the past decade.",
+      "options": [
+        "vegetation",
+        "fertilizer",
+        "pollution",
+        "diversity"
+      ],
+      "optionNotes": [
+        "植被；植物",
+        "肥料",
+        "污染",
+        "多樣性"
+      ],
+      "answer": 2,
+      "translation": "在過去十年中，重工業活動和交通擁塞使這座沿海城市的空氣污染顯著惡化。",
+      "explanation": "句中提到「重工業活動」與「交通擁塞」，這些環境負面因素會造成「空氣污染（air pollution）」，符合語境。",
+      "keyPoint": "pollution (n.) 污染（常見搭配：air/water pollution 空氣/水污染、environmental pollution 環境污染）",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "investigate",
+      "pos": "v.",
+      "stem": "Detectives were dispatched to the scene immediately to ______ the mysterious disappearance of the valuable painting from the museum.",
+      "options": [
+        "accumulate",
+        "distribute",
+        "investigate",
+        "demonstrate"
+      ],
+      "optionNotes": [
+        "累積；積聚",
+        "分配；分發",
+        "調查；偵查",
+        "示範；論證"
+      ],
+      "answer": 2,
+      "translation": "警探們立即被派往現場，調查博物館中珍貴畫作神秘失蹤的案件。",
+      "explanation": "句中出現「警探（Detectives）」與「名畫神秘失蹤案」，警探職責即為展開調查，因此正解為 investigate（調查）。",
+      "keyPoint": "investigate (v.) 調查、偵查（常見搭配：investigate a crime/cause 調查犯罪/原因、thoroughly investigate 徹底調查）",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "shift",
+      "pos": "n.",
+      "stem": "The doctor was exhausted after working a busy twelve-hour night ______ in the emergency room during the holiday weekend.",
+      "options": [
+        "tide",
+        "shift",
+        "reign",
+        "draft"
+      ],
+      "optionNotes": [
+        "潮汐；趨勢",
+        "輪班；班次",
+        "統治期；王朝",
+        "草稿；匯票"
+      ],
+      "answer": 1,
+      "translation": "這位醫生在假期週末的急診室工作了忙碌的十二小時夜班後，感到精疲力竭。",
+      "explanation": "句中「night ______」搭配工作時間「twelve-hour」與急診室背景，指的是醫護人員的「夜班（night shift）」，故選 shift。",
+      "keyPoint": "shift (n.) 輪班、班次；轉變（常見搭配：night shift 夜班、work in shifts 輪班工作）",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "gear",
+      "pos": "n.",
+      "stem": "Hikers should pack essential safety ______, such as a waterproof tent, headlamp, and first-aid kit, before climbing the mountain.",
+      "options": [
+        "timber",
+        "cargo",
+        "gear",
+        "debris"
+      ],
+      "optionNotes": [
+        "木材",
+        "貨物",
+        "裝備；用具",
+        "殘骸；碎片"
+      ],
+      "answer": 2,
+      "translation": "登山者在登山前應該打包必要的安全裝備，例如防水帳篷、頭燈和急救包。",
+      "explanation": "句中列舉了「防水帳篷、頭燈、急救包」，這些物品統稱為戶外活動或登山所需的「裝備」，故正確答案為 gear。",
+      "keyPoint": "gear (n.) 裝備、用具；齒輪（常見搭配：camping gear 露營裝備、safety gear 安全裝備）",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "glow",
+      "pos": "v.",
+      "stem": "As the sun set below the horizon, the city lights began to ______ brightly against the darkening evening sky.",
+      "options": [
+        "melt",
+        "rust",
+        "fade",
+        "glow"
+      ],
+      "optionNotes": [
+        "融化",
+        "生鏽",
+        "褪色；衰退",
+        "發光；發熱"
+      ],
+      "answer": 3,
+      "translation": "當太陽沉入地平線時，城市的燈光開始在漸暗的夜空中璀璨發光。",
+      "explanation": "句中描繪夕陽西下時，城市的「燈光（city lights）」在夜空中亮起，符合 glow（發光、發亮）的語意。",
+      "keyPoint": "glow (v./n.) 發光、發亮；光芒（常見搭配：glow in the dark 在黑暗中發光、soft glow 柔和的光芒）",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "combination",
+      "pos": "n.",
+      "stem": "The chef created a unique dish that was a delicious ______ of traditional Taiwanese flavors and modern Western techniques.",
+      "options": [
+        "combination",
+        "distinction",
+        "competition",
+        "foundation"
+      ],
+      "optionNotes": [
+        "結合；組合",
+        "差別；區分",
+        "競爭；比賽",
+        "基礎；基金會"
+      ],
+      "answer": 0,
+      "translation": "主廚創作了一道獨特的料理，將台灣傳統風味與現代西洋烹調技巧美味地結合在一起。",
+      "explanation": "空格前有冠詞 a 與形容詞 delicious，需填入名詞。語意為「結合」傳統台味與西式技巧，故選 combination。a combination of... 表示「……的結合/組合」。",
+      "keyPoint": "a combination of A and B（A與B的結合/組合）",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "disgust",
+      "pos": "n.",
+      "stem": "When Marcus saw the piles of rotten garbage left on the street corner, he turned his face away in ______.",
+      "options": [
+        "curiosity",
+        "sympathy",
+        "delight",
+        "disgust"
+      ],
+      "optionNotes": [
+        "好奇心",
+        "同情；憐憫",
+        "愉快；欣喜",
+        "厭惡；反感"
+      ],
+      "answer": 3,
+      "translation": "當馬克斯看到街角留下一堆堆腐爛的垃圾時，他厭惡地把臉轉了过去。",
+      "explanation": "介係詞 in 接心情名詞，根據上下文「看到腐爛的垃圾把臉轉開」，可知心情應為「厭惡、反感」，故選 disgust。in disgust 表示「厭惡地」。",
+      "keyPoint": "in disgust（厭惡地；感到噁心地）",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "embarrass",
+      "pos": "v.",
+      "stem": "Spilling hot soup on her teacher's shoes in front of the whole class did nothing but ______ Lisa deeply.",
+      "options": [
+        "encourage",
+        "enlighten",
+        "embarrass",
+        "entertain"
+      ],
+      "optionNotes": [
+        "鼓勵",
+        "啟發；啟蒙",
+        "使尷尬；使難堪",
+        "娛樂；款待"
+      ],
+      "answer": 2,
+      "translation": "在全班面前把熱湯灑在老師的鞋子上，只讓麗莎感到非常難堪。",
+      "explanation": "句中 do nothing but 後接原形動詞，表示「除了……之外什麼也沒做 / 只好……」。在全班面前潑湯到老師鞋上會「使人尷尬/難堪」，故選 embarrass。",
+      "keyPoint": "do nothing but + 原形動詞（僅僅……；除了……之外什麼都不做）",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "sequence",
+      "pos": "n.",
+      "stem": "To solve the math puzzle, you must follow the correct ______ of steps; otherwise, you will get the wrong answer.",
+      "options": [
+        "shortage",
+        "sequence",
+        "sentiment",
+        "substance"
+      ],
+      "optionNotes": [
+        "短缺；不足",
+        "順序；次序",
+        "情懷；感情",
+        "物質；實質"
+      ],
+      "answer": 1,
+      "translation": "要解開這道數學謎題，你必須依照正確的步驟順序；否則你會得到錯誤的答案。",
+      "explanation": "語意強調解題必須按照步驟的「順序、先後次序」，因此應選擇 sequence。a sequence of... 表示「一連串的…… / ……的順序」。",
+      "keyPoint": "in sequence / sequence of events（按順序 / 事件的先後順序）",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "elevator",
+      "pos": "n.",
+      "stem": "Because the ______ was under maintenance, we had to walk up six flights of stairs to reach our office.",
+      "options": [
+        "escalator",
+        "elevator",
+        "envelope",
+        "aquarium"
+      ],
+      "optionNotes": [
+        "手扶梯",
+        "電梯（升降機）",
+        "信封",
+        "水族館；水族箱"
+      ],
+      "answer": 1,
+      "translation": "因為電梯正在維修中，我們必須爬六層樓梯才能到達辦公室。",
+      "explanation": "後句提到「必須爬樓梯（walk up stairs）」，說明無法搭乘垂直升降的「電梯」，故選 elevator。（escalator 為電扶梯/手扶梯）。",
+      "keyPoint": "take the elevator（搭電梯）/ under maintenance（維修中）",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "creek",
+      "pos": "n.",
+      "stem": "The children spent the warm summer afternoon catching small fish and splashing around in the shallow ______.",
+      "options": [
+        "canyon",
+        "cliff",
+        "continent",
+        "creek"
+      ],
+      "optionNotes": [
+        "峽谷",
+        "懸崖",
+        "大陸；洲",
+        "小溪；小溪流"
+      ],
+      "answer": 3,
+      "translation": "孩子們在溫暖的夏天下午於淺淺的小溪裡抓小魚並潑水嬉戲。",
+      "explanation": "句中有「抓魚（catching small fish）」和「水淺（shallow）」，指天然水域中的「小溪流」，故選 creek。",
+      "keyPoint": "shallow creek（淺溪）/ Up the creek without a paddle（陷入困境）",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "honor",
+      "pos": "n.",
+      "stem": "It was a great ______ for the young scientist to receive the prestigious international award for her groundbreaking research.",
+      "options": [
+        "humor",
+        "hazard",
+        "honor",
+        "horror"
+      ],
+      "optionNotes": [
+        "幽默",
+        "危險；危害",
+        "榮譽；光榮",
+        "恐怖；驚恐"
+      ],
+      "answer": 2,
+      "translation": "對這位年輕科學家來說，因突破性研究而獲得這項著名的國際獎項是一項極大的榮譽。",
+      "explanation": "獲得國際大獎（receive the award）是一種「榮譽、光榮」，故選擇 honor。常用句型為 It is an honor for sb to V（對某人來說做某事是種榮幸）。",
+      "keyPoint": "It is an honor to V / in honor of...（為了紀念……；向……致敬）",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "productive",
+      "pos": "adj.",
+      "stem": "Thanks to the clear agenda and smooth teamwork, the group had a very ______ meeting and finished three main tasks.",
+      "options": [
+        "productive",
+        "predictive",
+        "protective",
+        "primitive"
+      ],
+      "optionNotes": [
+        "富有成效的；多產的",
+        "預測性的",
+        "保護的",
+        "原始的；古老的"
+      ],
+      "answer": 0,
+      "translation": "多虧了明確的議程和流暢的團隊合作，該組開了一場非常有成效的會議並完成了三項主要任務。",
+      "explanation": "語意為完成三項主要任務，顯示會議成果豐碩、具「高效率/富有成效的」，故選 productive。",
+      "keyPoint": "a productive meeting/day（富有成效的會議/充實的一天）",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "casual",
+      "pos": "adj.",
+      "stem": "Since the party is informal, you can wear ______ clothes like t-shirts and jeans instead of a suit or dress.",
+      "options": [
+        "cautious",
+        "casual",
+        "complex",
+        "critical"
+      ],
+      "optionNotes": [
+        "謹慎的",
+        "便服的；非正式的；隨意的",
+        "複雜的",
+        "批判性的；關鍵的"
+      ],
+      "answer": 1,
+      "translation": "既然這場派對是非正式的，你可以穿著像 T 恤和牛仔褲這樣的便服，而不必穿西裝或禮服。",
+      "explanation": "前句指出派對是 informal（非正式的），且舉例為 T 恤與牛仔褲，可知應填入代表「隨意/便服的」形容詞 casual。",
+      "keyPoint": "casual clothes / casual wear（便服；休閒服）",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "predator",
+      "pos": "n.",
+      "stem": "As an apex ______, the eagle relies on its sharp eyesight and powerful claws to hunt small mammals from the sky.",
+      "options": [
+        "predator",
+        "politician",
+        "pioneer",
+        "passenger"
+      ],
+      "optionNotes": [
+        "掠食者；捕食性動物",
+        "政治人物",
+        "先驅；拓荒者",
+        "乘客"
+      ],
+      "answer": 0,
+      "translation": "作為頂級掠食者，老鷹依靠銳利的視力和強有力的爪子從空中獵捕小型乳動物。",
+      "explanation": "老鷹在食物鏈頂端獵捕其他動物，屬於「掠食者/捕食者」，故選擇 predator。apex predator 指「頂級掠食者」。",
+      "keyPoint": "predator vs. prey（掠食者 vs. 獵物）",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "put off",
+      "pos": "phr.",
+      "stem": "Heavy rainfall and strong winds forced the organizers to ______ the outdoor music festival until next month.",
+      "options": [
+        "call for",
+        "give in",
+        "put off",
+        "pass away"
+      ],
+      "optionNotes": [
+        "呼籲；需要",
+        "屈服；讓步",
+        "延期；推遲",
+        "過世；去世"
+      ],
+      "answer": 2,
+      "translation": "大雨和強風迫使主辦單位將戶外音樂節延期至下個月。",
+      "explanation": "句末出現 until next month（直到下個月），搭配前面的「大雨強風」，可知活動必須「延期/推遲」，故選 put off（等於 postpone）。",
+      "keyPoint": "put off + N/V-ing = postpone（延期；推遲）",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "regardless of",
+      "pos": "phr.",
+      "stem": "The new community center is open to all residents, ______ their age, gender, or financial status.",
+      "options": [
+        "with a view to",
+        "in place of",
+        "regardless of",
+        "in exchange for"
+      ],
+      "optionNotes": [
+        "為了……；意在……",
+        "代替；取代",
+        "不管；不顧；無論",
+        "以交換……"
+      ],
+      "answer": 2,
+      "translation": "新的社區中心對所有居民開放，不論他們的年齡、性別或經濟狀況為何。",
+      "explanation": "語意為開放給「所有人」，不受到年齡、性別等因素限制，表示「不管；無論」，故選介係詞片語 regardless of。",
+      "keyPoint": "regardless of + N/V-ing（不管……；不論……）",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "bring about",
+      "pos": "phr.",
+      "stem": "The government hopes that implementing these green policies will ______ significant improvements in air quality.",
+      "options": [
+        "look down on",
+        "run out of",
+        "turn down",
+        "bring about"
+      ],
+      "optionNotes": [
+        "輕視；瞧不起",
+        "用完；耗盡",
+        "拒絕；調小（音量）",
+        "引起；帶來；導致"
+      ],
+      "answer": 3,
+      "translation": "政府希望實施這些綠色政策能為空氣品質帶來顯著改善。",
+      "explanation": "語意為政策實施後會「引起 / 帶來」改善成果，故選 bring about（等於 cause 或 lead to）。",
+      "keyPoint": "bring about + N = cause / lead to / result in（引起；導致）",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "prevent ... from",
+      "pos": "prep.",
+      "stem": "Wearing a helmet properly can effectively prevent bicycle riders ______ suffering fatal head injuries in accidents.",
+      "options": [
+        "towards",
+        "from",
+        "into",
+        "with"
+      ],
+      "optionNotes": [
+        "朝向",
+        "使免於；防止（搭配 prevent）",
+        "進入……之中",
+        "與……一起"
+      ],
+      "answer": 1,
+      "translation": "正確配戴頭盔可以有效防止自行車騎士在意外中遭受致命的頭部傷害。",
+      "explanation": "此題考驗動詞搭配固定介係詞的句型：prevent + O + from + V-ing（阻止/預防某人做某事或遭受某事），故選 from。",
+      "keyPoint": "prevent / keep / stop + O + from + V-ing（阻止/防止……發生）",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "beyond",
+      "pos": "prep.",
+      "stem": "The magnificent view of the sunrise from the top of Mount Jade was simply ______ description; we were all speechless.",
+      "options": [
+        "beyond",
+        "under",
+        "through",
+        "beside"
+      ],
+      "optionNotes": [
+        "超越；無法……",
+        "在……之下",
+        "透過；穿過",
+        "在……旁邊"
+      ],
+      "answer": 0,
+      "translation": "玉山山頂日出的壯麗景色實在是無法用言語形容；我們大家都驚訝得說不出話來。",
+      "explanation": "句末提及 we were all speechless（我們都說不出話來），形容景色美到「超越了語言能形容的範圍」，故選 beyond。beyond description 為固定介係詞片語，意為「無法言語形容」。",
+      "keyPoint": "beyond description / words（無法言語形容）; beyond doubt（毋庸置疑）",
+      "id": 25
+    }
+  ]
+}

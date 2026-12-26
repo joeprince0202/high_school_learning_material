@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-25T10:15:16+08:00",
-  "count": 2,
-  "latest": "2026-12-25",
+  "updatedAt": "2026-12-26T10:13:22+08:00",
+  "count": 3,
+  "latest": "2026-12-26",
   "quizzes": [
+    {
+      "date": "2026-12-26",
+      "title": "每日英文 25 題特訓｜2026-12-26",
+      "file": "2026-12-26.json",
+      "questionCount": 25,
+      "engine": "Gemini (gemini-3.6-flash) / Gemini (gemini-3.5-flash)",
+      "generatedAt": "2026-12-26T10:13:22+08:00"
+    },
     {
       "date": "2026-12-25",
       "title": "每日英文 25 題特訓｜2026-12-25",
