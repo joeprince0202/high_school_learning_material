@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-27",
+  "title": "每日英文 25 題特訓｜2026-12-27",
+  "generatedAt": "2026-12-27T09:23:08+08:00",
+  "engine": "Gemini (gemini-3.6-flash)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "fiscal",
+      "pos": "adj.",
+      "stem": "Due to a severe decline in revenue, the company decided to cut its budget for the next ______ year.",
+      "options": [
+        "political",
+        "academic",
+        "cultural",
+        "fiscal"
+      ],
+      "optionNotes": [
+        "政治的",
+        "學術的",
+        "文化的",
+        "財政的、會計的"
+      ],
+      "answer": 3,
+      "translation": "由於收入大幅下降，該公司決定削減下個會計年度的預算。",
+      "explanation": "句中提及「收入下降（decline in revenue）」與「削減預算（cut its budget）」，可知此處指與公司財務相關的「會計的、財政的」年度（fiscal year）。",
+      "keyPoint": "fiscal (adj.) 財政的、會計的；常見搭配：fiscal year (會計年度/財政年度)。",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "physician",
+      "pos": "n.",
+      "stem": "After experiencing persistent chest pain, Mr. Lin consulted a qualified ______ to undergo a thorough medical examination.",
+      "options": [
+        "electrician",
+        "technician",
+        "politician",
+        "physician"
+      ],
+      "optionNotes": [
+        "電工",
+        "技術人員",
+        "政治家",
+        "醫師"
+      ],
+      "answer": 3,
+      "translation": "在經歷持續胸痛後，林先生諮詢了一位合格的醫師以進行徹底的健康檢查。",
+      "explanation": "句中提及「胸痛（chest pain）」與「健康檢查（medical examination）」，可知尋求諮詢的對象應為「醫師（physician）」。",
+      "keyPoint": "physician (n.) 內科醫師；常見搭配：consult a physician (諮詢醫師)。",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "recipe",
+      "pos": "n.",
+      "stem": "My grandmother shared her secret ______ for chocolate cake, which requires fresh milk and organic cocoa powder.",
+      "options": [
+        "receipt",
+        "catalogue",
+        "summary",
+        "recipe"
+      ],
+      "optionNotes": [
+        "收據",
+        "目錄",
+        "摘要",
+        "食譜、配方"
+      ],
+      "answer": 3,
+      "translation": "我祖母分享了她做巧克力蛋糕的獨門食譜，裡面需要新鮮牛奶和有機可可粉。",
+      "explanation": "句中提及製作「巧克力蛋糕（chocolate cake）」以及牛奶與可可粉等食材，可知此處指製作食物的「食譜（recipe）」。",
+      "keyPoint": "recipe (n.) 食譜、配方；常見搭配：secret recipe (獨門食譜/祕方)。",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "theme",
+      "pos": "n.",
+      "stem": "Environmental protection was the central ______ of the international conference, inspiring leaders to discuss green solutions.",
+      "options": [
+        "disaster",
+        "impact",
+        "theme",
+        "clue"
+      ],
+      "optionNotes": [
+        "災難",
+        "影響",
+        "主題",
+        "線索"
+      ],
+      "answer": 2,
+      "translation": "環境保護是這場國際會議的核心主題，激勵了各國領袖討論綠色解決方案。",
+      "explanation": "句中提到國際會議討論環境保護與綠色方案，表示環境保護是該會議的「核心主題（central theme）」。",
+      "keyPoint": "theme (n.) 主題；常見搭配：central theme (核心主題)、theme park (主題樂園)。",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "pal",
+      "pos": "n.",
+      "stem": "During the summer vacation, Leo and his pen ______ met in person for the first time after writing letters for years.",
+      "options": [
+        "foes",
+        "pals",
+        "chiefs",
+        "slaves"
+      ],
+      "optionNotes": [
+        "敵人",
+        "夥伴、好朋友",
+        "首領",
+        "奴隸"
+      ],
+      "answer": 1,
+      "translation": "在暑假期間，利奧和他的筆友們在互相寫信多年後，第一次親自見面。",
+      "explanation": "句中提及「互相寫信多年（writing letters for years）」，與 pen 搭配可組成專有名詞 pen pals（筆友），故選 pals。",
+      "keyPoint": "pal (n.) 夥伴、好朋友；常見搭配：pen pal (筆友)。",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "carbon",
+      "pos": "n.",
+      "stem": "To fight global warming, many governments are setting strict targets to reduce their national ______ emissions dramatically.",
+      "options": [
+        "silver",
+        "oxygen",
+        "carbon",
+        "liquid"
+      ],
+      "optionNotes": [
+        "銀",
+        "氧氣",
+        "碳",
+        "液體"
+      ],
+      "answer": 2,
+      "translation": "為了對抗全球暖化，許多政府正設定嚴格的目標以大幅減少國家的碳排放。",
+      "explanation": "句中提及「對抗全球暖化（fight global warming）」與「減少排放（reduce emissions）」，符合環境議題中的專有名詞 carbon emissions（碳排放）。",
+      "keyPoint": "carbon (n.) 碳；常見搭配：carbon emissions (碳排放)、carbon footprint (碳足跡)。",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "durable",
+      "pos": "n.",
+      "stem": "These hiking boots are made of high-quality leather, making them ______ enough to withstand rough mountain trails.",
+      "options": [
+        "shallow",
+        "hostile",
+        "durable",
+        "fragile"
+      ],
+      "optionNotes": [
+        "淺的",
+        "敵意的",
+        "耐用的、持久的",
+        "易碎的"
+      ],
+      "answer": 2,
+      "translation": "這些登山靴是由高品質皮革製成，使其足夠耐用，能經受艱險山徑的考驗。",
+      "explanation": "句中提到靴子由「高品質皮革（high-quality leather）」製成，且能「經受艱險山徑（withstand rough trails）」，表示靴子相當「耐用（durable）」。",
+      "keyPoint": "durable (adj.) 耐用的、持久的；常見搭配：durable goods (耐用品)。",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "penny",
+      "pos": "n.",
+      "stem": "Although the new smartphone was quite expensive, its exceptional quality proved that it was worth every ______.",
+      "options": [
+        "budget",
+        "discount",
+        "penny",
+        "bargain"
+      ],
+      "optionNotes": [
+        "預算",
+        "折扣",
+        "一分錢",
+        "划算的交易"
+      ],
+      "answer": 2,
+      "translation": "雖然這款新智慧型手機相當昂貴，但其卓越的品質證明了它物超所值（每一分錢都花得值得）。",
+      "explanation": "句中採用固定搭配「be worth every penny」，表示「物超所值、每一分錢都花得很值得」。",
+      "keyPoint": "penny (n.) 一分錢；常見搭配：be worth every penny (物超所值/花得很值得)。",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "consistent",
+      "pos": "adj.",
+      "stem": "The young athlete won the championship thanks to her ______ daily practice and unwavering dedication over the past year.",
+      "options": [
+        "temporary",
+        "reluctant",
+        "innocent",
+        "consistent"
+      ],
+      "optionNotes": [
+        "臨時的",
+        "不情願的",
+        "無辜的",
+        "一貫的、始終如一的"
+      ],
+      "answer": 3,
+      "translation": "這位年輕運動員贏得冠軍，歸功於她過去一年來堅持不懈的每日練習與堅定投入。",
+      "explanation": "句中強調贏得冠軍的原因是「每日練習（daily practice）」與「堅定投入（unwavering dedication）」，故應選表示「一貫的、始終如一的」consistent。",
+      "keyPoint": "consistent (adj.) 一貫的、始終如一的；常見搭配：be consistent in/with (在一方面保持一致)。",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "motivate",
+      "pos": "v.",
+      "stem": "The teacher used engaging storytelling and interactive games to ______ her students to actively participate in the class.",
+      "options": [
+        "intimidate",
+        "isolate",
+        "motivate",
+        "dominate"
+      ],
+      "optionNotes": [
+        "威嚇",
+        "孤立",
+        "激勵、驅使",
+        "主導、支配"
+      ],
+      "answer": 2,
+      "translation": "老師運用引人入勝的說故事與互動遊戲，以激勵學生積極參與課堂活動。",
+      "explanation": "句中提及老師運用趣味教學法讓學生「積極參與（actively participate）」，可知其目的是「激勵（motivate）」學生。文法結構為 motivate someone to do something。",
+      "keyPoint": "motivate (v.) 激勵、驅使；常見搭配：motivate sb. to V (激勵某人做某事)。",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "rot",
+      "pos": "v.",
+      "stem": "If you leave fresh fruit out in the warm sun for too long, it will begin to ______ and spoil.",
+      "options": [
+        "bloom",
+        "rot",
+        "glow",
+        "float"
+      ],
+      "optionNotes": [
+        "開花；興盛",
+        "腐爛；腐敗",
+        "發光；發熱",
+        "漂浮"
+      ],
+      "answer": 1,
+      "translation": "如果你把新鮮水果留在炎熱的太陽下太久，它就會開始腐爛變質。",
+      "explanation": "句意表示水果久放於大太陽下會開始「腐爛」，故選 rot。glow 意為發光，bloom 意為開花，float 意為漂浮，皆不符合語意。",
+      "keyPoint": "rot (v.) 腐爛；spoil (v.) 變質、腐敗。",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "grip",
+      "pos": "n.",
+      "stem": "The frightened child held onto her mother's hand with a firm ______, refusing to let go in the crowd.",
+      "options": [
+        "glance",
+        "grief",
+        "glory",
+        "grip"
+      ],
+      "optionNotes": [
+        "一瞥；看一眼",
+        "悲傷；悲痛",
+        "光榮；榮譽",
+        "緊握；抓牢"
+      ],
+      "answer": 3,
+      "translation": "受驚嚇的孩子緊緊握住媽媽的手，在人群中拒絕放開。",
+      "explanation": "空格前有形容詞 firm（堅固的、牢固的），搭配 firm grip 表示「緊緊握住」，符合句意。glance 意為一瞥，grief 意為悲痛，glory 意為光榮，均與文意不符。",
+      "keyPoint": "grip (n.) 緊握、抓牢；常見搭配如 hold with a firm grip。",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "illustrate",
+      "pos": "v.",
+      "stem": "To ______ his point about environmental pollution, the speaker showed several photos of trash-covered beaches.",
+      "options": [
+        "illustrate",
+        "interrupt",
+        "interfere",
+        "imitate"
+      ],
+      "optionNotes": [
+        "說明；例證",
+        "打斷；中斷",
+        "干涉；妨礙",
+        "模仿；模仿"
+      ],
+      "answer": 0,
+      "translation": "為了說明他關於環境污染的觀點，演講者展示了幾張滿是垃圾的海灘照片。",
+      "explanation": "句意指演講者使用照片來「說明、闡明」觀點，故選 illustrate。interfere 意為干涉，interrupt 意為打斷，imitate 意為模仿，皆不合語意。",
+      "keyPoint": "illustrate (v.) 說明、闡明（常透過實例或圖片）。",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "cripple",
+      "pos": "v.",
+      "stem": "A severe cyberattack threatened to ______ the nation's financial system, causing widespread chaos among banks.",
+      "options": [
+        "cultivate",
+        "command",
+        "cherish",
+        "cripple"
+      ],
+      "optionNotes": [
+        "培養；栽培",
+        "命令；指揮",
+        "珍惜；珍愛",
+        "嚴重損害；使癱瘓"
+      ],
+      "answer": 3,
+      "translation": "一場嚴重的網路攻擊威脅要癱瘓該國的金融系統，在銀行間引發廣泛的混亂。",
+      "explanation": "根據後半句「引發廣泛混亂」，可推斷網路攻擊會「癱瘓/嚴重損害」金融系統，故選 cripple。cherish 意為珍惜，cultivate 意為培養，command 意為命令，皆不符句意。",
+      "keyPoint": "cripple (v.) 使癱瘓、使殘廢、嚴重損害。",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "inspector",
+      "pos": "n.",
+      "stem": "The safety ______ carefully checked every machine in the factory to ensure they met government standards.",
+      "options": [
+        "inspector",
+        "instructor",
+        "inventor",
+        "investor"
+      ],
+      "optionNotes": [
+        "檢查員；督察",
+        "指導員；教練",
+        "發明家",
+        "投資者"
+      ],
+      "answer": 0,
+      "translation": "安全檢查員仔細檢查了工廠裡的每台機器，以確保它們符合政府標準。",
+      "explanation": "句中提到 checked every machine（檢查每台機器），可推知執行此動作的人為 safety inspector（安全檢查員）。instructor 意為教練，investor 意為投資者，inventor 意為發明家。",
+      "keyPoint": "inspector (n.) 檢查員、督察；動詞形為 inspect（檢查）。",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "dolphin",
+      "pos": "n.",
+      "stem": "Tourists on the boat were thrilled when a friendly ______ leaped out of the water right beside them.",
+      "options": [
+        "dinosaur",
+        "dolphin",
+        "donkey",
+        "dragon"
+      ],
+      "optionNotes": [
+        "恐龍",
+        "海豚",
+        "驢子",
+        "龍"
+      ],
+      "answer": 1,
+      "translation": "當一隻友善的海豚就在船邊跳出水面時，船上的遊客感到無比興奮。",
+      "explanation": "描述在海上乘船時跳出水面（leaped out of the water）的海洋生物，正解為 dolphin。dragon 意為龍，donkey 意為驢子，dinosaur 意為恐龍，均不合理。",
+      "keyPoint": "dolphin (n.) 海豚（常見於海洋生態旅遊相關文本）。",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "partly",
+      "pos": "adv.",
+      "stem": "The delay of the flight was ______ due to bad weather and partly due to technical problems.",
+      "options": [
+        "purely",
+        "partly",
+        "politely",
+        "promptly"
+      ],
+      "optionNotes": [
+        "純粹地",
+        "部分地",
+        "禮貌地",
+        "迅速地；即時地"
+      ],
+      "answer": 1,
+      "translation": "航班延誤部分是因為惡劣天氣，部分是因為技術問題。",
+      "explanation": "句型「partly due to A and partly due to B」表示「部分原因為A，部分原因為B」，故正解為 partly。purely 意為純粹地，politely 意為禮貌地，promptly 意為迅速地。",
+      "keyPoint": "partly (adv.) 部分地；常與 due to 或 because of 搭配使用。",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "curl",
+      "pos": "v.",
+      "stem": "On cold winter evenings, the cat likes to ______ up into a ball next to the warm fireplace.",
+      "options": [
+        "carve",
+        "crawl",
+        "cure",
+        "curl"
+      ],
+      "optionNotes": [
+        "雕刻；切割",
+        "爬行",
+        "治癒；消除",
+        "蜷縮；捲曲"
+      ],
+      "answer": 3,
+      "translation": "在寒冷的冬夜裡，貓喜歡在溫暖的火爐旁蜷縮成一團。",
+      "explanation": "片語 curl up 意為「蜷縮（身體）」，極符合描述貓咪蜷縮成一團姿態的語境。cure 意為治癒，carve 意為雕刻，crawl 意為爬行。",
+      "keyPoint": "curl up (phr.) 蜷縮、捲曲。",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "scientific",
+      "pos": "adj.",
+      "stem": "Researchers must follow strict ______ methods to ensure that their experimental results are reliable.",
+      "options": [
+        "specific",
+        "symbolic",
+        "scientific",
+        "spiritual"
+      ],
+      "optionNotes": [
+        "具體的；特定的",
+        "象徵性的",
+        "科學的",
+        "精神的；心靈的"
+      ],
+      "answer": 2,
+      "translation": "研究人員必須遵循嚴格的科學方法，以確保他們的實驗結果是可靠的。",
+      "explanation": "修飾後方的 methods（方法）及搭配 experimental results（實驗結果），應使用 scientific methods（科學方法）。specific 意為特定的，spiritual 意為精神上的，symbolic 意為象徵性的。",
+      "keyPoint": "scientific method (n.) 科學方法；scientific research (n.) 科學研究。",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "sob",
+      "pos": "v.",
+      "stem": "Overcome with sorrow after hearing the sad news, she began to ______ uncontrollably into her pillow.",
+      "options": [
+        "soar",
+        "soak",
+        "solve",
+        "sob"
+      ],
+      "optionNotes": [
+        "高飛；猛增",
+        "浸泡；濕透",
+        "解決",
+        "抽噎；啜泣"
+      ],
+      "answer": 3,
+      "translation": "聽到這個悲傷的消息後，她悲傷過度，開始對著枕頭不住地啜泣。",
+      "explanation": "由前文的 sorrow（悲傷）與 sad news（壞消息），可推知此處指「抽噎、啜泣」，故選 sob。soak 意為浸泡，soar 意為高飛或暴增，solve 意為解決。",
+      "keyPoint": "sob (v./n.) 抽噎、啜泣（指哭泣時帶著抽氣聲）。",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "cope with",
+      "pos": "phr.",
+      "stem": "Many modern workers find it difficult to ______ the high pressure and long working hours of their jobs.",
+      "options": [
+        "cope with",
+        "give in to",
+        "hand over",
+        "call off"
+      ],
+      "optionNotes": [
+        "應對；處理",
+        "向…屈服",
+        "移交",
+        "取消"
+      ],
+      "answer": 0,
+      "translation": "許多現代工作者發現很難應對工作帶來的高壓與長工時。",
+      "explanation": "句意表示處理或應對高壓與長工時，應選擇 cope with（應對；處理）。give in to 意為向…屈服，call off 意為取消，hand over 意為移交。",
+      "keyPoint": "cope with = deal with = handle（處理；應對）。",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "take advantage of",
+      "pos": "phr.",
+      "stem": "Smart shoppers often ______ seasonal sales to purchase electronics at much lower prices.",
+      "options": [
+        "run out of",
+        "keep an eye on",
+        "catch up with",
+        "take advantage of"
+      ],
+      "optionNotes": [
+        "用光；耗盡",
+        "留意；照看",
+        "趕上；追上",
+        "利用；善用"
+      ],
+      "answer": 3,
+      "translation": "聰明的購物者經常利用季節性特賣，以低得多的價格購買電子產品。",
+      "explanation": "句意指購物者「利用、善用」特賣活動來省錢，故選 take advantage of。catch up with 意為趕上，run out of 意為用光，keep an eye on 意為留意。",
+      "keyPoint": "take advantage of + N. 表示「利用（機會/資源）」，有時亦可表示「占…便宜」。",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "call off",
+      "pos": "phr.",
+      "stem": "Because of the approaching typhoon, the school decided to ______ all outdoor sports activities scheduled for Saturday.",
+      "options": [
+        "call off",
+        "turn down",
+        "bring up",
+        "look into"
+      ],
+      "optionNotes": [
+        "取消",
+        "拒絕",
+        "撫養；提及",
+        "調查"
+      ],
+      "answer": 0,
+      "translation": "由於颱風逼近，學校決定取消原定於週六舉行的所有戶外體育活動。",
+      "explanation": "因颱風逼近，活動必須「取消」，應選 call off。turn down 意為拒絕，look into 意為調查，bring up 意為撫養或提出議題。",
+      "keyPoint": "call off = cancel（取消活動或計畫）。",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "attribute ... to",
+      "pos": "prep.",
+      "stem": "The success of the new product can be attributed ______ the hard work and creativity of the entire marketing team.",
+      "options": [
+        "to",
+        "with",
+        "at",
+        "for"
+      ],
+      "optionNotes": [
+        "介係詞，與 attribute 搭配表示「歸因於」",
+        "介係詞，表示伴隨或用",
+        "介係詞，表示地點或時間點",
+        "介係詞，表示目的或原因"
+      ],
+      "answer": 0,
+      "translation": "這款新產品的成功可以歸因於整個行銷團隊的努力與創意。",
+      "explanation": "動詞與介係詞搭配為 attribute A to B（將A歸因於B），被動語態即為 A be attributed to B，故介係詞須填入 to。",
+      "keyPoint": "attribute A to B（將 A 歸因於 B）；A be attributed to B（A 歸因於 B）。",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "until",
+      "pos": "prep.",
+      "stem": "The library will remain open ______ 10:00 p.m. so that students can study for their upcoming final exams.",
+      "options": [
+        "since",
+        "until",
+        "during",
+        "by"
+      ],
+      "optionNotes": [
+        "介係詞，表示自從…以來",
+        "介係詞，表示狀態持續到某時",
+        "介係詞，表示在…期間",
+        "介係詞，表示在某時之前（截止時間）"
+      ],
+      "answer": 1,
+      "translation": "圖書館將保持開放直到晚上十點，以便學生們能為即將到來的期末考讀書。",
+      "explanation": "動詞 remain open（保持開放）為持續性狀態，表示「持續開放直到十點」，故選 until。by 搭配一次性動作（表示完成的截止期限）；during 後接時間名詞；since 後接過去的時間點或開端。",
+      "keyPoint": "until 用於持續性動作或狀態一直進行到某時；by 用於完成動作的最後期限（截止時間）。",
+      "id": 25
+    }
+  ]
+}
