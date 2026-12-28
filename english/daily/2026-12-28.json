@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-28",
+  "title": "每日英文 25 題特訓｜2026-12-28",
+  "generatedAt": "2026-12-28T10:01:33+08:00",
+  "engine": "Gemini (gemini-3.6-flash)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "minimal",
+      "pos": "adj.",
+      "stem": "The damage caused by the minor earthquake was ______, as no buildings collapsed and no injuries were reported.",
+      "options": [
+        "extreme",
+        "massive",
+        "dramatic",
+        "minimal"
+      ],
+      "optionNotes": [
+        "極端的",
+        "巨大的",
+        "劇烈的、顯著的",
+        "微小的、極少的"
+      ],
+      "answer": 3,
+      "translation": "這起微弱地震造成的損害非常微小，因為沒有建築物倒塌，也沒有人員受傷的報導。",
+      "explanation": "句中提到「沒有建築物倒塌」且「無人受傷」，顯示地震造成的損害非常輕微，故應選擇表示微小的 minimal。",
+      "keyPoint": "minimal (adj.) 微小的、極少的；常見搭配：minimal damage (輕微的損害) / keep... to a minimal (將…控制在最低限度)。",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "bloom",
+      "pos": "v.",
+      "stem": "Every spring, thousands of cherry trees ______ along the riverbank, attracting tourists from all over the world.",
+      "options": [
+        "collapse",
+        "bloom",
+        "wither",
+        "decay"
+      ],
+      "optionNotes": [
+        "倒塌",
+        "開花、綻放",
+        "枯萎",
+        "腐爛"
+      ],
+      "answer": 1,
+      "translation": "每年春天，數千棵櫻花樹在河岸邊綻放，吸引來自世界各地的遊客。",
+      "explanation": "句中提到時間在「每年春天」，主角是「櫻花樹」，且能夠吸引遊客前來觀賞，可知此處應填入代表花朵綻放的 bloom。",
+      "keyPoint": "bloom (v.) 開花、綻放；(n.) 花；常見搭配：in full bloom (盛開中)。",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "skate",
+      "pos": "v.",
+      "stem": "During the cold winter, children love to ______ across the frozen lake after school every afternoon.",
+      "options": [
+        "skate",
+        "crawl",
+        "gallop",
+        "stumble"
+      ],
+      "optionNotes": [
+        "溜冰、滑行",
+        "爬行",
+        "疾馳、飛奔",
+        "跌倒、絆倒"
+      ],
+      "answer": 0,
+      "translation": "在寒冷的冬天裡，孩子們每天下午放學後都喜歡在結冰的湖面上溜冰。",
+      "explanation": "句中的情境為「寒冬」且地點在「結冰的湖面上（frozen lake）」，孩子們在冰面上進行的休閒活動為「溜冰」，故選 skate。",
+      "keyPoint": "skate (v.) 溜冰；常見搭配：go ice skating (去溜冰) / skate on thin ice (如履薄冰、處境危險)。",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "software",
+      "pos": "n.",
+      "stem": "The IT company released new antivirus ______ yesterday to protect users from dangerous computer viruses and cyberattacks.",
+      "options": [
+        "hardware",
+        "software",
+        "equipment",
+        "furniture"
+      ],
+      "optionNotes": [
+        "硬體",
+        "軟體",
+        "設備",
+        "家具"
+      ],
+      "answer": 1,
+      "translation": "這家資訊科技公司昨天發布了新的防毒軟體，以保護使用者免受危險的電腦病毒和網路攻擊。",
+      "explanation": "句中出現「資訊科技公司（IT company）」、「防毒（antivirus）」以及「電腦病毒（computer viruses）」，可知此處指用於電腦防護的「軟體」，故選 software。",
+      "keyPoint": "software (n.) 軟體（不可數）；常見搭配：antivirus software (防毒軟體) / install software (安裝軟體)。",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "timetable",
+      "pos": "n.",
+      "stem": "Passengers should check the train ______ carefully before leaving home to avoid missing the last train of the night.",
+      "options": [
+        "brochure",
+        "dictionary",
+        "textbook",
+        "timetable"
+      ],
+      "optionNotes": [
+        "小冊子",
+        "字典",
+        "教科書",
+        "時刻表、時間表"
+      ],
+      "answer": 3,
+      "translation": "乘客在出門前應該仔細確認火車時刻表，以免錯過當晚的末班車。",
+      "explanation": "句子提及「乘客（Passengers）」、「火車（train）」以及「避免錯過末班車」，可知出門前需要查閱的是搭車的時間依據，即「時刻表」，故選 timetable。",
+      "keyPoint": "timetable (n.) 時刻表、時間表；常見搭配：train timetable (火車時刻表) / set up a timetable (制定時間表)。",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "myth",
+      "pos": "n.",
+      "stem": "It is a common ______ that eating carrots will instantly give you perfect vision overnight.",
+      "options": [
+        "fact",
+        "truth",
+        "proof",
+        "myth"
+      ],
+      "optionNotes": [
+        "事實",
+        "真相",
+        "證明",
+        "迷思、錯誤觀念"
+      ],
+      "answer": 3,
+      "translation": "吃胡蘿蔔就能一夜之間立刻擁有完美視力是一個常見的迷思。",
+      "explanation": "句子描述「吃胡蘿蔔就能在一夜之間獲得完美視力」，這是一項被普遍流傳但缺乏科學根據的錯誤觀念，因此屬於「迷思」，故選 myth。",
+      "keyPoint": "myth (n.) 迷思、虛構的事物；常見搭配：debunk a myth (破除迷思) / widespread myth (廣為流傳的迷思)。",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "refusal",
+      "pos": "n.",
+      "stem": "The manager was disappointed by the candidate's sudden ______ to accept the job offer.",
+      "options": [
+        "refusal",
+        "proposal",
+        "arrival",
+        "approval"
+      ],
+      "optionNotes": [
+        "拒絕",
+        "提案、提議",
+        "到達、抵達",
+        "批准、同意"
+      ],
+      "answer": 0,
+      "translation": "經理對求職者突然拒絕接受這份工作感到很失望。",
+      "explanation": "句中提及經理感到「失望（disappointed）」，說明求職者對這份工作機會給予了負面的回應，即「拒絕」，故選 refusal。",
+      "keyPoint": "refusal (n.) 拒絕；常見搭配：refusal to do something (拒絕做某事) / a polite refusal (禮貌的拒絕)。",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "opportunity",
+      "pos": "n.",
+      "stem": "Studying abroad provides a wonderful ______ for students to experience different cultures and improve their language skills.",
+      "options": [
+        "disaster",
+        "obstacle",
+        "opportunity",
+        "emergency"
+      ],
+      "optionNotes": [
+        "災難",
+        "障礙",
+        "機會",
+        "緊急狀況"
+      ],
+      "answer": 2,
+      "translation": "出國留學為學生提供了一個體驗不同文化和提高語言能力的絕佳機會。",
+      "explanation": "「體驗不同文化」與「提升語言能力」皆為出國留學帶來的正面好處與契機，故應填入表正面意義的「機會」，選 opportunity。",
+      "keyPoint": "opportunity (n.) 機會、時機；常見搭配：seize an opportunity (抓住機會) / career opportunities (職涯機會)。",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "perceive",
+      "pos": "n.",
+      "stem": "How people ______ color can vary greatly depending on lighting conditions and individual visual sensitivity.",
+      "options": [
+        "destroy",
+        "forget",
+        "perceive",
+        "ignore"
+      ],
+      "optionNotes": [
+        "破壞",
+        "忘記",
+        "感知、看待",
+        "忽視"
+      ],
+      "answer": 2,
+      "translation": "人們如何感知色彩，會因照明條件和個人視覺敏感度的不同而有很大的差異。",
+      "explanation": "句中提及「光線條件」與「個人視覺敏感度」，主要在探討人類視覺官能如何理解與捕捉顏色，即「感知、看待」，故選 perceive。",
+      "keyPoint": "perceive (v.) 感知、看待；常見搭配：perceive A as B (將 A 視為 B) / perceive a threat (感知到威脅)。",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "opponent",
+      "pos": "n.",
+      "stem": "The tennis player shook hands with her ______ at the net after a fierce three-hour match.",
+      "options": [
+        "opponent",
+        "assistant",
+        "audience",
+        "ancestor"
+      ],
+      "optionNotes": [
+        "對手、競爭者",
+        "助理",
+        "觀眾",
+        "祖先"
+      ],
+      "answer": 0,
+      "translation": "在歷經三小時的激烈比賽後，這名網球選手在球網前與她的對手握手。",
+      "explanation": "句中提到「網球選手（tennis player）」在歷經「激烈比賽（fierce match）」後於網前握手展現風度，握手的對象必定是比賽中的「對手」，故選 opponent。",
+      "keyPoint": "opponent (n.) 對手、反對者；常見搭配：defeat an opponent (擊敗對手) / political opponent (政治對手)。",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "sip",
+      "pos": "v.",
+      "stem": "After a long day of hard work, Maggie sat on her balcony to slowly ______ her hot chocolate while watching the sunset.",
+      "options": [
+        "stare",
+        "snore",
+        "sip",
+        "squeeze"
+      ],
+      "optionNotes": [
+        "盯著看",
+        "打呼",
+        "啜飲",
+        "擠壓"
+      ],
+      "answer": 2,
+      "translation": "在一整天的辛苦工作之後，瑪姬坐在陽台上，邊看夕陽邊慢慢啜飲著熱可可。",
+      "explanation": "根據句意，在陽台上邊賞夕陽邊慢慢「啜飲（sip）」熱可可最符合情境。其他選項如 stare（盯著看）、snore（打呼）、squeeze（擠壓）皆與文意不符。",
+      "keyPoint": "sip (v.) 啜飲，常用於品嚐熱飲或飲料。",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "probable",
+      "pos": "adj.",
+      "stem": "Given the dark clouds and rising humidity, rainfall seems the most ______ outcome for this afternoon.",
+      "options": [
+        "punctual",
+        "portable",
+        "precious",
+        "probable"
+      ],
+      "optionNotes": [
+        "準時的",
+        "便攜的",
+        "珍貴的",
+        "很有可能的"
+      ],
+      "answer": 3,
+      "translation": "考慮到烏雲密佈與濕度上升，今天下午下雨似乎是最有可能的結果。",
+      "explanation": "句中提到「烏雲密佈」與「濕度上升」，表示下雨是「很有可能的（probable）」。其他選項 precious（珍貴的）、portable（便攜的）、punctual（準時的）語意均不切題。",
+      "keyPoint": "probable (adj.) 很有可能的；常搭配 It is probable that... 或 standard adj. 用法。",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "commodity",
+      "pos": "n.",
+      "stem": "Coffee is one of the most widely traded global ______s, affecting the economies of many developing nations.",
+      "options": [
+        "community",
+        "committee",
+        "curiosity",
+        "commodity"
+      ],
+      "optionNotes": [
+        "社區/社群",
+        "委員會",
+        "好奇心",
+        "商品/大宗物資"
+      ],
+      "answer": 3,
+      "translation": "咖啡是全球交易最廣泛的大宗物資之一，影響著許多開發中國家的經濟。",
+      "explanation": "句中指咖啡是全球熱門交易的「商品/大宗物資（commodity）」。curiosity（好奇心）、community（社區）與 committee（委員會）皆不符合句意。",
+      "keyPoint": "commodity (n.) 商品；大宗物資（如農產品、礦產等）。",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "hydrogen",
+      "pos": "n.",
+      "stem": "Scientists are exploring ______ as a clean energy alternative to fossil fuels because its combustion produces only water.",
+      "options": [
+        "nitrogen",
+        "carbon",
+        "oxygen",
+        "hydrogen"
+      ],
+      "optionNotes": [
+        "氮氣",
+        "碳",
+        "氧氣",
+        "氫氣"
+      ],
+      "answer": 3,
+      "translation": "科學家正在探索將氫氣作為替代化石燃料的清潔能源，因為它的燃燒只會產生水。",
+      "explanation": "句中提到該物質燃燒後「只會產生水（H₂O）」，可推知填入「氫氣（hydrogen）」。oxygen（氧氣）、nitrogen（氮氣）、carbon（碳）均無法對應文意。",
+      "keyPoint": "hydrogen (n.) 氫氣；元素符號為 H。",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "ivory",
+      "pos": "n.",
+      "stem": "International trade in elephant ______ has been banned worldwide to protect wild herds from illegal poaching.",
+      "options": [
+        "ivory",
+        "insect",
+        "iron",
+        "injury"
+      ],
+      "optionNotes": [
+        "象牙",
+        "昆蟲",
+        "鐵",
+        "傷害"
+      ],
+      "answer": 0,
+      "translation": "為了保護野生大象免受非法盜獵，全球已禁止大象象牙的國際貿易。",
+      "explanation": "句中提到防止非法盜獵大象，因此被禁止交易的是「象牙（ivory）」。iron（鐵）、insect（昆蟲）、injury（傷害）均不符上下文。",
+      "keyPoint": "ivory (n.) 象牙；(adj.) 象牙色的、象牙製的。",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "sway",
+      "pos": "v.",
+      "stem": "The tall palm trees began to ______ back and forth as the powerful typhoon winds swept across the coast.",
+      "options": [
+        "shrink",
+        "soar",
+        "sway",
+        "spill"
+      ],
+      "optionNotes": [
+        "縮小",
+        "高飛/驟升",
+        "搖擺/搖晃",
+        "溢出/灑出"
+      ],
+      "answer": 2,
+      "translation": "當強烈的颱風風勢掃過海岸時，高大的棕櫚樹開始前後搖擺。",
+      "explanation": "強風吹拂下樹木會前後「搖擺（sway）」。soar（高飛/暴增）、shrink（縮小）與 spill（灑出）皆不符句意。",
+      "keyPoint": "sway (v.) 搖擺、動搖；(n.) 動搖、影響力。",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "involve",
+      "pos": "v.",
+      "stem": "The school's new science program will ______ hands-on experiments to help students understand complex physics concepts.",
+      "options": [
+        "inform",
+        "inspect",
+        "involve",
+        "insert"
+      ],
+      "optionNotes": [
+        "通知",
+        "檢查",
+        "包含/涉及",
+        "插入"
+      ],
+      "answer": 2,
+      "translation": "學校新的科學課程將包含動手操作的實驗，以幫助學生理解複雜的物理概念。",
+      "explanation": "句意表示課程內容將「包含/涉及（involve）」實作實驗。inspect（檢查）、insert（插入）、inform（通知）均不符上下文連貫性。",
+      "keyPoint": "involve (v.) 包含、涉及；常用被動 be involved in (參與/捲入)。",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "counter",
+      "pos": "n.",
+      "stem": "Before leaving the hotel, the guest walked up to the reception ______ to return his room key and settle the bill.",
+      "options": [
+        "curtain",
+        "counter",
+        "corner",
+        "chamber"
+      ],
+      "optionNotes": [
+        "窗簾",
+        "櫃檯",
+        "角落",
+        "房間/腔室"
+      ],
+      "answer": 1,
+      "translation": "在離開飯店之前，顧客走向接待櫃檯退還房門鑰匙並結帳。",
+      "explanation": "飯店中退還鑰匙與結帳的地方稱為「櫃檯（counter）」，故選 counter。corner（角落）、curtain（窗簾）、chamber（房間）皆不合適。",
+      "keyPoint": "counter (n.) 櫃檯；(v.) 反駁、對抗。",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "cart",
+      "pos": "n.",
+      "stem": "Mrs. Lin loaded all her groceries into a shopping ______ before heading toward the checkout counter.",
+      "options": [
+        "cliff",
+        "cave",
+        "cart",
+        "cage"
+      ],
+      "optionNotes": [
+        "懸崖",
+        "洞穴",
+        "手推車",
+        "鳥籠/獸籠"
+      ],
+      "answer": 2,
+      "translation": "林太太在前往結帳櫃檯之前，把所有雜貨都裝進了購物手推車裡。",
+      "explanation": "在超市裝載雜貨使用的器具是購物「手推車（shopping cart）」。cage（籠子）、cave（洞穴）、cliff（懸崖）皆不符生活情境。",
+      "keyPoint": "cart (n.) 手推車、雙輪馬車；shopping cart 為「購物車」。",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "projection",
+      "pos": "n.",
+      "stem": "According to the latest financial ______, the company's annual revenue will increase by fifteen percent next year.",
+      "options": [
+        "possession",
+        "permission",
+        "projection",
+        "precaution"
+      ],
+      "optionNotes": [
+        "擁有物/財產",
+        "許可/批准",
+        "推估/預測",
+        "預防措施"
+      ],
+      "answer": 2,
+      "translation": "根據最新的財務預測，該公司明年的年收入將增長百分之十五。",
+      "explanation": "對未來收入的評估為「預測/推估（projection）」。precaution（預防措施）、possession（擁有物）、permission（許可）皆無法表達對未來數據的估算。",
+      "keyPoint": "projection (n.) 預測、推估；投射。",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "resort to",
+      "pos": "phr.",
+      "stem": "Facing severe financial difficulties, the small company had to ______ taking out high-interest loans to stay afloat.",
+      "options": [
+        "resort to",
+        "look down on",
+        "stand up for",
+        "catch up with"
+      ],
+      "optionNotes": [
+        "訴諸於/不得不採用",
+        "輕視/瞧不起",
+        "挺身捍衛",
+        "趕上/跟上"
+      ],
+      "answer": 0,
+      "translation": "面臨嚴重的財務困難，這家小公司不得不訴諸於申請高利貸款以維持營運。",
+      "explanation": "句中提到公司遇到困難，最後「不得不採取/訴諸於（resort to）」借高利貸的方法。stand up for（捍衛）、look down on（輕視）、catch up with（趕上）均不符語意。",
+      "keyPoint": "resort to + N/V-ing 意為「訴諸於…/不得不採取…（通常指不得已的手段）」。",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "on behalf of",
+      "pos": "phr.",
+      "stem": "The vice president delivered an inspiring speech at the grand ceremony ______ the president, who was recovering from surgery.",
+      "options": [
+        "with a view to",
+        "in line with",
+        "on behalf of",
+        "in light of"
+      ],
+      "optionNotes": [
+        "為了（目的）",
+        "符合/與…一致",
+        "代表",
+        "有鑑於/根據"
+      ],
+      "answer": 2,
+      "translation": "副總統在盛大的典禮上代表正在術後休養的總統發表了一篇鼓舞人心的演講。",
+      "explanation": "因為總統在休養，所以副總統「代表（on behalf of）」總統致詞。in light of（有鑑於）、with a view to（為了）、in line with（符合）皆不符合代為發言的情境。",
+      "keyPoint": "on behalf of + N 意為「代表…；為了…的利益」。",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "keep up with",
+      "pos": "phr.",
+      "stem": "With technology advancing so rapidly, it is becoming increasingly difficult for traditional businesses to ______ the latest market trends.",
+      "options": [
+        "keep up with",
+        "put up with",
+        "look forward to",
+        "get rid of"
+      ],
+      "optionNotes": [
+        "跟上/保持同步",
+        "忍受",
+        "期待",
+        "擺脫/去除"
+      ],
+      "answer": 0,
+      "translation": "隨著科技如此迅速發展，傳統企業越來越難跟上最新的市場趨勢。",
+      "explanation": "面對快速變化的科技，傳統企業難以「跟上（keep up with）」最新趨勢。put up with（忍受）、look forward to（期待）、get rid of（擺脫）均不合邏輯。",
+      "keyPoint": "keep up with 意為「跟上…（進度/潮流/步調）」。",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "be vulnerable to",
+      "pos": "prep.",
+      "stem": "Newborn infants are particularly vulnerable ______ infectious diseases because their immune systems are not yet fully developed.",
+      "options": [
+        "at",
+        "to",
+        "with",
+        "for"
+      ],
+      "optionNotes": [
+        "在(地點/時間)",
+        "向/對於 (固定搭配)",
+        "與/伴隨",
+        "為了/給"
+      ],
+      "answer": 1,
+      "translation": "新生兒特別容易受到傳染病的侵害，因為他們的免疫系統尚未發育完全。",
+      "explanation": "形容詞 vulnerable（易受傷害的/脆弱的）固定搭配介係詞 to，表示「易受…的影響或傷害」。其餘介係詞 with、for、at 均不合用法。",
+      "keyPoint": "be vulnerable to + N/V-ing (易受…的傷害/影響)。",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "throughout",
+      "pos": "prep.",
+      "stem": "The dedicated doctor maintained a compassionate and optimistic attitude ______ her long career, earning the respect of all her patients.",
+      "options": [
+        "throughout",
+        "among",
+        "against",
+        "beneath"
+      ],
+      "optionNotes": [
+        "自始至終/貫穿整個期間",
+        "在…之中(三者以上)",
+        "對抗/緊貼著",
+        "在…下方"
+      ],
+      "answer": 0,
+      "translation": "這位盡責的醫生在她整個漫長的職業生涯中都保持著富有同理心且樂觀的態度，贏得了所有病患的尊敬。",
+      "explanation": "句中表達在「整個」行醫生涯期間始終保持良好態度，故應選用表示「貫穿整個時間/自始至終」的介係詞 throughout。against（對抗）、beneath（在…下方）、among（在…之中）皆不符時間區段的表達。",
+      "keyPoint": "throughout 既可用於時間表示「貫穿整個…期間」，亦可用於空間表示「遍及整個…地區」。",
+      "id": 25
+    }
+  ]
+}
