@@ -1,0 +1,56 @@
+name: Sync Wrong-Question Pool from Issue
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-wrong-pool
+  cancel-in-progress: false
+
+jobs:
+  sync-wrong-pool:
+    # 只處理標題以 [wrong-pool] 開頭且由 Repository 擁有者建立的 Issue（防止他人惡意灌水）
+    if: startsWith(github.event.issue.title, '[wrong-pool]') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Merge feedback into wrong_pool.json
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python scripts/sync_wrong_pool.py --issue-body-env ISSUE_BODY --comment-out /tmp/sync_comment.md
+
+      - name: Commit and push updated wrong_pool.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add english/daily/wrong_pool.json
+          if git diff --cached --quiet; then
+            echo "No changes to wrong_pool.json."
+          else
+            git commit -m "chore(english): sync wrong-question pool from issue #${{ github.event.issue.number }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Comment summary and close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/sync_comment.md
+          gh issue close "$ISSUE_NUMBER" --reason completed

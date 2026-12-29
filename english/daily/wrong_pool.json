@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T22:35:00+08:00",
+  "rules": {
+    "graduateAfterCorrect": 2,
+    "dailyMax": {
+      "vocab": 5,
+      "phrase": 2,
+      "preposition": 1
+    }
+  },
+  "items": [],
+  "graduated": []
+}

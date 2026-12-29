@@ -27,7 +27,18 @@ from typing import Any
 
 from pypdf import PdfReader
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from sync_wrong_pool import (  # noqa: E402
+    DEFAULT_DAILY_MAX,
+    WRONG_POOL_PATH,
+    load_wrong_pool,
+    save_wrong_pool,
+)
+
+REPO_ROOT = SCRIPT_DIR.parent
 PDF_PATH = REPO_ROOT / "english" / "reference" / "高中英文參考詞彙表(111學年度起適用).pdf"
 DAILY_DIR = REPO_ROOT / "english" / "daily"
 MANIFEST_PATH = DAILY_DIR / "manifest.json"
@@ -165,21 +176,84 @@ def load_recent_history(daily_dir: Path, lookback_days: int = 30) -> tuple[set[s
     return used_words, used_phrases[:45], used_preps[:30]
 
 
+def select_review_items(
+    wrong_pool: dict[str, Any],
+    quiz_date: str,
+) -> dict[str, list[dict[str, Any]]]:
+    """Select review items from wrong_pool respecting dailyMax caps (vocab<=5, phrase<=2, prep<=1)."""
+    rules = wrong_pool.get("rules", {})
+    daily_max = rules.get("dailyMax", DEFAULT_DAILY_MAX)
+    items = wrong_pool.get("items", [])
+
+    picked: dict[str, list[dict[str, Any]]] = {"vocab": [], "phrase": [], "preposition": []}
+    for cat in ("vocab", "phrase", "preposition"):
+        cap = int(daily_max.get(cat, DEFAULT_DAILY_MAX[cat]))
+        if cap <= 0:
+            continue
+        cat_items = [it for it in items if it.get("category") == cat and it.get("target")]
+        # Rotate fairly: prefer items not tested today, oldest lastQuizDate first, lowest correctCount, highest wrongCount
+        cat_items.sort(
+            key=lambda it: (
+                it.get("lastQuizDate") == quiz_date,
+                it.get("lastQuizDate") or "",
+                int(it.get("correctCount", 0)),
+                -int(it.get("wrongCount", 1)),
+            )
+        )
+        picked[cat] = cat_items[:cap]
+    return picked
+
+
 def select_vocab_words(
     pool: list[dict[str, Any]],
     used_words: set[str],
     rng: random.Random,
+    review_vocab: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
-    """Select 20 Level 3-5 words (6 from L3, 8 from L4, 6 from L5), avoiding recent words."""
-    quotas = {3: 6, 4: 8, 5: 6}
+    """Select 20 vocab words: up to 5 from wrong_pool + remaining fresh Level 3-5 words from PDF."""
+    review_vocab = review_vocab or []
+    pool_by_lower = {w["word"].lower(): w for w in pool}
+
     selected: list[dict[str, Any]] = []
+    chosen_lower: set[str] = set()
+
+    for rv in review_vocab:
+        target = str(rv.get("target", "")).strip()
+        if not target or target.lower() in chosen_lower:
+            continue
+        pdf_entry = pool_by_lower.get(target.lower())
+        selected.append(
+            {
+                "word": pdf_entry["word"] if pdf_entry else target,
+                "raw": pdf_entry["raw"] if pdf_entry else target,
+                "pos": (pdf_entry["pos"] if pdf_entry else rv.get("pos")) or "n./v.",
+                "level": (pdf_entry["level"] if pdf_entry else rv.get("level")) or 4,
+                "isReview": True,
+                "reviewProgress": int(rv.get("correctCount", 0)),
+            }
+        )
+        chosen_lower.add(target.lower())
+
+    remaining = 20 - len(selected)
+    # Distribute remaining fresh slots across L3 (30%), L4 (40%), L5 (30%)
+    q3 = round(remaining * 0.3)
+    q5 = round(remaining * 0.3)
+    q4 = remaining - q3 - q5
+    quotas = {3: q3, 4: q4, 5: q5}
 
     for level, quota in quotas.items():
-        level_pool = [w for w in pool if w["level"] == level]
+        if quota <= 0:
+            continue
+        level_pool = [w for w in pool if w["level"] == level and w["word"].lower() not in chosen_lower]
         fresh = [w for w in level_pool if w["word"].lower() not in used_words]
         candidates = fresh if len(fresh) >= quota else level_pool
         picks = rng.sample(candidates, quota)
-        selected.extend(picks)
+        for p in picks:
+            entry = dict(p)
+            entry["isReview"] = False
+            entry["reviewProgress"] = None
+            selected.append(entry)
+            chosen_lower.add(p["word"].lower())
 
     rng.shuffle(selected)
     return selected
@@ -356,7 +430,9 @@ def call_ai(prompt: str, engine_pref: str = "auto") -> tuple[dict[str, Any], str
 
 def build_vocab_batch_prompt(words: list[dict[str, Any]]) -> str:
     word_lines = "\n".join(
-        f"{i + 1}. {w['word']} ({w['pos']}, Level {w['level']})" for i, w in enumerate(words)
+        f"{i + 1}. {w['word']} ({w['pos']}, Level {w['level']})"
+        + (" [錯題複習：請撰寫全新語境例句]" if w.get("isReview") else "")
+        for i, w in enumerate(words)
     )
     return f"""請為台灣高中生（學測程度）出 {len(words)} 題「英文核心單字語境選擇題」。
 
@@ -397,12 +473,37 @@ def build_mixed_batch_prompt(
     words: list[dict[str, Any]],
     recent_phrases: list[str],
     recent_preps: list[str],
+    review_phrases: list[dict[str, Any]] | None = None,
+    review_preps: list[dict[str, Any]] | None = None,
 ) -> str:
+    review_phrases = review_phrases or []
+    review_preps = review_preps or []
+
     word_lines = "\n".join(
-        f"{i + 1}. {w['word']} ({w['pos']}, Level {w['level']})" for i, w in enumerate(words)
+        f"{i + 1}. {w['word']} ({w['pos']}, Level {w['level']})"
+        + (" [錯題複習：請撰寫全新語境例句]" if w.get("isReview") else "")
+        for i, w in enumerate(words)
     )
     avoid_phrases = ", ".join(recent_phrases) if recent_phrases else "無"
     avoid_preps = ", ".join(recent_preps) if recent_preps else "無"
+
+    phrase_review_block = ""
+    if review_phrases:
+        rp_lines = "\n".join(f"  - 第 {i + 1} 題必考錯題複習片語：{rp['target']}" for i, rp in enumerate(review_phrases))
+        phrase_review_block = (
+            f"- **前 {len(review_phrases)} 題必須依序測驗以下錯題池片語（請撰寫全新語境例句，勿重複舊題幹）**：\n"
+            f"{rp_lines}\n"
+            f"- 其餘 {3 - len(review_phrases)} 題請挑選新的高中高頻片語。\n"
+        )
+
+    prep_review_block = ""
+    if review_preps:
+        pr_lines = "\n".join(f"  - 第 {i + 1} 題必考錯題複習介係詞考點：{pr['target']}" for i, pr in enumerate(review_preps))
+        prep_review_block = (
+            f"- **前 {len(review_preps)} 題必須依序測驗以下錯題池介係詞考點（請撰寫全新語境例句）**：\n"
+            f"{pr_lines}\n"
+            f"- 其餘 {2 - len(review_preps)} 題請挑選新的高中必考介係詞考點。\n"
+        )
 
     return f"""請為台灣高中生（學測程度）一次產出共 {len(words) + 5} 題英文選擇題，包含三個部分：
 
@@ -411,13 +512,13 @@ def build_mixed_batch_prompt(
 {word_lines}
 
 【第二部分：3 題高中常用片語測驗（category = "phrase"）】
-- 挑選台灣高中／學測高頻動詞片語或介係詞片語（例如 account for, put off, come across, make up for, live up to, take ... for granted, in terms of, on behalf of, regardless of 等）。
-- 請盡量避開近期已考過的片語：{avoid_phrases}
+{phrase_review_block}- 挑選台灣高中／學測高頻動詞片語或介係詞片語（例如 account for, put off, come across, make up for, live up to, take ... for granted, in terms of, on behalf of, regardless of 等）。
+- 新出題請盡量避開近期已考過的片語：{avoid_phrases}
 - 每題 4 個選項皆為常見高中片語，文法結構一致。`level` 請填 `null`，`pos` 填 `"phr."`，`target` 填該正確片語原形。
 
 【第三部分：2 題介係詞應用測驗（category = "preposition"）】
-- 測驗高中必考介係詞用法（例如動詞／形容詞固定搭配介係詞如 be absorbed in, consist of, result in, be accustomed to, prevent ... from；或容易混淆的介係詞如 despite vs. in spite of, during vs. for, by vs. until, through vs. throughout, beyond, beneath, among vs. between 等）。
-- 請盡量避開近期已考過的介係詞考點：{avoid_preps}
+{prep_review_block}- 測驗高中必考介係詞用法（例如動詞／形容詞固定搭配介係詞如 be absorbed in, consist of, result in, be accustomed to, prevent ... from；或容易混淆的介係詞如 despite vs. in spite of, during vs. for, by vs. until, through vs. throughout, beyond, beneath, among vs. between 等）。
+- 新出題請盡量避開近期已考過的介係詞考點：{avoid_preps}
 - 每題 4 個選項皆為介係詞（或介係詞片語）。`level` 請填 `null`，`pos` 填 `"prep."`，`target` 填本題核心介係詞考點（例如 `"be accustomed to"` 或 `"despite"`）。
 
 共同出題規範（請嚴格遵守）：
@@ -453,11 +554,16 @@ def validate_and_normalize_questions(
     expected_categories: list[str],
     expected_vocab_words: list[dict[str, Any]],
     rng: random.Random,
+    expected_phrase_reviews: list[dict[str, Any]] | None = None,
+    expected_prep_reviews: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     if not isinstance(raw_questions, list) or len(raw_questions) != len(expected_categories):
         raise ValueError(
             f"Expected {len(expected_categories)} questions, got {len(raw_questions) if isinstance(raw_questions, list) else type(raw_questions)}"
         )
+
+    expected_phrase_reviews = expected_phrase_reviews or []
+    expected_prep_reviews = expected_prep_reviews or []
 
     cat_labels = {
         "vocab": "核心單字",
@@ -466,6 +572,8 @@ def validate_and_normalize_questions(
     }
 
     vocab_idx = 0
+    phrase_idx = 0
+    prep_idx = 0
     normalized: list[dict[str, Any]] = []
 
     for i, (q, expected_cat) in enumerate(zip(raw_questions, expected_categories)):
@@ -501,23 +609,40 @@ def validate_and_normalize_questions(
         level = q.get("level")
         target = str(q.get("target", "")).strip()
         pos = str(q.get("pos", "")).strip()
+        is_review = False
+        review_progress: int | None = None
 
         if expected_cat == "vocab":
             vw = expected_vocab_words[vocab_idx]
             vocab_idx += 1
             level = vw["level"]
-            if not target:
-                target = vw["word"]
+            target = vw["word"]
             if not pos:
                 pos = vw["pos"]
+            is_review = bool(vw.get("isReview", False))
+            review_progress = vw.get("reviewProgress")
         elif expected_cat == "phrase":
             level = None
             pos = pos or "phr."
-            target = target or new_options[new_answer]
+            if phrase_idx < len(expected_phrase_reviews):
+                rv = expected_phrase_reviews[phrase_idx]
+                target = str(rv["target"])
+                is_review = True
+                review_progress = int(rv.get("correctCount", 0))
+            else:
+                target = target or new_options[new_answer]
+            phrase_idx += 1
         else:
             level = None
             pos = pos or "prep."
-            target = target or new_options[new_answer]
+            if prep_idx < len(expected_prep_reviews):
+                rv = expected_prep_reviews[prep_idx]
+                target = str(rv["target"])
+                is_review = True
+                review_progress = int(rv.get("correctCount", 0))
+            else:
+                target = target or new_options[new_answer]
+            prep_idx += 1
 
         normalized.append(
             {
@@ -526,6 +651,8 @@ def validate_and_normalize_questions(
                 "level": level,
                 "target": target,
                 "pos": pos,
+                "isReview": is_review,
+                "reviewProgress": review_progress,
                 "stem": stem,
                 "options": new_options,
                 "optionNotes": new_notes,
@@ -546,6 +673,8 @@ def generate_batch_with_retry(
     engine_pref: str,
     rng: random.Random,
     max_retries: int = 3,
+    expected_phrase_reviews: list[dict[str, Any]] | None = None,
+    expected_prep_reviews: list[dict[str, Any]] | None = None,
 ) -> tuple[list[dict[str, Any]], str]:
     last_err: Exception | None = None
     for attempt in range(1, max_retries + 1):
@@ -556,6 +685,8 @@ def generate_batch_with_retry(
                 expected_categories,
                 expected_vocab_words,
                 rng,
+                expected_phrase_reviews=expected_phrase_reviews,
+                expected_prep_reviews=expected_prep_reviews,
             )
             return questions, used_engine
         except Exception as exc:
@@ -629,11 +760,18 @@ def main() -> int:
     print(f"      Loaded {len(vocab_pool)} Level 3-5 entries from PDF.")
 
     used_words, recent_phrases, recent_preps = load_recent_history(DAILY_DIR, lookback_days=30)
-    selected_words = select_vocab_words(vocab_pool, used_words, rng)
+    wrong_pool = load_wrong_pool(WRONG_POOL_PATH)
+    review_picks = select_review_items(wrong_pool, quiz_date)
+    review_vocab = review_picks["vocab"]
+    review_phrases = review_picks["phrase"]
+    review_preps = review_picks["preposition"]
+
+    selected_words = select_vocab_words(vocab_pool, used_words, rng, review_vocab=review_vocab)
     print(
         f"      Selected 20 words (L3={sum(w['level']==3 for w in selected_words)}, "
         f"L4={sum(w['level']==4 for w in selected_words)}, "
-        f"L5={sum(w['level']==5 for w in selected_words)})."
+        f"L5={sum(w['level']==5 for w in selected_words)}; "
+        f"review={len(review_vocab)} vocab, {len(review_phrases)} phrase, {len(review_preps)} prep)."
     )
 
     batch1_words = selected_words[:10]
@@ -650,11 +788,19 @@ def main() -> int:
 
     print("[3/4] Generating Batch 2 (10 vocabulary + 3 phrase + 2 preposition questions)...")
     q_batch2, engine2 = generate_batch_with_retry(
-        build_mixed_batch_prompt(batch2_words, recent_phrases, recent_preps),
+        build_mixed_batch_prompt(
+            batch2_words,
+            recent_phrases,
+            recent_preps,
+            review_phrases=review_phrases,
+            review_preps=review_preps,
+        ),
         expected_categories=(["vocab"] * 10) + (["phrase"] * 3) + (["preposition"] * 2),
         expected_vocab_words=batch2_words,
         engine_pref=args.engine,
         rng=rng,
+        expected_phrase_reviews=review_phrases,
+        expected_prep_reviews=review_preps,
     )
 
     all_questions = q_batch1 + q_batch2
@@ -672,6 +818,7 @@ def main() -> int:
             "vocab": sum(1 for q in all_questions if q["category"] == "vocab"),
             "phrase": sum(1 for q in all_questions if q["category"] == "phrase"),
             "preposition": sum(1 for q in all_questions if q["category"] == "preposition"),
+            "review": sum(1 for q in all_questions if q.get("isReview")),
         },
         "questions": all_questions,
     }
@@ -679,7 +826,16 @@ def main() -> int:
     print(f"[4/4] Writing {out_path} and updating manifest...")
     out_path.write_text(json.dumps(quiz_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     rebuild_manifest(DAILY_DIR, MANIFEST_PATH)
-    print(f"Done! Generated 25 questions for {quiz_date} using {quiz_payload['engine']}.")
+
+    # Record lastQuizDate on picked review items so large pools rotate fairly day by day
+    picked_keys = {it.get("key") for cat_list in review_picks.values() for it in cat_list if it.get("key")}
+    if picked_keys:
+        for it in wrong_pool.get("items", []):
+            if it.get("key") in picked_keys:
+                it["lastQuizDate"] = quiz_date
+        save_wrong_pool(wrong_pool, WRONG_POOL_PATH)
+
+    print(f"Done! Generated 25 questions ({quiz_payload['summary']['review']} review) for {quiz_date} using {quiz_payload['engine']}.")
     return 0
 
 

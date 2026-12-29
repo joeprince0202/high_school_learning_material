@@ -661,6 +661,170 @@
       color: var(--muted);
     }
 
+    /* Wrong Pool Badges & Sync Panel */
+    .review-badge {
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    .pin-btn {
+      border: 1px solid #cbd5e1;
+      background: #fff;
+      color: var(--muted);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .pin-btn:hover { border-color: var(--danger); color: var(--danger); }
+    .pin-btn.pinned {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: #fca5a5;
+    }
+
+    .q-right-tools {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pool-sync-box {
+      margin-top: 18px;
+      padding: 18px 20px;
+      background: #f8fafc;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+    }
+
+    .pool-sync-box h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+
+    .pool-sync-preview {
+      font-size: 0.88rem;
+      color: #334155;
+      margin: 0 0 12px;
+    }
+
+    .sync-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .sync-status {
+      margin-top: 10px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 8px;
+      display: none;
+    }
+
+    .sync-status.ok { display: block; background: var(--success-soft); color: #166534; }
+    .sync-status.err { display: block; background: var(--danger-soft); color: #991b1b; }
+    .sync-status.info { display: block; background: var(--navy-soft); color: var(--navy); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 300;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      background: #fff;
+      width: 100%;
+      max-width: 660px;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: 16px;
+      padding: 22px 24px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .modal-head h2 { margin: 0; font-size: 1.18rem; color: var(--navy); }
+
+    .modal-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .pool-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .pool-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.88rem;
+      background: #fff;
+      flex-wrap: wrap;
+    }
+
+    .pool-progress {
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .pool-progress.grad {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .pat-input {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid #cbd5e1;
+      font-family: monospace;
+      font-size: 0.88rem;
+      margin: 8px 0 12px;
+    }
+
     .hidden { display: none !important; }
   </style>
 </head>
@@ -680,6 +844,7 @@
         </div>
       </div>
       <div class="toolbar-right">
+        <button class="btn" id="open-pool-btn" type="button">📌 錯題池 (<span id="pool-badge-count">0</span>)</button>
         <button class="btn btn-primary" id="top-submit-btn" type="button">交卷批改</button>
         <button class="btn" id="toggle-all-exp-btn" type="button">展開全部解析</button>
         <button class="btn" id="reset-quiz-btn" type="button">重做本回</button>
@@ -749,12 +914,73 @@
         </div>
       </div>
       <div id="summary-feedback"></div>
+      <div class="pool-sync-box" id="pool-sync-box">
+        <h3>🔄 同步本回作答到錯題池（答對 2 次自動移出）</h3>
+        <p class="pool-sync-preview" id="pool-sync-preview"></p>
+        <div class="sync-actions">
+          <button class="btn btn-navy" id="sync-pat-btn" type="button">⚡ 方式 A：一鍵背景同步（PAT）</button>
+          <button class="btn btn-primary" id="sync-issue-btn" type="button">📤 方式 B：透過 GitHub Issue 同步（免 Token）</button>
+          <button class="btn" id="open-pat-settings-btn" type="button">⚙️ PAT 設定</button>
+        </div>
+        <div class="sync-status" id="sync-status"></div>
+      </div>
     </section>
   </main>
+
+  <!-- Wrong Pool & Sync Settings Modal -->
+  <div class="modal-backdrop" id="pool-modal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>📌 錯題池管理與同步設定</h2>
+        <button class="btn" id="close-pool-modal" type="button">✕ 關閉</button>
+      </div>
+      <div class="modal-tabs">
+        <button class="filter-btn active" data-modal-tab="pool" type="button">待複習錯題池</button>
+        <button class="filter-btn" data-modal-tab="graduated" type="button">🎉 已畢業清單</button>
+        <button class="filter-btn" data-modal-tab="settings" type="button">⚙️ 方式 A（PAT）設定</button>
+      </div>
+
+      <div id="modal-tab-pool">
+        <p style="margin:0 0 10px; font-size:0.86rem; color:var(--muted);">
+          每日 06:00 出題（共 25 題）會優先從錯題池安排複習：<strong>單字最多 5 題、片語最多 2 題、介係詞最多 1 題</strong>，回流後連續答對 2 次即自動畢業！
+        </p>
+        <div class="pool-list" id="modal-pool-list"></div>
+      </div>
+
+      <div id="modal-tab-graduated" class="hidden">
+        <p style="margin:0 0 10px; font-size:0.86rem; color:var(--muted);">
+          以下題目已於錯題池複習中連續答對 2 次並移出錯題池：
+        </p>
+        <div class="pool-list" id="modal-grad-list"></div>
+      </div>
+
+      <div id="modal-tab-settings" class="hidden">
+        <p style="margin:0 0 8px; font-size:0.88rem; color:#334155;">
+          設定一次 GitHub <strong>Fine-grained Personal Access Token</strong>，交卷後即可按「方式 A：一鍵背景同步」直接更新 <code>english/daily/wrong_pool.json</code>，不需跳轉頁面。Token <strong>僅儲存在你這台裝置的瀏覽器 localStorage</strong>。
+        </p>
+        <ol style="margin:0 0 12px; padding-left:20px; font-size:0.84rem; color:var(--muted);">
+          <li>開啟 GitHub → Settings → Developer settings → Personal access tokens → <strong>Fine-grained tokens</strong> → Generate new token</li>
+          <li>Repository access 選擇 <strong>Only select repositories</strong> → 勾選 <code>high_school_learning_material</code></li>
+          <li>Permissions → Repository permissions → <strong>Contents</strong> 設為 <strong>Read and write</strong> → 產生並貼上 Token</li>
+        </ol>
+        <label for="pat-input" style="font-size:0.86rem; font-weight:700;">GitHub PAT（github_pat_...）：</label>
+        <input class="pat-input" id="pat-input" type="password" placeholder="貼上 Fine-grained Token（留空可改用免 Token 的方式 B）" autocomplete="off" />
+        <div class="sync-actions">
+          <button class="btn btn-navy" id="save-pat-btn" type="button">儲存 Token</button>
+          <button class="btn" id="clear-pat-btn" type="button">清除 Token</button>
+        </div>
+        <div class="sync-status" id="pat-status"></div>
+      </div>
+    </div>
+  </div>
 
   <script>
     const LETTERS = ['A', 'B', 'C', 'D'];
     const STORAGE_KEY = 'daily_english_quiz_records_v1';
+    const PAT_STORAGE_KEY = 'daily_english_quiz_github_pat_v1';
+    const REPO_OWNER = 'joeprince0202';
+    const REPO_NAME = 'high_school_learning_material';
+    const WRONG_POOL_REPO_PATH = 'english/daily/wrong_pool.json';
 
     let manifest = null;
     let currentQuiz = null;
@@ -762,6 +988,45 @@
     let activeFilter = 'all';
     let allExpOpen = false;
     let records = loadRecords();
+    let wrongPool = { version: 1, rules: { graduateAfterCorrect: 2, dailyMax: { vocab: 5, phrase: 2, preposition: 1 } }, items: [], graduated: [] };
+
+    function makeItemKey(category, target) {
+      return `${String(category || '').trim().toLowerCase()}:${String(target || '').trim().toLowerCase()}`;
+    }
+
+    function getPoolItem(category, target) {
+      const k = makeItemKey(category, target);
+      return (wrongPool.items || []).find((it) => (it.key || makeItemKey(it.category, it.target)) === k) || null;
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      bytes.forEach((b) => { bin += String.fromCharCode(b); });
+      return btoa(bin);
+    }
+
+    function base64ToUtf8(b64) {
+      const bin = atob(b64.replace(/\s/g, ''));
+      const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
+
+    async function loadWrongPool() {
+      try {
+        const resp = await fetch(`./daily/wrong_pool.json?t=${Date.now()}`);
+        if (resp.ok) {
+          wrongPool = await resp.json();
+        }
+      } catch (e) {}
+      updatePoolBadge();
+    }
+
+    function updatePoolBadge() {
+      const count = (wrongPool.items || []).length;
+      const el = document.getElementById('pool-badge-count');
+      if (el) el.textContent = count;
+    }
 
     // Timer state
     let timerSeconds = 0;
@@ -783,8 +1048,9 @@
 
     function getRecord(date) {
       if (!records[date]) {
-        records[date] = { answers: {}, submitted: false, score: null };
+        records[date] = { answers: {}, pinned: {}, submitted: false, score: null };
       }
+      if (!records[date].pinned) records[date].pinned = {};
       return records[date];
     }
 
@@ -939,6 +1205,15 @@
 
         const levelSuffix = q.level ? ` · L${q.level}` : '';
         const catBadgeClass = `cat-${q.category}`;
+        const livePoolItem = getPoolItem(q.category, q.target);
+        const isReviewCard = Boolean(q.isReview || livePoolItem);
+        const revProg = livePoolItem ? (livePoolItem.correctCount || 0) : (q.reviewProgress || 0);
+        const gradGoal = (wrongPool.rules && wrongPool.rules.graduateAfterCorrect) || 2;
+        const reviewBadgeHtml = isReviewCard
+          ? `<span class="review-badge">🔁 錯題複習（已對 ${revProg}/${gradGoal}${revProg === gradGoal - 1 ? ' · 再對1次畢業' : ''}）</span>`
+          : '';
+        const isPinned = Boolean(rec.pinned && rec.pinned[q.id]);
+
         let resultBadgeHtml = '';
         if (rec.submitted) {
           if (picked === undefined) {
@@ -985,9 +1260,15 @@
             <div class="q-badges">
               <span class="q-num">Q${q.id}</span>
               <span class="cat-tag ${catBadgeClass}">${escapeHtml(q.categoryLabel)}${levelSuffix}</span>
+              ${reviewBadgeHtml}
               ${resultBadgeHtml}
             </div>
-            <button class="speak-btn" type="button" data-speak="${q.id}">🔊 朗讀題目</button>
+            <div class="q-right-tools">
+              <button class="pin-btn ${isPinned ? 'pinned' : ''}" type="button" data-pin="${q.id}" title="手動標記加入錯題池">
+                ${isPinned ? '📌 已標記錯題' : '📌 加入錯題池'}
+              </button>
+              <button class="speak-btn" type="button" data-speak="${q.id}">🔊 朗讀題目</button>
+            </div>
           </div>
           <p class="q-stem">${formatStemHtml(q, rec)}</p>
           <div class="options-grid">${optionsHtml}</div>
@@ -1041,6 +1322,17 @@
           const qid = Number(btn.dataset.speak);
           const q = currentQuiz.questions.find((item) => item.id === qid);
           if (q) speakSentence(q, getRecord(currentDate).submitted);
+        });
+      });
+
+      container.querySelectorAll('[data-pin]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const qid = Number(btn.dataset.pin);
+          const r = getRecord(currentDate);
+          if (r.pinned[qid]) delete r.pinned[qid];
+          else r.pinned[qid] = true;
+          saveRecords();
+          renderQuiz();
         });
       });
 
@@ -1106,7 +1398,291 @@
           </div>
         `;
       }
+      renderSyncPreview();
       populateDateSelector();
+    }
+
+    function buildFeedbackPayload() {
+      const rec = getRecord(currentDate);
+      const wrong = [];
+      const correct = [];
+      const seenWrong = new Set();
+
+      (currentQuiz.questions || []).forEach((q) => {
+        const picked = rec.answers[q.id];
+        const isCorrect = picked === q.answer;
+        const isPinned = Boolean(rec.pinned && rec.pinned[q.id]);
+        const itemObj = {
+          category: q.category,
+          target: q.target,
+          pos: q.pos || '',
+          level: q.category === 'vocab' ? q.level : null,
+        };
+        const key = makeItemKey(q.category, q.target);
+
+        if (!isCorrect || isPinned) {
+          if (!seenWrong.has(key)) {
+            seenWrong.add(key);
+            wrong.push(itemObj);
+          }
+        } else if (q.isReview || getPoolItem(q.category, q.target)) {
+          correct.push(itemObj);
+        }
+      });
+
+      return { quizDate: currentDate, wrong, correct };
+    }
+
+    function mergeFeedbackIntoPool(poolObj, feedback) {
+      const pool = JSON.parse(JSON.stringify(poolObj || {}));
+      pool.version = pool.version || 1;
+      pool.rules = pool.rules || { graduateAfterCorrect: 2, dailyMax: { vocab: 5, phrase: 2, preposition: 1 } };
+      pool.items = pool.items || [];
+      pool.graduated = pool.graduated || [];
+
+      const quizDate = feedback.quizDate;
+      const gradThreshold = Number(pool.rules.graduateAfterCorrect || 2);
+      const itemsByKey = {};
+      pool.items.forEach((it) => {
+        const k = it.key || makeItemKey(it.category, it.target);
+        it.key = k;
+        itemsByKey[k] = it;
+      });
+      const gradByKey = {};
+      pool.graduated.forEach((it) => {
+        const k = it.key || makeItemKey(it.category, it.target);
+        it.key = k;
+        gradByKey[k] = it;
+      });
+
+      const added = [];
+      const reset = [];
+      const progressed = [];
+      const graduated = [];
+      const wrongKeys = new Set();
+
+      (feedback.wrong || []).forEach((raw) => {
+        const k = makeItemKey(raw.category, raw.target);
+        wrongKeys.add(k);
+        if (itemsByKey[k]) {
+          const ex = itemsByKey[k];
+          if (ex.lastWrongDate !== quizDate) {
+            ex.wrongCount = Number(ex.wrongCount || 1) + 1;
+            ex.lastWrongDate = quizDate;
+          }
+          if (Number(ex.correctCount || 0) > 0) reset.push(ex.target);
+          ex.correctCount = 0;
+        } else {
+          let prevWrong = 0;
+          if (gradByKey[k]) {
+            prevWrong = Number(gradByKey[k].wrongCount || 0);
+            delete gradByKey[k];
+          }
+          itemsByKey[k] = {
+            key: k,
+            category: raw.category,
+            target: raw.target,
+            pos: raw.pos || '',
+            level: raw.category === 'vocab' ? raw.level : null,
+            wrongCount: prevWrong + 1,
+            correctCount: 0,
+            addedDate: quizDate,
+            lastWrongDate: quizDate,
+            lastCorrectDate: null,
+            lastQuizDate: quizDate,
+          };
+          added.push(raw.target);
+        }
+      });
+
+      (feedback.correct || []).forEach((raw) => {
+        const k = makeItemKey(raw.category, raw.target);
+        if (wrongKeys.has(k) || !itemsByKey[k]) return;
+        const ex = itemsByKey[k];
+        if (ex.lastCorrectDate === quizDate) return;
+        ex.correctCount = Number(ex.correctCount || 0) + 1;
+        ex.lastCorrectDate = quizDate;
+        if (ex.correctCount >= gradThreshold) {
+          gradByKey[k] = {
+            key: k,
+            category: ex.category,
+            target: ex.target,
+            pos: ex.pos || '',
+            level: ex.level,
+            wrongCount: ex.wrongCount || 1,
+            correctCount: ex.correctCount,
+            addedDate: ex.addedDate || quizDate,
+            graduatedDate: quizDate,
+          };
+          delete itemsByKey[k];
+          graduated.push(ex.target);
+        } else {
+          progressed.push(`${ex.target} (${ex.correctCount}/${gradThreshold})`);
+        }
+      });
+
+      pool.items = Object.values(itemsByKey).sort((a, b) =>
+        `${a.category}|${a.addedDate}|${a.target}`.localeCompare(`${b.category}|${b.addedDate}|${b.target}`)
+      );
+      pool.graduated = Object.values(gradByKey).sort((a, b) =>
+        String(b.graduatedDate || '').localeCompare(String(a.graduatedDate || ''))
+      );
+      pool.updatedAt = new Date().toISOString();
+
+      return { pool, summary: { added, reset, progressed, graduated } };
+    }
+
+    function renderSyncPreview() {
+      const el = document.getElementById('pool-sync-preview');
+      if (!el || !currentQuiz) return;
+      const fb = buildFeedbackPayload();
+      const sim = mergeFeedbackIntoPool(wrongPool, fb).summary;
+      el.innerHTML =
+        `預計同步：新增／重設錯題 <strong>${fb.wrong.length}</strong> 題` +
+        ` ｜ 錯題答對進度 +1：<strong>${sim.progressed.length}</strong> 題` +
+        ` ｜ 🎉 即將畢業（滿 2 次）：<strong>${sim.graduated.length}</strong> 題`;
+    }
+
+    function showSyncStatus(type, msg) {
+      const el = document.getElementById('sync-status');
+      el.className = `sync-status ${type}`;
+      el.textContent = msg;
+    }
+
+    async function syncViaPat() {
+      const token = (localStorage.getItem(PAT_STORAGE_KEY) || '').trim();
+      if (!token) {
+        openPoolModal('settings');
+        showSyncStatus('info', '尚未設定 PAT：請先在設定視窗貼上 Token，或改用「方式 B：GitHub Issue 同步」。');
+        return;
+      }
+
+      const btn = document.getElementById('sync-pat-btn');
+      btn.disabled = true;
+      showSyncStatus('info', '正在從 GitHub 讀取最新錯題池並同步...');
+
+      try {
+        const apiUrl = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${WRONG_POOL_REPO_PATH}`;
+        const headers = {
+          Authorization: `Bearer ${token}`,
+          Accept: 'application/vnd.github+json',
+        };
+
+        let remotePool = wrongPool;
+        let sha = null;
+        const getResp = await fetch(`${apiUrl}?t=${Date.now()}`, { headers });
+        if (getResp.ok) {
+          const fileMeta = await getResp.json();
+          sha = fileMeta.sha;
+          remotePool = JSON.parse(base64ToUtf8(fileMeta.content));
+        } else if (getResp.status !== 404) {
+          throw new Error(`讀取失敗 (HTTP ${getResp.status})，請檢查 PAT 權限是否含 Contents: Read and write`);
+        }
+
+        const feedback = buildFeedbackPayload();
+        const { pool: nextPool, summary } = mergeFeedbackIntoPool(remotePool, feedback);
+        const contentB64 = utf8ToBase64(JSON.stringify(nextPool, null, 2) + '\n');
+
+        const putBody = {
+          message: `chore(english): sync wrong-question pool (${currentDate})`,
+          content: contentB64,
+        };
+        if (sha) putBody.sha = sha;
+
+        const putResp = await fetch(apiUrl, {
+          method: 'PUT',
+          headers: { ...headers, 'Content-Type': 'application/json' },
+          body: JSON.stringify(putBody),
+        });
+        if (!putResp.ok) {
+          const errText = await putResp.text();
+          throw new Error(`寫入失敗 (HTTP ${putResp.status})：${errText.slice(0, 180)}`);
+        }
+
+        wrongPool = nextPool;
+        updatePoolBadge();
+        renderSyncPreview();
+        const gradMsg = summary.graduated.length ? ` 🎉 恭喜畢業：${summary.graduated.join(', ')}！` : '';
+        showSyncStatus(
+          'ok',
+          `✅ 同步成功！目前錯題池共 ${nextPool.items.length} 題（新增 ${summary.added.length}、進度+1 ${summary.progressed.length}、畢業 ${summary.graduated.length}）。${gradMsg}`
+        );
+      } catch (err) {
+        showSyncStatus('err', `同步失敗：${err.message}`);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function syncViaIssue() {
+      const feedback = buildFeedbackPayload();
+      const title = `[wrong-pool] ${currentDate}`;
+      const body =
+        `自動產生的錯題池同步資料，請直接點擊下方 **Submit new issue**，GitHub Actions 將在約 10 秒內自動更新 \`wrong_pool.json\` 並關閉此 Issue。\n\n` +
+        '```json\n' +
+        JSON.stringify(feedback, null, 2) +
+        '\n```\n';
+      const url = `https://github.com/${REPO_OWNER}/${REPO_NAME}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+      window.open(url, '_blank', 'noopener');
+      showSyncStatus('info', '已開啟 GitHub Issue 頁面，按下 Submit new issue 後即會自動同步至錯題池！');
+    }
+
+    function renderPoolModalContent() {
+      const catNames = { vocab: '核心單字', phrase: '常用片語', preposition: '介係詞' };
+      const goal = (wrongPool.rules && wrongPool.rules.graduateAfterCorrect) || 2;
+      const poolList = document.getElementById('modal-pool-list');
+      const items = wrongPool.items || [];
+      if (items.length === 0) {
+        poolList.innerHTML = '<div class="status-box" style="padding:24px;">目前錯題池是空的！做完測驗後點擊「同步錯題池」就會將錯題加入這裡。</div>';
+      } else {
+        poolList.innerHTML = items
+          .map(
+            (it) => `
+            <div class="pool-row">
+              <div>
+                <strong>${escapeHtml(it.target)}</strong>
+                <span style="color:var(--muted); font-size:0.82rem; margin-left:6px;">
+                  ${catNames[it.category] || it.category}${it.level ? ` · L${it.level}` : ''} ${it.pos ? `(${escapeHtml(it.pos)})` : ''}
+                </span>
+              </div>
+              <span class="pool-progress">答對進度 ${it.correctCount || 0} / ${goal}（曾錯 ${it.wrongCount || 1} 次）</span>
+            </div>`
+          )
+          .join('');
+      }
+
+      const gradList = document.getElementById('modal-grad-list');
+      const grads = wrongPool.graduated || [];
+      if (grads.length === 0) {
+        gradList.innerHTML = '<div class="status-box" style="padding:24px;">尚未有畢業題目，加油！錯題答對 2 次就會出現在這裡。</div>';
+      } else {
+        gradList.innerHTML = grads
+          .map(
+            (it) => `
+            <div class="pool-row">
+              <div>
+                <strong>${escapeHtml(it.target)}</strong>
+                <span style="color:var(--muted); font-size:0.82rem; margin-left:6px;">
+                  ${catNames[it.category] || it.category}${it.level ? ` · L${it.level}` : ''}
+                </span>
+              </div>
+              <span class="pool-progress grad">🎉 已畢業（${escapeHtml(it.graduatedDate || '')}）</span>
+            </div>`
+          )
+          .join('');
+      }
+
+      const patInput = document.getElementById('pat-input');
+      if (patInput) patInput.value = localStorage.getItem(PAT_STORAGE_KEY) || '';
+    }
+
+    function openPoolModal(tab = 'pool') {
+      renderPoolModalContent();
+      document.querySelectorAll('[data-modal-tab]').forEach((b) => b.classList.toggle('active', b.dataset.modalTab === tab));
+      document.getElementById('modal-tab-pool').classList.toggle('hidden', tab !== 'pool');
+      document.getElementById('modal-tab-graduated').classList.toggle('hidden', tab !== 'graduated');
+      document.getElementById('modal-tab-settings').classList.toggle('hidden', tab !== 'settings');
+      document.getElementById('pool-modal').classList.add('open');
     }
 
     function submitQuiz() {
@@ -1169,6 +1745,7 @@
 
     async function init() {
       try {
+        await loadWrongPool();
         const resp = await fetch(`./daily/manifest.json?t=${Date.now()}`);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         manifest = await resp.json();
@@ -1200,6 +1777,39 @@
     // Event bindings
     document.getElementById('top-submit-btn').addEventListener('click', submitQuiz);
     document.getElementById('bottom-submit-btn').addEventListener('click', submitQuiz);
+    document.getElementById('sync-pat-btn').addEventListener('click', syncViaPat);
+    document.getElementById('sync-issue-btn').addEventListener('click', syncViaIssue);
+    document.getElementById('open-pool-btn').addEventListener('click', () => openPoolModal('pool'));
+    document.getElementById('open-pat-settings-btn').addEventListener('click', () => openPoolModal('settings'));
+    document.getElementById('close-pool-modal').addEventListener('click', () => {
+      document.getElementById('pool-modal').classList.remove('open');
+    });
+    document.getElementById('pool-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'pool-modal') e.target.classList.remove('open');
+    });
+    document.querySelectorAll('[data-modal-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => openPoolModal(btn.dataset.modalTab));
+    });
+    document.getElementById('save-pat-btn').addEventListener('click', () => {
+      const val = document.getElementById('pat-input').value.trim();
+      const st = document.getElementById('pat-status');
+      if (!val) {
+        localStorage.removeItem(PAT_STORAGE_KEY);
+        st.className = 'sync-status info';
+        st.textContent = '已清空 Token。';
+        return;
+      }
+      localStorage.setItem(PAT_STORAGE_KEY, val);
+      st.className = 'sync-status ok';
+      st.textContent = '✅ Token 已儲存於本機瀏覽器！現在可直接點擊「方式 A：一鍵背景同步」。';
+    });
+    document.getElementById('clear-pat-btn').addEventListener('click', () => {
+      localStorage.removeItem(PAT_STORAGE_KEY);
+      document.getElementById('pat-input').value = '';
+      const st = document.getElementById('pat-status');
+      st.className = 'sync-status info';
+      st.textContent = '已清除瀏覽器中儲存的 Token。';
+    });
 
     document.getElementById('toggle-all-exp-btn').addEventListener('click', (e) => {
       allExpOpen = !allExpOpen;
