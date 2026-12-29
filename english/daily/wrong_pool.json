@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:35:00+08:00",
+  "updatedAt": "2026-12-29T15:07:19.525Z",
   "rules": {
     "graduateAfterCorrect": 2,
     "dailyMax": {
@@ -9,6 +9,46 @@
       "preposition": 1
     }
   },
-  "items": [],
+  "items": [
+    {
+      "key": "phrase:account for",
+      "category": "phrase",
+      "target": "account for",
+      "pos": "phr.",
+      "level": null,
+      "wrongCount": 1,
+      "correctCount": 0,
+      "addedDate": "2026-12-25",
+      "lastWrongDate": "2026-12-25",
+      "lastCorrectDate": null,
+      "lastQuizDate": "2026-12-25"
+    },
+    {
+      "key": "phrase:live up to",
+      "category": "phrase",
+      "target": "live up to",
+      "pos": "phr.",
+      "level": null,
+      "wrongCount": 1,
+      "correctCount": 0,
+      "addedDate": "2026-12-25",
+      "lastWrongDate": "2026-12-25",
+      "lastCorrectDate": null,
+      "lastQuizDate": "2026-12-25"
+    },
+    {
+      "key": "preposition:be accustomed to",
+      "category": "preposition",
+      "target": "be accustomed to",
+      "pos": "prep.",
+      "level": null,
+      "wrongCount": 1,
+      "correctCount": 0,
+      "addedDate": "2026-12-25",
+      "lastWrongDate": "2026-12-25",
+      "lastCorrectDate": null,
+      "lastQuizDate": "2026-12-25"
+    }
+  ],
   "graduated": []
 }
