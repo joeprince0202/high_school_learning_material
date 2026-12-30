@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:11:47.330Z",
+  "updatedAt": "2026-12-30T10:39:33+08:00",
   "rules": {
     "graduateAfterCorrect": 2,
     "dailyMax": {
@@ -21,7 +21,7 @@
       "addedDate": "2026-12-25",
       "lastWrongDate": "2026-12-25",
       "lastCorrectDate": null,
-      "lastQuizDate": "2026-12-25"
+      "lastQuizDate": "2026-12-30"
     },
     {
       "key": "phrase:live up to",
@@ -34,7 +34,7 @@
       "addedDate": "2026-12-25",
       "lastWrongDate": "2026-12-25",
       "lastCorrectDate": null,
-      "lastQuizDate": "2026-12-25"
+      "lastQuizDate": "2026-12-30"
     },
     {
       "key": "preposition:be accustomed to",
@@ -47,7 +47,7 @@
       "addedDate": "2026-12-25",
       "lastWrongDate": "2026-12-25",
       "lastCorrectDate": null,
-      "lastQuizDate": "2026-12-25"
+      "lastQuizDate": "2026-12-30"
     }
   ],
   "graduated": []

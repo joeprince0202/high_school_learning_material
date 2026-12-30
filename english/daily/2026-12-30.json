@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-30",
+  "title": "每日英文 25 題特訓｜2026-12-30",
+  "generatedAt": "2026-12-30T10:39:33+08:00",
+  "engine": "Gemini (gemini-3.7-flash) / Gemini (gemini-3.5-flash-lite)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2,
+    "review": 3
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "naked",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The tiny bacteria are invisible to the ______ eye and can only be observed under a powerful microscope.",
+      "options": [
+        "severe",
+        "tender",
+        "naked",
+        "hollow"
+      ],
+      "optionNotes": [
+        "嚴重的／嚴厲的",
+        "溫柔的／嫩的",
+        "裸露的／肉眼的",
+        "中空的／虛偽的"
+      ],
+      "answer": 2,
+      "translation": "微小的細菌是肉眼看不見的，只能在高倍顯微鏡下觀察。",
+      "explanation": "句中提到細菌「無法看見」且需要顯微鏡，搭配 eye 最自然的片語為 the naked eye（肉眼），故選 naked。",
+      "keyPoint": "naked (adj.) 裸露的；肉眼的；常見搭配：with the naked eye（用肉眼）。",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "clumsy",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Due to his ______ movements, the new waiter accidentally knocked over a tray of glasses during dinner.",
+      "options": [
+        "clumsy",
+        "curious",
+        "fluent",
+        "modest"
+      ],
+      "optionNotes": [
+        "笨拙的／手腳不靈活的",
+        "好奇的",
+        "流利的",
+        "謙虛的"
+      ],
+      "answer": 0,
+      "translation": "因為動作笨拙，新來的服務生在晚餐期間不小心撞倒了一托盤的玻璃杯。",
+      "explanation": "後文提到服務生「不小心撞倒托盤」，推測其動作是手腳不靈活、笨拙的，故選 clumsy。",
+      "keyPoint": "clumsy (adj.) 笨拙的；常見搭配：clumsy fingers/movements（笨拙的手指／動作）。",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "leak",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The company launched an internal investigation after someone ______ confidential financial documents to the media.",
+      "options": [
+        "carved",
+        "leaked",
+        "praised",
+        "cured"
+      ],
+      "optionNotes": [
+        "雕刻",
+        "洩漏／滲漏",
+        "稱讚",
+        "治癒"
+      ],
+      "answer": 1,
+      "translation": "在有人向媒體洩漏機密財務文件後，該公司展開了內部調查。",
+      "explanation": "受詞為「機密財務文件」，受眾為「媒體」，語境描述有人將祕密消息或文件外洩，故選動詞過去式 leaked。",
+      "keyPoint": "leak (v.) 洩漏；滲漏；常見搭配：leak information/documents to sb（向某人洩漏資訊／文件）。",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "grill",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The police decided to ______ the suspect for hours to find out where the stolen money was hidden.",
+      "options": [
+        "spoil",
+        "grill",
+        "blend",
+        "scrub"
+      ],
+      "optionNotes": [
+        "破壞／溺愛",
+        "嚴格盤問／燒烤",
+        "混和",
+        "用力擦洗"
+      ],
+      "answer": 1,
+      "translation": "警方決定連續數小時盤問該嫌疑犯，以查出被盜款項藏在何處。",
+      "explanation": "主詞為警方，受詞為嫌疑犯，目的是逼問出贓款下落，grill 除了「燒烤」外，在新聞與法律語境中常指「長時間嚴厲盤問」，故選 grill。",
+      "keyPoint": "grill (v.) 嚴加盤問；燒烤；常見搭配：grill a suspect（嚴格盤問嫌犯）。",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "recognition",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The young scientist finally gained international ______ for her groundbreaking research on renewable clean energy.",
+      "options": [
+        "recognition",
+        "calculation",
+        "foundation",
+        "regulation"
+      ],
+      "optionNotes": [
+        "認可／讚譽",
+        "計算",
+        "基礎／基金會",
+        "規則／管理"
+      ],
+      "answer": 0,
+      "translation": "這位年輕科學家因其在再生乾淨能源上的突破性研究，終於獲得了國際讚譽與認可。",
+      "explanation": "由 groundbreaking research（突破性研究）可推斷她獲得了國際間的肯定與讚譽，gain recognition 為常見搭配，故選 recognition。",
+      "keyPoint": "recognition (n.) 認可；辨識；常見搭配：gain/win international recognition（贏得國際認可）。",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "fluid",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Doctors advise patients with a high fever to drink plenty of ______ to prevent severe dehydration.",
+      "options": [
+        "fluids",
+        "alarms",
+        "bounds",
+        "targets"
+      ],
+      "optionNotes": [
+        "液體／流質補充物",
+        "警報",
+        "邊界／限制",
+        "目標"
+      ],
+      "answer": 0,
+      "translation": "醫生建議發高燒的病患多補充液體，以防止嚴重的脫水現象。",
+      "explanation": "為了預防 dehydration（脫水），病患需要飲用的是「水分、液體」，故選名詞複數 fluids。",
+      "keyPoint": "fluid (n.) 液體、流體；(adj.) 流動的；常見搭配：drink plenty of fluids（補充大量水分）。",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "narrative",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The novel's compelling ______ kept readers turning pages late into the night to uncover the truth.",
+      "options": [
+        "consequence",
+        "certificate",
+        "narrative",
+        "ingredient"
+      ],
+      "optionNotes": [
+        "後果",
+        "證書",
+        "敘事／故事情節",
+        "成分／食材"
+      ],
+      "answer": 2,
+      "translation": "這本小說引人入勝的敘事情節讓讀者讀到深夜不斷翻頁，渴望查明真相。",
+      "explanation": "修飾 novel（小說）且能吸引讀者一直看下去的元素是「故事情節、敘事」，故選 narrative。",
+      "keyPoint": "narrative (n.) 敘述；故事；常見搭配：compelling narrative（引人入勝的敘事）。",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "fulfill",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "After years of hard work, Jason finally managed to ______ his childhood dream of becoming an astronaut.",
+      "options": [
+        "neglect",
+        "tolerate",
+        "offend",
+        "fulfill"
+      ],
+      "optionNotes": [
+        "忽視",
+        "忍受",
+        "冒犯",
+        "實現／履行"
+      ],
+      "answer": 3,
+      "translation": "經過多年的努力，傑森終於成功實現了他童年想成為太空人的夢想。",
+      "explanation": "空格後接 dream（夢想），表示「實現夢想」，搭配動詞 fulfill 或 realize，故選 fulfill。",
+      "keyPoint": "fulfill (v.) 實現；履行；常見搭配：fulfill a dream/promise/obligation（實現夢想／履行承諾／履行義務）。",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "competitive",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "In today's highly ______ job market, job seekers must constantly improve their skills to secure good positions.",
+      "options": [
+        "competitive",
+        "primitive",
+        "destructive",
+        "imaginative"
+      ],
+      "optionNotes": [
+        "競爭激烈的",
+        "原始的",
+        "毀滅性的",
+        "富有想像力的"
+      ],
+      "answer": 0,
+      "translation": "在當今競爭極為激烈的就業市場中，求職者必須不斷提升技能才能爭取到好職位。",
+      "explanation": "修飾 job market（就業市場），後文指出求職者必須提升技能來獲得職位，表示該市場「競爭激烈」，故選 competitive。",
+      "keyPoint": "competitive (adj.) 競爭的；有競爭力的；常見搭配：highly competitive market/environment（競爭激烈的市場／環境）。",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "aggressive",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The stray dog displayed ______ behavior, barking loudly and baring its sharp teeth at anyone who approached.",
+      "options": [
+        "artificial",
+        "aggressive",
+        "spiritual",
+        "sympathetic"
+      ],
+      "optionNotes": [
+        "人造的",
+        "具攻擊性的／好鬥的",
+        "精神上的",
+        "同情的"
+      ],
+      "answer": 1,
+      "translation": "那隻流浪狗表現出具攻擊性的行為，對靠近的任何人吠叫並露出尖銳的牙齒。",
+      "explanation": "後面提到「大聲吠叫並露出尖牙」，顯示出強烈的威脅與攻擊傾向，故選 aggressive。",
+      "keyPoint": "aggressive (adj.) 具攻擊性的；好鬥的；常見搭配：aggressive behavior（攻擊性行為）。",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "collapse",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Due to the weak foundation and the severe earthquake, the old bridge suddenly ______ during the rush hour.",
+      "options": [
+        "graduated",
+        "decorated",
+        "expanded",
+        "collapsed"
+      ],
+      "optionNotes": [
+        "畢業",
+        "裝飾",
+        "擴大、膨脹",
+        "倒塌、崩潰"
+      ],
+      "answer": 3,
+      "translation": "由於地基脆弱加上發生強烈地震，這座老舊的橋樑在尖峰時刻突然倒塌了。",
+      "explanation": "根據句意，老舊橋樑在強震下會發生結構性的「倒塌」，故應填入動詞 collapse 的過去式 collapsed。",
+      "keyPoint": "collapse 可作名詞或動詞，常用於形容建築物、經濟體系或體力的崩塌或倒塌。",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "gigantic",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The scientists were amazed to discover a ______ statue buried deep beneath the ancient ruins.",
+      "options": [
+        "brief",
+        "slight",
+        "gigantic",
+        "dull"
+      ],
+      "optionNotes": [
+        "簡短的",
+        "輕微的、微小的",
+        "巨大的、龐大的",
+        "乏味的、陰暗的"
+      ],
+      "answer": 2,
+      "translation": "科學家們驚訝地發現古老遺跡深處埋藏著一座巨大的雕像。",
+      "explanation": "由後文「古老遺跡深處埋藏」以及科學家「驚訝」的反應可知，這座雕像是「巨大的」，故選 gigantic。",
+      "keyPoint": "gigantic 是形容詞，意為巨大的、龐大的，同義字包含 enormous、huge、immense。",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "destiny",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Instead of letting circumstances control his life, the young man firmly believed that he was the master of his own ______.",
+      "options": [
+        "mercy",
+        "poverty",
+        "destiny",
+        "caution"
+      ],
+      "optionNotes": [
+        "慈悲、仁慈",
+        "貧窮",
+        "命運、天命",
+        "謹慎、警告"
+      ],
+      "answer": 2,
+      "translation": "這個年輕人堅信自己是自身命運的主人，而不是讓環境來掌控他的人生。",
+      "explanation": "片語 master of one's own destiny 意為「自己命運的主人」，結合前後文的主張，應填入 destiny（命運）。",
+      "keyPoint": "destiny 指命中注定的命運或終局，常與 master、shape、fulfill 等詞彙連用。",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "recipient",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "As the proud ______ of the Nobel Prize in Literature, the author delivered an inspiring acceptance speech.",
+      "options": [
+        "recipient",
+        "rival",
+        "witness",
+        "suspect"
+      ],
+      "optionNotes": [
+        "領受者、接受者",
+        "競爭對手",
+        "目擊者",
+        "嫌疑犯"
+      ],
+      "answer": 0,
+      "translation": "身為諾貝爾文學獎的得主，這位作家發表了一場振奮人心的得獎感言。",
+      "explanation": "獲得諾貝爾文學獎的人是獎項的「接受者/得主」，故填入 recipient 最合適。",
+      "keyPoint": "recipient 通常指接受獎項、金錢、器官移植或信件的人，字尾 -ent 表示人或物。",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "aware",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Many citizens are still not fully ______ of the serious environmental consequences of using single-use plastics.",
+      "options": [
+        "fluent",
+        "absent",
+        "guilty",
+        "aware"
+      ],
+      "optionNotes": [
+        "流利的",
+        "缺席的",
+        "有罪的、內疚的",
+        "察覺的、意識到的"
+      ],
+      "answer": 3,
+      "translation": "許多公民仍未完全意識到使用一次性塑膠製品所帶來的嚴重環境後果。",
+      "explanation": "常用片語 be aware of 意為「意識到、察覺到」，符合句意中對環境後果的認知。",
+      "keyPoint": "aware 是形容詞，常與be 動詞及介係詞 of 搭配使用（be aware of...）。",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "purse",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The honest schoolboy handed the lost ______ containing a large sum of money directly to the police station.",
+      "options": [
+        "pension",
+        "purse",
+        "plastic",
+        "powder"
+      ],
+      "optionNotes": [
+        "退休金",
+        "錢包、手提包",
+        "塑膠",
+        "粉末"
+      ],
+      "answer": 1,
+      "translation": "這位誠實的小男孩把裝有一大筆錢的失落錢包直接交到了警察局。",
+      "explanation": "因為裡面「裝有一大筆錢」且被遺失，最合理的物品是「錢包」（purse）。",
+      "keyPoint": "purse 通常指女性的小錢包或手提包，但在英式英語中也常泛指錢包。",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "precious",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Water is a ______ resource in the desert, so every drop must be conserved carefully.",
+      "options": [
+        "frequent",
+        "precious",
+        "violent",
+        "formal"
+      ],
+      "optionNotes": [
+        "頻繁的",
+        "珍貴的、寶貴的",
+        "暴力的",
+        "正式的"
+      ],
+      "answer": 1,
+      "translation": "水在沙漠中是珍貴的資源，因此每一滴都必須被小心保存。",
+      "explanation": "由「沙漠中水很少，每一滴都要小心保存」可知水是非常「珍貴的」（precious）。",
+      "keyPoint": "precious 常形容時間、生命、水等極具價值而不能浪費的事物。",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "landmark",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Taipei 101 is widely recognized as a famous ______ that attracts millions of tourists every year.",
+      "options": [
+        "landmark",
+        "landscape",
+        "lineup",
+        "lifetime"
+      ],
+      "optionNotes": [
+        "地標、里程碑",
+        "風景、地景",
+        "陣容、行列",
+        "一生、終身"
+      ],
+      "answer": 0,
+      "translation": "台北 101 被公認為吸引每年數百萬遊客的著名地標。",
+      "explanation": "台北 101 屬於建築物，在觀光上被視為城市的「地標」，故選 landmark。",
+      "keyPoint": "landmark 除了指建築或自然地標外，也可以抽象地指歷史上的「里程碑」。",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "currency",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "When traveling abroad, tourists usually need to exchange their domestic money into the local ______.",
+      "options": [
+        "charity",
+        "channel",
+        "currency",
+        "custom"
+      ],
+      "optionNotes": [
+        "慈善",
+        "頻道、管道",
+        "貨幣、流通貨幣",
+        "習俗、海關"
+      ],
+      "answer": 2,
+      "translation": "出國旅遊時，遊客通常需要把國內的錢兌換成當地貨幣。",
+      "explanation": "出國換錢是為了取得當地的「貨幣」，故選 currency。",
+      "keyPoint": "currency 指的是一個國家的流通貨幣，如 US dollar、Euro 等。",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "yell",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Hearing the sudden warning, the lifeguard began to ______ at the swimmers to get out of the water immediately.",
+      "options": [
+        "yell",
+        "yawn",
+        "yield",
+        "yank"
+      ],
+      "optionNotes": [
+        "大叫、嘶喊",
+        "打呵欠",
+        "屈服、讓步",
+        "猛力拉扯"
+      ],
+      "answer": 0,
+      "translation": "聽到突如其來的警告，救生員開始對游泳的人大喊，要他們立刻離開水面。",
+      "explanation": "為了讓水中的人馬上聽到警告，救生員會用大喊的方式，故選 yell。",
+      "keyPoint": "yell 作動詞時常搭配介係詞 at（yell at sb. 對某人大吼大叫）。",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "account for",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Bad weather and heavy traffic can partly ______ the sudden delay in our delivery schedule.",
+      "options": [
+        "account for",
+        "bring about",
+        "put off",
+        "look up to"
+      ],
+      "optionNotes": [
+        "解釋、佔...比例",
+        "引起、導致",
+        "延期、推遲",
+        "尊敬、仰慕"
+      ],
+      "answer": 0,
+      "translation": "惡劣的天氣和沉重的交通可以部分解釋我們配送進度突然延誤的原因。",
+      "explanation": "空格處需要一個能表達「解釋、說明原因」的動詞片語，故選 account for。",
+      "keyPoint": "account for 除了「解釋說明」之外，也常考「佔（比例）」的意思。",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "live up to",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "The rookie basketball player worked extremely hard so that he would not fail to ______ his coach's high expectations.",
+      "options": [
+        "run out of",
+        "take care of",
+        "keep up with",
+        "live up to"
+      ],
+      "optionNotes": [
+        "用盡、耗盡",
+        "照顧、處理",
+        "跟上、保持同步",
+        "達到、實踐（期望）"
+      ],
+      "answer": 3,
+      "translation": "這位籃球菜鳥非常努力，以免辜負（未能達到）教練對他的高度期望。",
+      "explanation": "搭配 high expectations（高度期望），應使用代表「不辜負、達到期望」的 live up to。",
+      "keyPoint": "live up to 常與 expectations、standards 等詞連用，表示達到標準或不負期望。",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "turn down",
+      "pos": "phr.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Despite the attractive salary offered by the tech company, Mark decided to ______ the job offer to pursue his own dream.",
+      "options": [
+        "turn down",
+        "give up",
+        "break down",
+        "pick up"
+      ],
+      "optionNotes": [
+        "拒絕（提議、職缺）",
+        "放棄",
+        "故障、崩潰",
+        "撿起、學會"
+      ],
+      "answer": 0,
+      "translation": "儘管這家科技公司提供誘人的薪資，馬克還是決定拒絕這份工作機會去追求自己的夢想。",
+      "explanation": "面對 job offer（工作機會），馬克選擇「拒絕」，故使用 turn down。",
+      "keyPoint": "turn down 除了「拒絕」之外，也可以表示「調小（音量、火力）」。",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "be accustomed to",
+      "pos": "prep.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Having lived in the countryside for decades, the old man was not ______ the noisy and fast-paced life in the metropolis.",
+      "options": [
+        "capable of",
+        "proud of",
+        "familiar with",
+        "accustomed to"
+      ],
+      "optionNotes": [
+        "有能力...",
+        "以...為榮",
+        "熟悉...",
+        "習慣於"
+      ],
+      "answer": 3,
+      "translation": "在鄉下住了幾十年後，這位老人並不習慣大都會吵雜且快節奏的生活。",
+      "explanation": "句意強調「習慣於」某種生活型態，固定搭配為 be accustomed to（後接名詞或動名詞），故選 accustomed to。",
+      "keyPoint": "accustomed to 中的 to 是介係詞，後面接名詞或 V-ing，同義於 be used to。",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "consist of",
+      "pos": "prep.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "A balanced and healthy diet should ______ a wide variety of fresh vegetables, fruits, and whole grains.",
+      "options": [
+        "consist of",
+        "stare at",
+        "rely on",
+        "result in"
+      ],
+      "optionNotes": [
+        "由...組成、包含",
+        "盯著看",
+        "依賴、依靠",
+        "導致、結果是"
+      ],
+      "answer": 0,
+      "translation": "均衡且健康的飲食應該包含各式各樣的新鮮蔬菜、水果和全穀類。",
+      "explanation": "表示主動語態的「由...組成、包含」，固定使用 consist of（注意：不用於被動語態）。",
+      "keyPoint": "consist of = be made up of = be composed of，皆表示「組成、構成」，且皆為不及物性質（不用被動）。",
+      "id": 25
+    }
+  ]
+}
