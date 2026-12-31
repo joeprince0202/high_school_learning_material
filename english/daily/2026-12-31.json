@@ -1,0 +1,691 @@
+{
+  "date": "2026-12-31",
+  "title": "每日英文 25 題特訓｜2026-12-31",
+  "generatedAt": "2026-12-31T10:24:20+08:00",
+  "engine": "Gemini (gemini-3.6-flash)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2,
+    "review": 3
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "tumble",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The clumsy toddler lost his balance on the stairs and ______ down to the living room floor.",
+      "options": [
+        "soared",
+        "floated",
+        "marched",
+        "tumbled"
+      ],
+      "optionNotes": [
+        "猛增、高飛",
+        "飄浮",
+        "行軍、強行",
+        "跌倒、滾下"
+      ],
+      "answer": 3,
+      "translation": "那個笨拙的幼童在樓梯上失去平衡，一路跌滾到客廳地板上。",
+      "explanation": "句中提到幼童失去平衡（lost his balance），後續動作為從樓梯上「滾落、跌下」，故應選 tumbled。",
+      "keyPoint": "tumble (v.) 跌倒、滾下 (tumble down the stairs)",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "prior",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Applicants must show proof of ______ experience in sales before they can be considered for the position.",
+      "options": [
+        "subsequent",
+        "casual",
+        "urgent",
+        "prior"
+      ],
+      "optionNotes": [
+        "隨後的",
+        "隨意的、非正式的",
+        "緊急的",
+        "先前的"
+      ],
+      "answer": 3,
+      "translation": "申請者在被考慮錄用該職缺之前，必須出示先前的銷售經驗證明。",
+      "explanation": "句中提到申請者在獲考慮錄用前，需提供「先前的」工作經驗證明，故選 prior。",
+      "keyPoint": "prior (adj.) 先前的、優先的 (prior experience/notice)",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "lawful",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Citizens are required to obey all ______ requests made by police officers during official investigations.",
+      "options": [
+        "fragile",
+        "lawful",
+        "dismal",
+        "hostile"
+      ],
+      "optionNotes": [
+        "脆弱的",
+        "合法的、守法的",
+        "陰沉的、沮喪的",
+        "敵意的"
+      ],
+      "answer": 1,
+      "translation": "公民有義務配合警官在執行正式調查期間所提出的所有合法要求。",
+      "explanation": "句意表示公民應配合警方調查時提出的「合法的」要求，故填入 lawful。",
+      "keyPoint": "lawful (adj.) 合法的 (lawful request/authority)",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "administrative",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The new manager will handle various ______ tasks, including organizing files and scheduling company meetings.",
+      "options": [
+        "aggressive",
+        "astronomical",
+        "administrative",
+        "affectionate"
+      ],
+      "optionNotes": [
+        "好鬥的、積極的",
+        "天文數字的、巨大的",
+        "行政的、管理的",
+        "充滿深情的"
+      ],
+      "answer": 2,
+      "translation": "新經理將處理各種行政事務，包括整理檔案和安排公司會議。",
+      "explanation": "句中提及整理檔案與排定會議時間，皆屬於「行政」事務，故選 administrative。",
+      "keyPoint": "administrative (adj.) 行政的、行政上的 (administrative task/staff)",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "hammer",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The carpenter ______ several strong nails into the wooden frame to secure the heavy wall cabinet.",
+      "options": [
+        "sheltered",
+        "whispered",
+        "hammered",
+        "blistered"
+      ],
+      "optionNotes": [
+        "庇護、遮蔽",
+        "低語",
+        "用錘子敲擊、釘",
+        "起水泡"
+      ],
+      "answer": 2,
+      "translation": "木匠將幾根牢固的釘子敲入木框中，以固定沉重壁櫃。",
+      "explanation": "句中提到將釘子（nails）打入木框以固定壁櫃，動詞應為「敲打、敲釘」，故選擇 hammered。",
+      "keyPoint": "hammer (v.) 用鎚敲擊、釘 (hammer nails into...)",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "minimum",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Workers must receive at least the legal ______ wage to ensure their basic living standards are met.",
+      "options": [
+        "excessive",
+        "tremendous",
+        "minimum",
+        "colossal"
+      ],
+      "optionNotes": [
+        "過度的",
+        "巨大的",
+        "最低限度的",
+        "龐大的"
+      ],
+      "answer": 2,
+      "translation": "勞工必須獲得至少法定最低工資，以確保滿足基本的生活水準。",
+      "explanation": "語意為保障勞工生活，薪資必須達到法定的「最低」工資（minimum wage），故選 minimum。",
+      "keyPoint": "minimum (adj.) 最低限度的 (minimum wage/requirement)",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "perfume",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "She sprayed a sweet floral ______ on her wrists before heading out to meet her friends.",
+      "options": [
+        "pesticide",
+        "pollutant",
+        "perfume",
+        "petroleum"
+      ],
+      "optionNotes": [
+        "殺蟲劑",
+        "污染物",
+        "香水",
+        "石油"
+      ],
+      "answer": 2,
+      "translation": "她在出門與朋友聚會前，在手腕上噴了帶有甜美花香的香水。",
+      "explanation": "關鍵字為噴在手腕上（sprayed ... on her wrists）且散發花香（floral），可確定答案為「香水」perfume。",
+      "keyPoint": "perfume (n.) 香水 (floral perfume)",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "ton",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The construction site received ______ of steel beams and concrete blocks for building the foundation.",
+      "options": [
+        "rays",
+        "doses",
+        "tons",
+        "shreds"
+      ],
+      "optionNotes": [
+        "光線",
+        "劑量",
+        "公噸、許多",
+        "碎片"
+      ],
+      "answer": 2,
+      "translation": "建築工地接收了數公噸的鋼樑與混凝土塊來建造地基。",
+      "explanation": "句中提及工地收到大量的鋼樑與混凝土塊，表示極大重量與數量，最合適的單位名詞為 tons。",
+      "keyPoint": "ton (n.) 公噸、許多 (tons of + N)",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "genuine",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The antique dealer confirmed that the painting was ______ and worth millions of dollars.",
+      "options": [
+        "genuine",
+        "superficial",
+        "fictional",
+        "artificial"
+      ],
+      "optionNotes": [
+        "真正的、真誠的",
+        "表面的、膚淺的",
+        "虛構的",
+        "人造的"
+      ],
+      "answer": 0,
+      "translation": "古董商確認這幅畫作是真跡，價值數百萬美元。",
+      "explanation": "古董商確認該畫作是「真跡（真正的）」，因而價值不菲，故選 genuine。",
+      "keyPoint": "genuine (adj.) 真正的、真誠的 (genuine antique/smile)",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "sophomore",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "As a university ______, Kevin had already adapted to college life and chosen his major field.",
+      "options": [
+        "ancestor",
+        "guardian",
+        "sophomore",
+        "bystander"
+      ],
+      "optionNotes": [
+        "祖先",
+        "監護人、守護者",
+        "大二或高二學生",
+        "旁觀者"
+      ],
+      "answer": 2,
+      "translation": "作為一名大學二年級學生，Kevin 已經適應了大學生活並選定了主修領域。",
+      "explanation": "句中提到 Kevin 已適應大學生活並決定主修，表示他是大學「二年級生」，故選擇 sophomore。",
+      "keyPoint": "sophomore (n.) 大二或高二學生 (university sophomore)",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "columnist",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "As a well-known political ______, Ms. Davis writes a weekly piece for the newspaper analyzing current events.",
+      "options": [
+        "pharmacist",
+        "pianist",
+        "columnist",
+        "receptionist"
+      ],
+      "optionNotes": [
+        "藥劑師",
+        "鋼琴家",
+        "專欄作家",
+        "櫃檯接待員"
+      ],
+      "answer": 2,
+      "translation": "作為一位知名的政治專欄作家，戴維斯女士每週為報紙撰寫一篇文章來分析時事。",
+      "explanation": "句意表示戴維斯女士是政治專欄作家（columnist），每週撰寫分析時事的文章。故選 columnist。",
+      "keyPoint": "columnist 為名詞，意為「專欄作家」，源自 column（專欄）。",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "mill",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The old wind______ by the river was once used to grind grain into flour for the local villagers.",
+      "options": [
+        "mill",
+        "garage",
+        "barn",
+        "harbor"
+      ],
+      "optionNotes": [
+        "磨坊；工廠",
+        "車庫",
+        "穀倉",
+        "港口"
+      ],
+      "answer": 0,
+      "translation": "河邊的老風車磨坊過去曾被用來將穀物磨成麵粉給當地村民。",
+      "explanation": "句意指出舊風車磨坊（windmill）過去是用來將穀物磨成麵粉的地方。故選 mill。",
+      "keyPoint": "mill 作名詞可表示「磨坊；磨粉機；工廠」，windmill 即「風車磨坊」。",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "physicist",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The brilliant ______ was awarded the Nobel Prize for discovering a new subatomic particle.",
+      "options": [
+        "archaeologist",
+        "physicist",
+        "psychologist",
+        "linguist"
+      ],
+      "optionNotes": [
+        "考古學家",
+        "物理學家",
+        "心理學家",
+        "語言學家"
+      ],
+      "answer": 1,
+      "translation": "這位傑出的物理學家因發現一種新的亞原子粒子而獲得諾貝爾獎。",
+      "explanation": "發現次原子粒子屬於物理學領域，因此該研究者為物理學家（physicist）。故選 physicist。",
+      "keyPoint": "physicist 為名詞，意為「物理學家」；注意與 physician（內科醫師）作區分。",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "disk",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Make sure to back up all your important files onto an external hard ______ in case your laptop crashes.",
+      "options": [
+        "desk",
+        "dock",
+        "deck",
+        "disk"
+      ],
+      "optionNotes": [
+        "書桌",
+        "碼頭",
+        "甲板",
+        "磁碟；圓盤"
+      ],
+      "answer": 3,
+      "translation": "請務必將所有重要檔案備份到外接硬碟中，以防你的手提電腦當機。",
+      "explanation": "句中「external hard disk」指「外接硬碟」，是用來備份檔案的儲存裝置。故選 disk。",
+      "keyPoint": "disk（亦可拼作 disc）為名詞，意為「磁碟；圓盤」，如 hard disk（硬碟）。",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "sauce",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The chef poured a rich tomato ______ over the freshly cooked pasta to enhance its flavor.",
+      "options": [
+        "spice",
+        "sauce",
+        "syrup",
+        "soup"
+      ],
+      "optionNotes": [
+        "香料",
+        "醬汁",
+        "糖漿",
+        "湯"
+      ],
+      "answer": 1,
+      "translation": "主廚將濃郁的番茄醬汁淋在剛煮好的義大利麵上以增添風味。",
+      "explanation": "淋在義大利麵（pasta）上提升風味的調味濃汁為「醬汁」（sauce）。故選 sauce。",
+      "keyPoint": "sauce 為名詞，表示「醬汁；調味醬」，例如 tomato sauce（番茄醬汁）。",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "necktie",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "David wore a formal suit and a matching silk ______ for his job interview at the law firm.",
+      "options": [
+        "necklace",
+        "necktie",
+        "needle",
+        "napkin"
+      ],
+      "optionNotes": [
+        "項鍊",
+        "領帶",
+        "針",
+        "餐巾"
+      ],
+      "answer": 1,
+      "translation": "大衛穿著正式西裝並配戴一條搭配的絲質領帶，參加法律事務所的面試。",
+      "explanation": "搭配正裝（formal suit）在正式面試場合配戴的男性服飾配件為領帶（necktie）。故選 necktie。",
+      "keyPoint": "necktie 為名詞，意為「領帶」，口語常簡稱為 tie。",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "compensation",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The airline offered financial ______ and hotel vouchers to passengers whose flights were canceled due to bad weather.",
+      "options": [
+        "compensation",
+        "concentration",
+        "competition",
+        "contribution"
+      ],
+      "optionNotes": [
+        "補償金；賠償",
+        "專心；濃度",
+        "競爭；比賽",
+        "貢獻"
+      ],
+      "answer": 0,
+      "translation": "航空公司向因惡劣天氣而取消航班的乘客提供經濟補償金和飯店住宿券。",
+      "explanation": "航空公司針對班機取消給予乘客的經濟賠償稱為「補償金」（financial compensation）。故選 compensation。",
+      "keyPoint": "compensation 為名詞，表示「補償；賠償金」，動詞形式為 compensate。",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "obtain",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "You need to ______ a valid visa before you can enter the country for study or work.",
+      "options": [
+        "oblige",
+        "observe",
+        "obtain",
+        "obstacle"
+      ],
+      "optionNotes": [
+        "迫使；使負責任",
+        "觀察；遵守",
+        "獲得；取得",
+        "障礙（名詞）"
+      ],
+      "answer": 2,
+      "translation": "在進入該國留學或工作之前，你必須先取得有效的簽證。",
+      "explanation": "句意表示入境前需要「取得／獲得」（obtain）有效簽證。故選 obtain。",
+      "keyPoint": "obtain 為動詞，表示「獲得；取得」，常用於正式語境，等同於 get 或 acquire。",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "accommodate",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The new hotel is large enough to ______ up to five hundred guests during the international conference.",
+      "options": [
+        "accumulate",
+        "accomplish",
+        "accommodate",
+        "accompany"
+      ],
+      "optionNotes": [
+        "累積；積聚",
+        "完成；實現",
+        "容納；提供住宿",
+        "陪伴"
+      ],
+      "answer": 2,
+      "translation": "這家新飯店規模夠大，在國際會議期間足以容納多達五百名賓客。",
+      "explanation": "飯店空間足夠「容納」（accommodate）五百名賓客。故選 accommodate。",
+      "keyPoint": "accommodate 為動詞，意為「容納；提供……住宿」，名詞形式為 accommodation（住宿）。",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "global",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Climate change is a ______ issue that requires international cooperation to solve effectively.",
+      "options": [
+        "generic",
+        "generous",
+        "glance",
+        "global"
+      ],
+      "optionNotes": [
+        "通用的；一般的",
+        "慷慨大方的",
+        "一瞥（動詞/名詞）",
+        "全球的；球形的"
+      ],
+      "answer": 3,
+      "translation": "氣候變遷是一個全球性的議題，需要國際合作才能有效解決。",
+      "explanation": "修飾議題且需國際合作（international cooperation）者，表示此為「全球的」（global）議題。故選 global。",
+      "keyPoint": "global 為形容詞，表示「全球的；球體的」，如 global warming（全球暖化）。",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "account for",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Unexpected expenses, such as emergency medical fees, ______ nearly thirty percent of his total spending last month.",
+      "options": [
+        "account for",
+        "break down",
+        "give up on",
+        "watch out for"
+      ],
+      "optionNotes": [
+        "占……比例；解釋",
+        "故障；崩潰",
+        "放棄",
+        "提防；注意"
+      ],
+      "answer": 0,
+      "translation": "突發開支（例如緊急醫療費用）占了他上個月總支出的將近百分之三十。",
+      "explanation": "句意說明醫療費用占了總費用的特定比例（nearly thirty percent），應使用 account for（占……比例）。故選 account for。",
+      "keyPoint": "account for + 數字/比例 = 占……比例；另可表示「解釋（原因）」。",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "live up to",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "The young director worked tirelessly to ensure that his new movie would ______ the audience's high expectations.",
+      "options": [
+        "look down on",
+        "get rid of",
+        "catch up with",
+        "live up to"
+      ],
+      "optionNotes": [
+        "輕視；看不起",
+        "擺脫；去除",
+        "趕上；追上",
+        "符合；不辜負（期望）"
+      ],
+      "answer": 3,
+      "translation": "這位年輕導演孜孜不倦地工作，以確保他的新電影能夠符合觀眾的高期待。",
+      "explanation": "句中指的是「符合／不辜負期待」（expectations），應搭配片語 live up to。故選 live up to。",
+      "keyPoint": "live up to + expectations/standards = 符合／達致（期望、標準）。",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "carry out",
+      "pos": "phr.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The research team plans to ______ a series of experiments next week to test the effectiveness of the new drug.",
+      "options": [
+        "turn into",
+        "call for",
+        "pass away",
+        "carry out"
+      ],
+      "optionNotes": [
+        "變成",
+        "呼籲；需要",
+        "去世",
+        "執行；實施"
+      ],
+      "answer": 3,
+      "translation": "研究團隊計劃下週執行一連串實驗，以測試新藥的效能。",
+      "explanation": "句意表示研究團隊要「執行；實施」（carry out）實驗（experiments）。故選 carry out。",
+      "keyPoint": "carry out + plan/experiment/research = 執行／實施（計畫、實驗、研究）。",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "be accustomed to",
+      "pos": "prep.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Having lived in Tokyo for five years, Maria has become fully accustomed ______ the fast-paced lifestyle of the big city.",
+      "options": [
+        "at",
+        "for",
+        "to",
+        "with"
+      ],
+      "optionNotes": [
+        "在（地點/時間）",
+        "為了",
+        "至；向（搭配 to N/V-ing）",
+        "和……一起"
+      ],
+      "answer": 2,
+      "translation": "在東京生活了五年之後，瑪麗亞已經完全習慣了大都市快節奏的生活方式。",
+      "explanation": "形容詞片語 be/become accustomed 後接介係詞 to，且該 to 為介係詞，後接名詞或動名詞。故選 to。",
+      "keyPoint": "be accustomed to + N / V-ing = 習慣於……（其中的 to 為介係詞）。",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "result from",
+      "pos": "prep.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The severe flooding in the coastal town resulted ______ days of heavy rainfall brought by the typhoon.",
+      "options": [
+        "with",
+        "in",
+        "to",
+        "from"
+      ],
+      "optionNotes": [
+        "與……一起",
+        "導致（結果）",
+        "對；向",
+        "起因於；源自"
+      ],
+      "answer": 3,
+      "translation": "這座沿海小鎮的嚴重水災起因於颱風帶來的連日豪雨。",
+      "explanation": "句中水災（結果）起因於連日豪雨（原因），表達「起因於……」應使用 result from。若表示「導致（結果）」則用 result in。故選 from。",
+      "keyPoint": "S (結果) + result from + 原因（起因於……）；S (原因) + result in + 結果（導致……）。",
+      "id": 25
+    }
+  ]
+}
