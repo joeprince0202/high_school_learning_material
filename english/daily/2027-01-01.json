@@ -1,0 +1,691 @@
+{
+  "date": "2027-01-01",
+  "title": "每日英文 25 題特訓｜2027-01-01",
+  "generatedAt": "2027-01-01T10:37:23+08:00",
+  "engine": "Gemini (gemini-3.6-flash)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2,
+    "review": 3
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "mode",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "To save battery life and reduce eye strain, many smartphone users switch their screen to dark ______ at night.",
+      "options": [
+        "fault",
+        "rhythm",
+        "mode",
+        "tone"
+      ],
+      "optionNotes": [
+        "缺點、過錯",
+        "節奏、韻律",
+        "模式、方式",
+        "語氣、音調"
+      ],
+      "answer": 2,
+      "translation": "為了節省電池電量並減少眼睛疲勞，許多智慧型手機使用者會在晚上將螢幕切換為深色模式。",
+      "explanation": "句中提及將智慧型手機螢幕切換為深色（dark）以減少眼部疲勞，語境關鍵為「深色模式」（dark mode），因此應選擇 mode。",
+      "keyPoint": "mode (n.) 模式、方式；常見搭配：dark mode（深色模式）、mode of transportation（交通方式）。",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "scandal",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The famous politician was forced to resign from office after being involved in a huge financial ______.",
+      "options": [
+        "monument",
+        "blossom",
+        "miracle",
+        "scandal"
+      ],
+      "optionNotes": [
+        "紀念碑",
+        "花朵、開花",
+        "奇蹟",
+        "醜聞"
+      ],
+      "answer": 3,
+      "translation": "這位著名的政治人物在捲入一起巨大的財務醜聞後，被迫辭去職務。",
+      "explanation": "句中提到政治人物「被迫辭職」（forced to resign）且「捲入」（involved in），顯然與不名譽的財務「醜聞」（financial scandal）有關，因此選 scandal。",
+      "keyPoint": "scandal (n.) 醜聞；常見搭配：financial scandal（財務醜聞）、involved in a scandal（捲入醜聞）。",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "survey",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "According to a recent ______ conducted by the university, most students prefer online learning to traditional lectures.",
+      "options": [
+        "legend",
+        "barrier",
+        "survey",
+        "pension"
+      ],
+      "optionNotes": [
+        "傳說",
+        "障礙",
+        "調查、民調",
+        "退休金"
+      ],
+      "answer": 2,
+      "translation": "根據該大學最近進行的一項調查，大多數學生偏好線上學習勝過傳統課堂演講。",
+      "explanation": "動詞 conducted（進行）搭配 university（大學），用來表達對學生學習偏好所做的統計研究，關鍵詞為「調查」（survey），故選 survey。",
+      "keyPoint": "survey (n.) 調查；常見搭配：conduct a survey（進行調查）、survey shows/indicates...（調查顯示……）。",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "substitute",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Honey can be used as a delicious and natural ______ for sugar in many baking recipes.",
+      "options": [
+        "heritage",
+        "substitute",
+        "guarantee",
+        "foundation"
+      ],
+      "optionNotes": [
+        "遺產、傳統",
+        "替代品",
+        "保證",
+        "基礎、基金會"
+      ],
+      "answer": 1,
+      "translation": "在許多烘焙食譜中，蜂蜜可以用作糖的美味且天然的替代品。",
+      "explanation": "句中指蜂蜜在食譜中可以取代糖的位置，搭配介系詞 for，指「……的替代品」（substitute for...），故選 substitute。",
+      "keyPoint": "substitute (n.) 替代品、替代者；常見搭配：substitute for...（……的替代品）。",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "colony",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Thousands of ants work together seamlessly inside the underground ______ to store food for the coming winter.",
+      "options": [
+        "monastery",
+        "colony",
+        "gymnasium",
+        "cemetery"
+      ],
+      "optionNotes": [
+        "修道院",
+        "群落、殖民地",
+        "體育館",
+        "墓園"
+      ],
+      "answer": 1,
+      "translation": "成千上萬隻螞蟻在地下的蟻群中無縫合作，為即將到來的冬天儲存食物。",
+      "explanation": "句中描述「成千上萬隻螞蟻」（ants）在地下共同生活的組織群落，英文中常用 ant colony 來表示「蟻群」，故選 colony。",
+      "keyPoint": "colony (n.) 群落、殖民地；常見搭配：ant colony（蟻群）、bacterial colony（菌落）。",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "buffet",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Guests can enjoy a wide variety of delicious seafood and desserts at the hotel's lunch ______.",
+      "options": [
+        "canyon",
+        "summit",
+        "buffet",
+        "gallery"
+      ],
+      "optionNotes": [
+        "峽谷",
+        "高峰會",
+        "自助餐",
+        "畫廊"
+      ],
+      "answer": 2,
+      "translation": "賓客可以在飯店的午間自助餐享用各式各樣美味的海鮮與甜點。",
+      "explanation": "句中提到賓客能在飯店享用海鮮與甜點等豐富食物，適合填入表「自助餐」（buffet）的單字，故選 buffet。",
+      "keyPoint": "buffet (n.) 自助餐；常見搭配：lunch/dinner buffet（午/晚餐自助餐）、all-you-can-eat buffet（吃到飽自助餐）。",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "guilt",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Filled with deep ______, the young boy finally confessed to his mother that he had broken the window.",
+      "options": [
+        "fame",
+        "mercy",
+        "glory",
+        "guilt"
+      ],
+      "optionNotes": [
+        "名聲",
+        "慈悲、憐憫",
+        "光榮、榮耀",
+        "內疚、罪惡感"
+      ],
+      "answer": 3,
+      "translation": "充滿深切的內疚，這個小男孩終於向母親承認是他打破了窗戶。",
+      "explanation": "小男孩因為打破窗戶而向母親「坦承過錯」（confessed），心中感受到的情緒為「內疚、罪惡感」（guilt），故選 guilt。",
+      "keyPoint": "guilt (n.) 內疚、罪責；常見搭配：feel guilt（感到內疚）、a sense of guilt（罪惡感）。",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "paw",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "After running through the muddy park, the dog left dirty prints all over the living room rug with its ______.",
+      "options": [
+        "beaks",
+        "horns",
+        "paws",
+        "reins"
+      ],
+      "optionNotes": [
+        "鳥嘴",
+        "角（動物）",
+        "爪子、腳掌（貓狗等）",
+        "韁繩"
+      ],
+      "answer": 2,
+      "translation": "在泥濘的公園奔跑後，這隻狗用牠的腳掌在客廳地毯上留下了滿地的髒腳印。",
+      "explanation": "句中主詞為 dog（狗），能在地毯上留下髒腳印（dirty prints）的身體部位為「腳掌、爪子」（paws），故選 paws。",
+      "keyPoint": "paw (n.) （貓狗等動物的）爪子、腳掌；常見搭配：dog's paws（狗的腳掌）、front/back paws（前/後爪）。",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "campaign",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The local government launched an educational ______ to raise public awareness about the dangers of single-use plastics.",
+      "options": [
+        "disaster",
+        "campaign",
+        "heritage",
+        "horizon"
+      ],
+      "optionNotes": [
+        "災難",
+        "活動、運動（宣導或競選）",
+        "遺產",
+        "地平線"
+      ],
+      "answer": 1,
+      "translation": "地方政府發起了一項宣導活動，以提高大眾對一次性塑膠危害的意識。",
+      "explanation": "搭配動詞 launched（發起）與目的 raise public awareness（提高大眾意識），指的是為特定議題舉行的「宣導活動、運動」（campaign），故選 campaign。",
+      "keyPoint": "campaign (n.) （社會、政治或商業的）活動、運動；常見搭配：launch a campaign（發起活動）、awareness campaign（宣導活動）。",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "drought",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Due to the severe ______ that lasted for months, farmers lost most of their crops because of a lack of rainfall.",
+      "options": [
+        "harvest",
+        "deluge",
+        "glacier",
+        "drought"
+      ],
+      "optionNotes": [
+        "收穫、收成",
+        "暴雨、大洪水",
+        "冰河",
+        "旱災、乾旱"
+      ],
+      "answer": 3,
+      "translation": "由於持續數月的嚴重旱災，農民因為缺乏降雨而損失了大部分的農作物。",
+      "explanation": "句尾明確提到「缺乏降雨」（lack of rainfall），且導致農作物損失，可判斷前面填入的天災應為「旱災」（drought），故選 drought。",
+      "keyPoint": "drought (n.) 旱災、乾旱；常見搭配：severe drought（嚴重旱災）、drought-stricken area（受旱災影響地區）。",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "meanwhile",
+      "pos": "adv.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The chef was preparing the main course in the kitchen; ______, his assistant was setting the tables in the dining area.",
+      "options": [
+        "otherwise",
+        "furthermore",
+        "therefore",
+        "meanwhile"
+      ],
+      "optionNotes": [
+        "否則",
+        "此外",
+        "因此",
+        "與此同時"
+      ],
+      "answer": 3,
+      "translation": "主廚在廚房準備主菜；與此同時，他的助手在用餐區擺設餐桌。",
+      "explanation": "句中說明主廚與助手兩人在同一時間各自進行不同的工作，故應填入副詞 meanwhile（與此同時／在此期間）。",
+      "keyPoint": "meanwhile 常用於連接兩個同時發生的動作或事件，相當於 in the meantime。",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "prevent",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Wearing a mask and washing your hands frequently can help ______ the spread of infectious diseases.",
+      "options": [
+        "promote",
+        "prevent",
+        "admire",
+        "forgive"
+      ],
+      "optionNotes": [
+        "促進；推廣",
+        "預防；阻止",
+        "欽佩；讚賞",
+        "原諒"
+      ],
+      "answer": 1,
+      "translation": "佩戴口罩與勤洗手有助於預防傳染病的傳播。",
+      "explanation": "依句意，戴口罩和洗手是用來「預防；阻止」疾病傳播，因此選 prevent。常搭配用法為 prevent A from B（阻止 A 發生 B 事）。",
+      "keyPoint": "prevent (v.) 預防、阻止；常見結構：prevent + N / prevent O + from + V-ing。",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "credibility",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The politician lost his ______ after several news reports exposed his involvement in financial scandals.",
+      "options": [
+        "highness",
+        "generosity",
+        "credibility",
+        "charity"
+      ],
+      "optionNotes": [
+        "高貴",
+        "慷慨",
+        "可信度；聲譽",
+        "慈善機構"
+      ],
+      "answer": 2,
+      "translation": "在數則新聞報導揭露該名政治人物捲入金融醜聞後，他失去了公信力。",
+      "explanation": "政治人物捲入醜聞會喪失「可信度；公信力」，故選 credibility。 credible 為形容詞（可信的）。",
+      "keyPoint": "credibility (n.) 可信度、公信力；常用搭配：gain/lose credibility（獲得／失去可信度）。",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "supposedly",
+      "pos": "adv.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The new smartphone model is ______ waterproof, but many users reported damage after dropping it in water.",
+      "options": [
+        "desperately",
+        "supposedly",
+        "accidentally",
+        "eventually"
+      ],
+      "optionNotes": [
+        "拼命地；絕望地",
+        "據推測；據稱",
+        "意外地",
+        "最後；最終"
+      ],
+      "answer": 1,
+      "translation": "這款新智慧型手機據稱具備防水功能，但許多使用者反映掉進水裡後還是損壞了。",
+      "explanation": "由 but 引導的轉折語境可知，手機「據稱；按理說」防水，但實際卻壞了，故選副詞 supposedly（據說；按理）。",
+      "keyPoint": "supposedly (adv.) 據推測、據稱；由動詞 suppose 衍生而來。",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "representation",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The student council serves as a fair ______ of the student body, voicing their concerns to the school administration.",
+      "options": [
+        "modernism",
+        "representation",
+        "circulation",
+        "satisfaction"
+      ],
+      "optionNotes": [
+        "現代主義",
+        "代表；代表權",
+        "循環；流通",
+        "滿意"
+      ],
+      "answer": 1,
+      "translation": "學生會作為學生群體的公正代表，向學校行政單位反應學生關心的議題。",
+      "explanation": "學生會扮演全體學生的「代表；代表機構」，代表學生發聲，故選名詞 representation。",
+      "keyPoint": "representation (n.) 代表、代表權；動詞形為 represent（代表）。",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "complaint",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The restaurant manager immediately apologized to the customer after receiving a ______ about the cold food.",
+      "options": [
+        "tribute",
+        "complaint",
+        "agreement",
+        "delight"
+      ],
+      "optionNotes": [
+        "致敬；進貢",
+        "抱怨；投訴",
+        "同意；協定",
+        "欣喜"
+      ],
+      "answer": 1,
+      "translation": "餐廳經理在接到顧客針對冷掉食物的投訴後，立刻向顧客道歉。",
+      "explanation": "經理會道歉是因為收到了顧客的「抱怨／投訴」，故選 complaint。其動詞形為 complain。",
+      "keyPoint": "complaint (n.) 抱怨、投訴；常用搭配：make/lodge a complaint about/against...",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "fierce",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "There is ______ competition among applicants for the prestigious scholarship, as only two spots are available.",
+      "options": [
+        "delicate",
+        "cozy",
+        "mild",
+        "fierce"
+      ],
+      "optionNotes": [
+        "精緻的；脆弱的",
+        "舒適溫馨的",
+        "溫和的",
+        "激烈的；強烈的"
+      ],
+      "answer": 3,
+      "translation": "申請這項著名獎學金的競爭非常激烈，因為只有兩個名額。",
+      "explanation": "形容競爭極為強烈、激烈，應使用形容詞 fierce。常用於形容競爭（fierce competition）或風暴、野獸。",
+      "keyPoint": "fierce (adj.) 激烈的、狂暴的；常見搭配：fierce competition / fierce wind。",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "aspirin",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "When John got a severe headache, his doctor advised him to take an ______ to relieve the pain.",
+      "options": [
+        "element",
+        "aspirin",
+        "engine",
+        "alcohol"
+      ],
+      "optionNotes": [
+        "元素",
+        "阿斯匹靈",
+        "引擎",
+        "酒精"
+      ],
+      "answer": 1,
+      "translation": "當約翰頭痛劇烈時，醫生建議他服一顆阿斯匹靈來止痛。",
+      "explanation": "用來緩解頭痛的止痛藥物為 aspirin（阿斯匹靈），故選此項。",
+      "keyPoint": "aspirin (n.) 阿斯匹靈（常與動詞 take 連用：take an aspirin）。",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "transform",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The abandoned factory was renovated to ______ it into a vibrant modern art center.",
+      "options": [
+        "transform",
+        "defend",
+        "hesitate",
+        "afford"
+      ],
+      "optionNotes": [
+        "轉變；改造",
+        "防禦；辯護",
+        "猶豫",
+        "負擔得起"
+      ],
+      "answer": 0,
+      "translation": "那座廢棄工廠經過翻修後，被改造成一個充滿活力的現代藝術中心。",
+      "explanation": "將廢棄工廠徹底改變形態成為藝術中心，符合 transform... into...（把……轉變成……）的結構。",
+      "keyPoint": "transform (v.) 改變、改造；句型：transform A into B（將 A 轉變為 B）。",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "infant",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The newborn ______ fell asleep peacefully in her mother's arms right after being fed.",
+      "options": [
+        "ancestor",
+        "infant",
+        "author",
+        "adult"
+      ],
+      "optionNotes": [
+        "祖先",
+        "嬰兒",
+        "作者",
+        "成年人"
+      ],
+      "answer": 1,
+      "translation": "剛吃飽的初生嬰兒在母親懷裡安詳地睡著了。",
+      "explanation": "前有 newborn（新生的）修飾，且在母親懷中睡著，語意顯然是指「嬰兒」，故選 infant。",
+      "keyPoint": "infant (n.) 嬰兒（通常指未滿一歲的幼兒）；形容詞亦可作「嬰兒的；初期的」。",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "account for",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "International tourists ______ nearly forty percent of the total visitors to the national museum every year.",
+      "options": [
+        "account for",
+        "turn down",
+        "keep up with",
+        "call off"
+      ],
+      "optionNotes": [
+        "佔（比例）；解釋",
+        "拒絕",
+        "跟上",
+        "取消"
+      ],
+      "answer": 0,
+      "translation": "國際觀光客每年佔該國家博物館總參觀人數的將近百分之四十。",
+      "explanation": "句中提及百分比（forty percent），表示「佔……比例」，應填入動詞片語 account for。",
+      "keyPoint": "account for 有兩大核心考點：1. 佔……（比例）；2. 解釋……（原因）。",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "live up to",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "The young athlete worked extremely hard to ______ the high expectations of her coach and family.",
+      "options": [
+        "give up on",
+        "look down on",
+        "run out of",
+        "live up to"
+      ],
+      "optionNotes": [
+        "放棄",
+        "輕視",
+        "用盡",
+        "符合；不辜負（期望）"
+      ],
+      "answer": 3,
+      "translation": "這位年輕運動員極為努力，希望能達到教練與家人對她的高期望。",
+      "explanation": "語意為達到、不辜負期望（expectations），應使用片語 live up to (expectations/standards)。",
+      "keyPoint": "live up to + expectations/reputation（符合期望／不辜負名聲）。",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "give in to",
+      "pos": "phr.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Despite intense public pressure, the mayor refused to ______ the demands of the protestors.",
+      "options": [
+        "give in to",
+        "put off",
+        "make up for",
+        "come across"
+      ],
+      "optionNotes": [
+        "屈服於；讓步",
+        "延期",
+        "彌補",
+        "偶然遇到"
+      ],
+      "answer": 0,
+      "translation": "儘管面臨強大的民意壓力，市長仍拒絕向抗議者的訴求屈服。",
+      "explanation": "句中提及拒絕（refused to）對抗議者的訴求（demands）屈服讓步，故應選擇 give in to。",
+      "keyPoint": "give in to + N（向……屈服、讓步）；同義片語：yield to / submit to。",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "be accustomed to",
+      "pos": "prep.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Having lived in London for ten years, Mark is fully ______ the rainy weather and chilly mornings.",
+      "options": [
+        "satisfied with",
+        "famous for",
+        "interested in",
+        "accustomed to"
+      ],
+      "optionNotes": [
+        "對……感到滿意",
+        "以……著名",
+        "對……感興趣",
+        "習慣於"
+      ],
+      "answer": 3,
+      "translation": "在倫敦住了十年之後，馬克已經完全習慣了那裡的下雨天與寒冷的早晨。",
+      "explanation": "表示「習慣於……」的固定句型為 be accustomed to + N / V-ing，此處 to 為介係詞。",
+      "keyPoint": "be accustomed to + N/V-ing（習慣於……），其中的 to 為介係詞，同義於 be used to + N/V-ing。",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "for fear of",
+      "pos": "prep.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The little girl held her mother's hand tightly ______ getting lost in the crowded night market.",
+      "options": [
+        "in spite of",
+        "by means of",
+        "instead of",
+        "for fear of"
+      ],
+      "optionNotes": [
+        "儘管",
+        "藉由",
+        "而不是",
+        "深怕；以免"
+      ],
+      "answer": 3,
+      "translation": "小女孩緊緊牽著媽媽的手，生怕在擁擠的夜市裡走失。",
+      "explanation": "小女孩緊牽母親的手是「為了避免／深怕」走失，故應填入介係詞片語 for fear of + N/V-ing。",
+      "keyPoint": "for fear of + N/V-ing（深怕……、以免……）；子句結構則用 for fear that + S + (should) + V。",
+      "id": 25
+    }
+  ]
+}
