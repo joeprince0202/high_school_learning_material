@@ -1,0 +1,691 @@
+{
+  "date": "2027-01-02",
+  "title": "每日英文 25 題特訓｜2027-01-02",
+  "generatedAt": "2027-01-02T10:34:03+08:00",
+  "engine": "Gemini (gemini-3.7-flash) / Gemini (gemini-flash-latest)",
+  "source": "大學入學考試中心《高中英文參考詞彙表（111學年度起適用）》Level 3–5",
+  "summary": {
+    "total": 25,
+    "vocab": 20,
+    "phrase": 3,
+    "preposition": 2,
+    "review": 3
+  },
+  "questions": [
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "civilization",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The invention of writing is widely considered a major milestone in human ______, allowing knowledge to be passed down through generations.",
+      "options": [
+        "composition",
+        "civilization",
+        "institution",
+        "destination"
+      ],
+      "optionNotes": [
+        "作文、成分",
+        "文明",
+        "機構、制度",
+        "目的地"
+      ],
+      "answer": 1,
+      "translation": "文字的發明被廣泛認為是人類文明的重要里程碑，讓知識得以代代相傳。",
+      "explanation": "由後文「讓知識代代相傳」以及「人類的里程碑」可知，此處指人類「文明」的發展歷程，故選 civilization 最為恰當。",
+      "keyPoint": "civilization（n. 文明）；常見搭配：human civilization（人類文明）、ancient civilization（古代文明）。",
+      "id": 1
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "sum",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "After months of saving money from his part-time job, Kevin managed to accumulate a large ______ of cash to buy a laptop.",
+      "options": [
+        "load",
+        "risk",
+        "pace",
+        "sum"
+      ],
+      "optionNotes": [
+        "負荷、大量",
+        "風險",
+        "步調",
+        "金額、款項"
+      ],
+      "answer": 3,
+      "translation": "在打工存了幾個月的錢之後，凱文成功積累了一大筆現金來購買筆記型電腦。",
+      "explanation": "空格前有 a large，後接 of cash，表示「一筆款項／金額」，在英語中固定使用 a sum of money/cash，故選 sum。",
+      "keyPoint": "sum（n. 金額、總數）；常見搭配：a large sum of money（一大筆錢）、in sum（總之）。",
+      "id": 2
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "prejudice",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The organization strives to fight against racial ______ and promote equal opportunities for people of all cultural backgrounds.",
+      "options": [
+        "privilege",
+        "permission",
+        "prejudice",
+        "principle"
+      ],
+      "optionNotes": [
+        "特權",
+        "許可",
+        "偏見",
+        "原則"
+      ],
+      "answer": 2,
+      "translation": "該組織致力於對抗種族偏見，並為所有文化背景的人爭取平等的機會。",
+      "explanation": "空格前為 racial（種族的），後文提到「促進各文化背景人士的平等機會」，對抗的應是種族「偏見」，故選 prejudice 最符合語境。",
+      "keyPoint": "prejudice（n. 偏見）；常見搭配：racial prejudice（種族偏見）、without prejudice to...（對……不抱偏見／無損於……）。",
+      "id": 3
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "squat",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The coach instructed the athletes to ______ down low before jumping upward with as much explosive power as possible.",
+      "options": [
+        "stare",
+        "squat",
+        "drift",
+        "frown"
+      ],
+      "optionNotes": [
+        "凝視",
+        "蹲下",
+        "漂流",
+        "皺眉"
+      ],
+      "answer": 1,
+      "translation": "教練指示運動員在盡可能爆發性地往上跳之前，先壓低身體蹲下。",
+      "explanation": "根據後文 down low（壓低）以及「隨後向上跳躍」的動作描述，起跳前應先「蹲下」，故選動詞 squat（蹲坐、蹲伏）。",
+      "keyPoint": "squat（v. 蹲下、蹲坐）；常見搭配：squat down（蹲下）、squat jump（深蹲跳）。",
+      "id": 4
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "worthwhile",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Although planting hundreds of trees was exhausting work, the volunteers felt it was ______ because it helped restore the forest.",
+      "options": [
+        "worthwhile",
+        "convenient",
+        "vulnerable",
+        "artificial"
+      ],
+      "optionNotes": [
+        "值得的",
+        "便利的",
+        "脆弱的",
+        "人造的"
+      ],
+      "answer": 0,
+      "translation": "雖然種植數百棵樹是件精疲力竭的工作，但志工們覺得這很值得，因為它有助於恢復森林生態。",
+      "explanation": "由 Although 引導的轉折語氣可知，雖然過程令人疲憊（exhausting），但因為幫助了森林恢復，志工們認為這件事是「值得的」，故選 worthwhile。",
+      "keyPoint": "worthwhile（adj. 值得的）；常見搭配：a worthwhile cause/effort（值得投入的目標／努力）、feel worthwhile（感到值得）。",
+      "id": 5
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "drain",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Working overtime every single day without proper rest will gradually ______ your energy and lead to serious mental burnout.",
+      "options": [
+        "drain",
+        "boost",
+        "spoil",
+        "trace"
+      ],
+      "optionNotes": [
+        "耗盡、消耗",
+        "增強",
+        "破壞、寵壞",
+        "追蹤"
+      ],
+      "answer": 0,
+      "translation": "每天加班且缺乏適當休息，會逐漸耗盡你的精力，並導致嚴重的心理倦怠。",
+      "explanation": "主詞提到「每天超時工作且沒有休息」，受詞為 energy（精力），後果是引發心力交瘁（burnout），因此動詞應填入表示「消耗、耗盡」的 drain。",
+      "keyPoint": "drain（v. 耗盡、排空）；常見搭配：drain one's energy（耗盡某人的精力）、drain a swamp（排乾沼澤）。",
+      "id": 6
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "pronunciation",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Listening to native speakers regularly can help language learners improve their ______ and sound much more natural when speaking.",
+      "options": [
+        "celebration",
+        "contribution",
+        "distribution",
+        "pronunciation"
+      ],
+      "optionNotes": [
+        "慶祝",
+        "貢獻",
+        "分發、分配",
+        "發音"
+      ],
+      "answer": 3,
+      "translation": "定期聆聽母語人士說話，可以幫助語言學習者改善發音，說話時聽起來更自然。",
+      "explanation": "由前後文 Listening（聆聽）及 speaking / sound natural（說話聽起來自然）可知，此處所改善的是說話的「發音」，故選 pronunciation。",
+      "keyPoint": "pronunciation（n. 發音）；常見搭配：correct pronunciation（正確發音）、improve one's pronunciation（改善某人的發音）。",
+      "id": 7
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "faithful",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The old dog remained a ______ companion to its owner, staying by his bedside every day during his long illness.",
+      "options": [
+        "dreadful",
+        "graceful",
+        "faithful",
+        "shameful"
+      ],
+      "optionNotes": [
+        "可怕的",
+        "優雅的",
+        "忠誠的、守信的",
+        "可恥的"
+      ],
+      "answer": 2,
+      "translation": "這隻老狗依然是主人的忠實夥伴，在主人長期患病期間每天守候在床邊。",
+      "explanation": "由後文「在主人長期臥病期間每天守在床邊」可知，形容伴侶或寵物是「忠實的、忠誠的」，應用 faithful。",
+      "keyPoint": "faithful（adj. 忠實的、忠誠的）；常見搭配：a faithful companion/friend（忠實的夥伴／朋友）、be faithful to...（對……忠誠）。",
+      "id": 8
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "sympathetic",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The teacher was deeply ______ to the student's difficult family situation and offered her extra time to finish the assignment.",
+      "options": [
+        "destructive",
+        "sympathetic",
+        "aggressive",
+        "competitive"
+      ],
+      "optionNotes": [
+        "破壞性的",
+        "有同情心的、理解的",
+        "具侵略性的",
+        "競爭的"
+      ],
+      "answer": 1,
+      "translation": "老師對該名學生艱困的家庭情況深表同情，並給予她額外的時間來完成作業。",
+      "explanation": "後文指出老師給予學生額外時間完成作業，代表對其困境抱持理解與憐憫，「對……有同情心」慣用 be sympathetic to/towards...，故選 sympathetic。",
+      "keyPoint": "sympathetic（adj. 同情的、贊同的）；常見搭配：be sympathetic to/toward sb（對某人表示同情／體諒）。",
+      "id": 9
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "slope",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Due to the heavy rain, mud and rocks began sliding down the steep ______ of the mountain, blocking the highway below.",
+      "options": [
+        "orbit",
+        "slope",
+        "cabin",
+        "phase"
+      ],
+      "optionNotes": [
+        "軌道",
+        "斜坡、山坡",
+        "小木屋",
+        "階段"
+      ],
+      "answer": 1,
+      "translation": "由於暴雨，泥石開始沿著陡峭的山坡滑落，阻斷了下方的公路。",
+      "explanation": "空格前有 steep（陡峭的），後接 of the mountain（山的……），且泥石向下滾落，明確指向「山坡、斜坡」，故選 slope。",
+      "keyPoint": "slope（n. 斜坡、山坡；v. 傾斜）；常見搭配：a steep slope（陡坡）、ski slope（滑雪坡）。",
+      "id": 10
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "wary",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Consumers should remain ______ of online deals that seem too good to be true, as they often turn out to be fraudulent schemes.",
+      "options": [
+        "clumsy",
+        "guilty",
+        "fierce",
+        "wary"
+      ],
+      "optionNotes": [
+        "笨拙的",
+        "有罪的；內疚的",
+        "兇猛的；激烈的",
+        "謹慎的；提防的"
+      ],
+      "answer": 3,
+      "translation": "消費者應對看似好到令人難以置信的網路優惠保持謹慎，因為這些往往是詐騙圈套。",
+      "explanation": "空格後接介係詞 of，且語境提到面對「好到不可置信的網路交易」時應小心提防，wary（謹慎的、提防的）搭配 of 最符合句意。",
+      "keyPoint": "be wary of + N/V-ing 表示「對……保持警惕／提防」。",
+      "id": 11
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "conform",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "All imported electronic devices must ______ to national safety regulations before they can be sold in the local market.",
+      "options": [
+        "surrender",
+        "object",
+        "conform",
+        "appeal"
+      ],
+      "optionNotes": [
+        "投降；屈服 (to)",
+        "反對 (to)",
+        "遵守；符合 (to)",
+        "吸引；呼籲 (to)"
+      ],
+      "answer": 2,
+      "translation": "所有進口的電子設備在於當地市場銷售前，必須符合國家安全法規。",
+      "explanation": "句意表示進口設備必須「符合、遵照」國家安全規範，conform to 為固定搭配，意為「遵守、符合（規範、標準）」。",
+      "keyPoint": "conform to/with 表示「遵從、符合（法規、常規）」。",
+      "id": 12
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "privacy",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Many users expressed outrage when the social media company shared their personal data without respecting their ______.",
+      "options": [
+        "privilege",
+        "privacy",
+        "penalty",
+        "poverty"
+      ],
+      "optionNotes": [
+        "特權",
+        "隱私",
+        "處罰；罰金",
+        "貧窮"
+      ],
+      "answer": 1,
+      "translation": "當該社群媒體公司未尊重使用者隱私就分享其個人資料時，許多用戶表達了憤怒。",
+      "explanation": "由 personal data（個人資料）可知，此處指的是使用者的「隱私」，故選 privacy 最恰當。",
+      "keyPoint": "respect one's privacy 表示「尊重某人的隱私」；personal privacy 指「個人隱私」。",
+      "id": 13
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "prosperous",
+      "pos": "adj.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Thanks to the expansion of the tech industry, the once-sleepy fishing village has developed into a ______ commercial city.",
+      "options": [
+        "suspicious",
+        "destructive",
+        "monotonous",
+        "prosperous"
+      ],
+      "optionNotes": [
+        "可疑的",
+        "具毀滅性的",
+        "單調的",
+        "繁榮的；富裕的"
+      ],
+      "answer": 3,
+      "translation": "拜科技業蓬勃發展所賜，這座昔日沉寂的漁村已發展成一座繁榮的商業城市。",
+      "explanation": "句中提到漁村因科技業擴展而成長為商業城市，prosperous（繁榮的、興旺的）最符合正面轉變的語意脈絡。",
+      "keyPoint": "prosperous 為形容詞，表「繁榮的、繁盛的」；名詞為 prosperity。",
+      "id": 14
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "carpet",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "In late autumn, fallen red and gold leaves ______ the walking trails in the national park, creating a breathtaking landscape.",
+      "options": [
+        "shatter",
+        "distort",
+        "carpet",
+        "neglect"
+      ],
+      "optionNotes": [
+        "粉碎；擊碎",
+        "扭曲；曲解",
+        "鋪蓋；厚覆",
+        "忽視；忽略"
+      ],
+      "answer": 2,
+      "translation": "深秋時分，紅黃交織的落葉鋪滿了國家公園的步道，營造出令人屏息的景致。",
+      "explanation": "此處 carpet 作動詞用，表示「厚厚地覆蓋」，落葉像地毯一樣鋪滿步道，生動且符合文學語境。",
+      "keyPoint": "carpet 除了可作名詞「地毯」，亦常作動詞表示「覆蓋、厚鋪」。",
+      "id": 15
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "remind",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Please set an alarm to ______ me about tomorrow morning's doctor appointment, as I have been quite forgetful lately.",
+      "options": [
+        "forgive",
+        "remind",
+        "convince",
+        "deceive"
+      ],
+      "optionNotes": [
+        "原諒",
+        "提醒",
+        "使信服",
+        "欺騙"
+      ],
+      "answer": 1,
+      "translation": "請設個鬧鐘提醒我明天早上的看診預約，因為我最近相當健忘。",
+      "explanation": "後面提到自己最近很健忘（forgetful），因此需要設鬧鐘來「提醒」自己。remind sb about/of sth 意為「提醒某人某事」。",
+      "keyPoint": "remind sb of/about sth 指「提醒某人某事」；remind sb to V 指「提醒某人去做某事」。",
+      "id": 16
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "hawk",
+      "pos": "n.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "With its keen eyesight, the ______ circled high above the meadow, searching for small rodents to catch.",
+      "options": [
+        "hawk",
+        "crane",
+        "pigeon",
+        "swallow"
+      ],
+      "optionNotes": [
+        "鷹；隼",
+        "鶴",
+        "鴿子",
+        "燕子"
+      ],
+      "answer": 0,
+      "translation": "憑藉著敏銳的視力，這隻老鷹在草地上空盤旋，尋找小型齧齒動物作為獵物。",
+      "explanation": "由 keen eyesight（敏銳視力）與在空中盤旋尋找小型獵物（rodents）等掠食行為可知，正解為 hawk（老鷹、隼）。",
+      "keyPoint": "hawk 常用於比喻「鷹派人物（主張強硬政策者）」或指猛禽「老鷹」。",
+      "id": 17
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 4,
+      "target": "circulate",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Opening the windows helps fresh air to ______ throughout the classroom, preventing students from feeling drowsy during lectures.",
+      "options": [
+        "circulate",
+        "duplicate",
+        "hesitate",
+        "originate"
+      ],
+      "optionNotes": [
+        "循環；流通",
+        "複製",
+        "猶豫",
+        "源自；發源"
+      ],
+      "answer": 0,
+      "translation": "打開窗戶有助於新鮮空氣在教室內流通，避免學生在聽課時感到昏昏欲睡。",
+      "explanation": "開窗的目的在於使空氣「流通、循環」，故動詞選 circulate 最符合語境。",
+      "keyPoint": "circulate 指「循環、流通販賣、傳播」；名詞 circulation 常指「血液循環」或「發行量」。",
+      "id": 18
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 3,
+      "target": "vary",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Hotel room rates in this coastal resort ______ widely depending on whether it is peak holiday season or off-peak season.",
+      "options": [
+        "vary",
+        "halt",
+        "cure",
+        "obey"
+      ],
+      "optionNotes": [
+        "改變；有所不同",
+        "停止；中斷",
+        "治癒",
+        "服從；遵從"
+      ],
+      "answer": 0,
+      "translation": "這座海濱度假村的飯店房價依據是旺季還是淡季而有很大差異。",
+      "explanation": "句意強調房價會因旺淡季而「有所不同、變動」，vary 意為「變化、呈現差異」，修飾詞 widely 表示差異甚大。",
+      "keyPoint": "vary from... to... 或 vary depending on... 表「隨著……而不同／改變」。",
+      "id": 19
+    },
+    {
+      "category": "vocab",
+      "categoryLabel": "核心單字",
+      "level": 5,
+      "target": "recite",
+      "pos": "v.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "During the literature contest, the contestant was asked to ______ an entire Shakespearean sonnet completely from memory.",
+      "options": [
+        "injure",
+        "govern",
+        "recite",
+        "invade"
+      ],
+      "optionNotes": [
+        "傷害；受傷",
+        "統治；治理",
+        "背誦；朗誦",
+        "侵略"
+      ],
+      "answer": 2,
+      "translation": "在文學比賽中，參賽者被要求完全憑記憶背誦一整首莎士比亞十四行詩。",
+      "explanation": "後方有 from memory（憑記憶），且受詞為十四行詩，表示要「背誦、朗誦」，故選 recite。",
+      "keyPoint": "recite 指「背誦、吟誦（詩文等）」；名詞形式為 recitation。",
+      "id": 20
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "account for",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Renewable energy sources such as wind and solar power now ______ nearly thirty percent of the nation's total electricity production.",
+      "options": [
+        "run out of",
+        "look down on",
+        "get along with",
+        "account for"
+      ],
+      "optionNotes": [
+        "用盡；耗盡",
+        "看不起；蔑視",
+        "與……相處融洽",
+        "佔（比例）；解釋"
+      ],
+      "answer": 3,
+      "translation": "風力與太陽能等再生能源目前佔了全國總發電量的近三成。",
+      "explanation": "後接「比例（nearly thirty percent）」，表示「佔了多少比例」，應使用動詞片語 account for。",
+      "keyPoint": "account for 兩大核心語意：1. 佔（……比例）；2. 解釋、說明（……的原因）。",
+      "id": 21
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "live up to",
+      "pos": "phr.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Despite the massive publicity and high ticket sales, the blockbuster sequel failed to ______ the audience's high expectations.",
+      "options": [
+        "cut down on",
+        "put up with",
+        "fall back on",
+        "live up to"
+      ],
+      "optionNotes": [
+        "削減；減少",
+        "容忍；忍受",
+        "求助於；依賴",
+        "符合；達到（期待或標準）"
+      ],
+      "answer": 3,
+      "translation": "儘管宣傳鋪天蓋地且票房極高，這部賣座續集電影卻未能達到觀眾的高期望。",
+      "explanation": "受詞為 high expectations（高期望），表示「符合、達到期望」，慣用片語為 live up to。",
+      "keyPoint": "live up to one's expectations/promise 表示「達到某人的期望／實踐承諾」。",
+      "id": 22
+    },
+    {
+      "category": "phrase",
+      "categoryLabel": "常用片語",
+      "level": null,
+      "target": "catch up with",
+      "pos": "phr.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "Because of her prolonged illness, Jenny missed several weeks of school and had to study extra hard to ______ her classmates.",
+      "options": [
+        "make fun of",
+        "look forward to",
+        "do away with",
+        "catch up with"
+      ],
+      "optionNotes": [
+        "嘲笑；取笑",
+        "期待；盼望",
+        "廢除；消滅",
+        "趕上；追上"
+      ],
+      "answer": 3,
+      "translation": "因為長期生病，珍妮缺了幾週的課，必須加倍努力讀書才能趕上她的同學。",
+      "explanation": "由落後進度、缺課等語境可知，她必須努力「追上、趕上」同學的進度，故選 catch up with。",
+      "keyPoint": "catch up with sb/sth 表示「趕上、追上（落後的進度或對手）」。",
+      "id": 23
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "be accustomed to",
+      "pos": "prep.",
+      "isReview": true,
+      "reviewProgress": 0,
+      "stem": "Having lived in the vibrant metropolis for years, Mark is quite accustomed ______ the bustling traffic and noisy streets.",
+      "options": [
+        "to",
+        "for",
+        "from",
+        "with"
+      ],
+      "optionNotes": [
+        "介係詞，搭配 be accustomed",
+        "介係詞，表目的、原因",
+        "介係詞，表來源、自",
+        "介係詞，表伴隨、使用"
+      ],
+      "answer": 0,
+      "translation": "在大都會生活多年後，馬克對熙熙攘攘的交通和吵鬧的街道已相當習慣。",
+      "explanation": "be accustomed to 為固定形容詞搭配，其中 to 為介係詞，後接名詞或動名詞，表示「習慣於……」。",
+      "keyPoint": "be accustomed to + N/V-ing = be used to + N/V-ing，注意其中的 to 皆為介係詞。",
+      "id": 24
+    },
+    {
+      "category": "preposition",
+      "categoryLabel": "介係詞應用",
+      "level": null,
+      "target": "by means of",
+      "pos": "prep.",
+      "isReview": false,
+      "reviewProgress": null,
+      "stem": "The rescue team was able to locate the lost hikers in the dense jungle ______ a drone equipped with thermal imaging cameras.",
+      "options": [
+        "in charge of",
+        "by means of",
+        "at the expense of",
+        "in spite of"
+      ],
+      "optionNotes": [
+        "負責；管理",
+        "藉由；透過……方法",
+        "以……為代價",
+        "儘管；雖然"
+      ],
+      "answer": 1,
+      "translation": "搜救隊藉由一架配備熱成像攝影機的無人機，在茂密的叢林中找到了迷路的登山客。",
+      "explanation": "句意表示搜救隊是「透過、藉由」無人機這項工具／手段來找到登山客，by means of 意為「藉由、透過」，最符合文意。",
+      "keyPoint": "by means of + 工具／方法，表示「藉由……的手法或方式」。",
+      "id": 25
+    }
+  ]
+}
